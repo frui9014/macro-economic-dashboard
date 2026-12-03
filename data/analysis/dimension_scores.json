@@ -9,7 +9,7 @@
     "can_enter_summary": false,
     "can_be_macro_state": true,
     "coverage": 0.5,
-    "freshness": 0.6,
+    "freshness": 1.0,
     "agreement": 0.33,
     "core_coverage": 0.75,
     "history_coverage": 1.0,
@@ -27,11 +27,10 @@
       "VIX",
       "USD/CNY"
     ],
-    "stale_indicators": [
-      "美国 10 年期国债",
-      "美国 2 年期国债"
-    ],
+    "stale_indicators": [],
     "missing_indicators": [
+      "us10y",
+      "us2y",
       "cfets_rmb"
     ],
     "history_insufficient_indicators": [],
