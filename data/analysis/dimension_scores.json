@@ -2,25 +2,27 @@
   {
     "dimension_id": "external_financial_pressure",
     "dimension_name": "外部金融压力",
-    "score": 0.0,
+    "score": -0.35,
     "label": "外部金融中性",
     "confidence": "中",
     "evidence_quality": "medium",
     "can_enter_summary": false,
     "can_be_macro_state": true,
-    "coverage": 0.5,
+    "coverage": 0.83,
     "freshness": 1.0,
-    "agreement": 0.33,
-    "core_coverage": 0.75,
+    "agreement": 0.22,
+    "core_coverage": 1.0,
     "history_coverage": 1.0,
-    "usable_core_indicators": 3,
-    "available_core_indicators": 3,
+    "usable_core_indicators": 4,
+    "available_core_indicators": 4,
     "expected_core_indicators": 4,
     "top_positive_drivers": [
       "VIX改善"
     ],
     "top_negative_drivers": [
-      "美元指数走弱"
+      "美国 10 年期国债走弱",
+      "美元指数走弱",
+      "美国 2 年期国债走弱"
     ],
     "updated_indicators": [
       "美元指数",
@@ -29,40 +31,40 @@
     ],
     "stale_indicators": [],
     "missing_indicators": [
-      "us10y",
-      "us2y",
       "cfets_rmb"
     ],
     "history_insufficient_indicators": [],
-    "short_explanation": "按核心/次要/辅助权重计算；3/4项核心指标在有效期内，3项可计算方向。"
+    "short_explanation": "按核心/次要/辅助权重计算；4/4项核心指标在有效期内，4项可计算方向。"
   },
   {
     "dimension_id": "global_demand",
     "dimension_name": "全球需求 / 外需",
-    "score": -0.2,
-    "label": "外需中性",
+    "score": -0.56,
+    "label": "外需拖累",
     "confidence": "中",
     "evidence_quality": "medium",
-    "can_enter_summary": false,
+    "can_enter_summary": true,
     "can_be_macro_state": true,
     "coverage": 0.67,
     "freshness": 0.67,
-    "agreement": 0.22,
+    "agreement": 0.71,
     "core_coverage": 0.5,
     "history_coverage": 1.0,
     "usable_core_indicators": 2,
     "available_core_indicators": 2,
     "expected_core_indicators": 4,
     "top_positive_drivers": [
-      "美国非农新增就业改善",
       "美国失业率改善"
     ],
     "top_negative_drivers": [
       "OECD G20 综合领先指标走弱",
-      "中国出口走弱"
+      "中国出口走弱",
+      "美国非农新增就业走弱"
     ],
     "updated_indicators": [
       "铜",
+      "美国非农新增就业",
+      "美国失业率",
       "Brent 原油"
     ],
     "stale_indicators": [
@@ -134,9 +136,7 @@
       "社会消费品零售走弱",
       "固定资产投资走弱"
     ],
-    "updated_indicators": [
-      "恒生指数"
-    ],
+    "updated_indicators": [],
     "stale_indicators": [],
     "missing_indicators": [
       "china_youth_unemployment",
