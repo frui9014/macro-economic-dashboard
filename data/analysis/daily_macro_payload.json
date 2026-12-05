@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "dimension_scores": [
     {
       "dimension_id": "external_financial_pressure",
@@ -65,8 +65,6 @@
       ],
       "updated_indicators": [
         "铜",
-        "美国非农新增就业",
-        "美国失业率",
         "Brent 原油"
       ],
       "stale_indicators": [
@@ -117,7 +115,7 @@
     {
       "dimension_id": "china_domestic_demand",
       "dimension_name": "中国内需 / 居民需求",
-      "score": -0.21,
+      "score": -0.31,
       "label": "内需平稳",
       "confidence": "中",
       "evidence_quality": "medium",
@@ -125,7 +123,7 @@
       "can_be_macro_state": true,
       "coverage": 0.56,
       "freshness": 1.0,
-      "agreement": 0.1,
+      "agreement": 0.0,
       "core_coverage": 1.0,
       "history_coverage": 0.8,
       "usable_core_indicators": 2,
@@ -136,9 +134,12 @@
       ],
       "top_negative_drivers": [
         "社会消费品零售走弱",
-        "固定资产投资走弱"
+        "固定资产投资走弱",
+        "恒生指数走弱"
       ],
-      "updated_indicators": [],
+      "updated_indicators": [
+        "恒生指数"
+      ],
       "stale_indicators": [],
       "missing_indicators": [
         "china_youth_unemployment",
@@ -299,7 +300,7 @@
       "relation_type": "formal",
       "evidence": [
         "中国生产 / 景气：生产平稳（-0.21）",
-        "中国内需 / 居民需求：内需平稳（-0.21）"
+        "中国内需 / 居民需求：内需平稳（-0.31）"
       ],
       "risk_note": "中性区间不等于没有变化，需结合最新月度数据。",
       "confidence": "中",
@@ -313,7 +314,7 @@
       "relation_type": "watch",
       "evidence": [
         "信用扩张：信用中性 / 结构分化（-0.37）",
-        "中国内需 / 居民需求：内需平稳（-0.21）"
+        "中国内需 / 居民需求：内需平稳（-0.31）"
       ],
       "risk_note": "社融总量改善不必然代表居民与企业融资需求改善。",
       "confidence": "低",
@@ -341,7 +342,7 @@
       "relation_type": "formal",
       "evidence": [
         "中国生产 / 景气：生产平稳（-0.21）",
-        "中国内需 / 居民需求：内需平稳（-0.21）",
+        "中国内需 / 居民需求：内需平稳（-0.31）",
         "价格 / 通胀通缩压力：价格平稳 / 分化（-0.09）"
       ],
       "risk_note": "价格变化需区分需求修复与供给、能源冲击。",
@@ -370,7 +371,7 @@
       "relation_type": "watch",
       "evidence": [
         "外部金融压力：外部金融中性（-0.35）",
-        "中国资产合成方向：0"
+        "中国资产合成方向：-1"
       ],
       "risk_note": "市场价格反映预期，不能替代基本面数据。",
       "confidence": "低",
@@ -401,13 +402,13 @@
   "important_data_updates": [
     {
       "indicator": "USD/CNY",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "score": 0
     },
     {
-      "indicator": "中国 10 年期国债",
+      "indicator": "恒生指数",
       "date": "2026-12-04",
-      "score": null
+      "score": -1
     },
     {
       "indicator": "美国失业率",

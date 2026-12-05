@@ -63,8 +63,6 @@
     ],
     "updated_indicators": [
       "铜",
-      "美国非农新增就业",
-      "美国失业率",
       "Brent 原油"
     ],
     "stale_indicators": [
@@ -115,7 +113,7 @@
   {
     "dimension_id": "china_domestic_demand",
     "dimension_name": "中国内需 / 居民需求",
-    "score": -0.21,
+    "score": -0.31,
     "label": "内需平稳",
     "confidence": "中",
     "evidence_quality": "medium",
@@ -123,7 +121,7 @@
     "can_be_macro_state": true,
     "coverage": 0.56,
     "freshness": 1.0,
-    "agreement": 0.1,
+    "agreement": 0.0,
     "core_coverage": 1.0,
     "history_coverage": 0.8,
     "usable_core_indicators": 2,
@@ -134,9 +132,12 @@
     ],
     "top_negative_drivers": [
       "社会消费品零售走弱",
-      "固定资产投资走弱"
+      "固定资产投资走弱",
+      "恒生指数走弱"
     ],
-    "updated_indicators": [],
+    "updated_indicators": [
+      "恒生指数"
+    ],
     "stale_indicators": [],
     "missing_indicators": [
       "china_youth_unemployment",
