@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "dimension_scores": [
     {
       "dimension_id": "external_financial_pressure",
@@ -62,7 +62,6 @@
         "美国非农新增就业走弱"
       ],
       "updated_indicators": [
-        "中国出口",
         "铜",
         "Brent 原油"
       ],
@@ -99,9 +98,7 @@
         "工业增加值走弱",
         "中国出口走弱"
       ],
-      "updated_indicators": [
-        "中国出口"
-      ],
+      "updated_indicators": [],
       "stale_indicators": [
         "中国实际 GDP 增速"
       ],
@@ -139,7 +136,6 @@
         "恒生指数走弱"
       ],
       "updated_indicators": [
-        "中国进口",
         "恒生指数"
       ],
       "stale_indicators": [],
@@ -230,25 +226,29 @@
     {
       "dimension_id": "price_pressure",
       "dimension_name": "价格 / 通胀通缩压力",
-      "score": -0.09,
+      "score": 0.2,
       "label": "价格平稳 / 分化",
-      "confidence": "高",
-      "evidence_quality": "strong",
+      "confidence": "中",
+      "evidence_quality": "medium",
       "can_enter_summary": false,
       "can_be_macro_state": true,
       "coverage": 1.0,
       "freshness": 1.0,
-      "agreement": 0.91,
+      "agreement": 0.63,
       "core_coverage": 1.0,
       "history_coverage": 1.0,
       "usable_core_indicators": 2,
       "available_core_indicators": 2,
       "expected_core_indicators": 2,
-      "top_positive_drivers": [],
+      "top_positive_drivers": [
+        "中国 PPI改善"
+      ],
       "top_negative_drivers": [
         "工业增加值走弱"
       ],
       "updated_indicators": [
+        "中国 PPI",
+        "中国 CPI",
         "Brent 原油",
         "铜"
       ],
@@ -345,7 +345,7 @@
       "evidence": [
         "中国生产 / 景气：生产平稳（-0.21）",
         "中国内需 / 居民需求：内需平稳（-0.31）",
-        "价格 / 通胀通缩压力：价格平稳 / 分化（-0.09）"
+        "价格 / 通胀通缩压力：价格平稳 / 分化（0.2）"
       ],
       "risk_note": "价格变化需区分需求修复与供给、能源冲击。",
       "confidence": "中",
@@ -395,71 +395,108 @@
       "can_enter_summary": false
     }
   ],
-  "detected_divergences": [],
+  "detected_divergences": [
+    {
+      "divergence_id": "credit_weak_price_stable",
+      "title": "潜在背离：信用偏弱但价格信号相对平稳",
+      "status": "potential_divergence",
+      "divergence_type": "potential_divergence",
+      "score_gap": 0.57,
+      "severity": "低",
+      "evidence_quality": "weak",
+      "can_enter_summary": false,
+      "evidence": [
+        "信用中性 / 结构分化",
+        "价格平稳 / 分化"
+      ],
+      "interpretation": "信用扩张偏弱，但价格维度尚未同步转弱，可能反映价格受供给、能源或基数因素支撑。",
+      "what_to_watch_next": [
+        "社融结构",
+        "PPI",
+        "CPI"
+      ]
+    }
+  ],
   "confirmed_divergences": [],
-  "potential_divergences": [],
+  "potential_divergences": [
+    {
+      "divergence_id": "credit_weak_price_stable",
+      "title": "潜在背离：信用偏弱但价格信号相对平稳",
+      "status": "potential_divergence",
+      "divergence_type": "potential_divergence",
+      "score_gap": 0.57,
+      "severity": "低",
+      "evidence_quality": "weak",
+      "can_enter_summary": false,
+      "evidence": [
+        "信用中性 / 结构分化",
+        "价格平稳 / 分化"
+      ],
+      "interpretation": "信用扩张偏弱，但价格维度尚未同步转弱，可能反映价格受供给、能源或基数因素支撑。",
+      "what_to_watch_next": [
+        "社融结构",
+        "PPI",
+        "CPI"
+      ]
+    }
+  ],
   "candidate_macro_states": [
     "数据分化、暂难判断"
   ],
   "important_data_updates": [
     {
-      "indicator": "中国出口",
+      "indicator": "中国 CPI",
       "date": "2026年11月份",
       "score": -1
     },
     {
-      "indicator": "中国进口",
+      "indicator": "中国 PPI",
       "date": "2026年11月份",
-      "score": 1
+      "score": -1
     },
     {
       "indicator": "USD/CNY",
-      "date": "2026-12-08",
+      "date": "2026-12-10",
       "score": 0
     },
     {
       "indicator": "恒生指数",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "score": -1
     },
     {
       "indicator": "中国 10 年期国债",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "score": null
     },
     {
-      "indicator": "OECD G20 综合领先指标",
-      "date": "2026-11",
-      "score": -1
-    },
-    {
       "indicator": "美国 10 年期国债",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "score": 0
     },
     {
       "indicator": "美国 2 年期国债",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "score": 0
     },
     {
       "indicator": "Brent 原油",
-      "date": "2026-12-08",
+      "date": "2026-12-10",
       "score": -1
     },
     {
       "indicator": "VIX",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "score": -1
     },
     {
       "indicator": "美元指数",
-      "date": "2026-12-08",
+      "date": "2026-12-10",
       "score": 0
     },
     {
       "indicator": "铜",
-      "date": "2026-12-08",
+      "date": "2026-12-10",
       "score": 0
     }
   ],
@@ -494,8 +531,8 @@
     "china_triadic_patents"
   ],
   "data_status_summary": {
-    "new_update": 12,
-    "current_valid": 18,
+    "new_update": 11,
+    "current_valid": 19,
     "stale": 11,
     "missing": 17,
     "history_insufficient": 3
