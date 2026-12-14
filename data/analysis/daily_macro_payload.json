@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "dimension_scores": [
     {
       "dimension_id": "external_financial_pressure",
@@ -39,7 +39,7 @@
     {
       "dimension_id": "global_demand",
       "dimension_name": "全球需求 / 外需",
-      "score": -0.71,
+      "score": -0.56,
       "label": "外需拖累",
       "confidence": "中",
       "evidence_quality": "medium",
@@ -47,7 +47,7 @@
       "can_be_macro_state": true,
       "coverage": 0.67,
       "freshness": 0.67,
-      "agreement": 0.85,
+      "agreement": 0.71,
       "core_coverage": 0.5,
       "history_coverage": 1.0,
       "usable_core_indicators": 2,
@@ -59,7 +59,7 @@
       "top_negative_drivers": [
         "OECD G20 综合领先指标走弱",
         "中国出口走弱",
-        "铜走弱"
+        "美国非农新增就业走弱"
       ],
       "updated_indicators": [
         "铜",
@@ -130,7 +130,9 @@
         "中国进口改善"
       ],
       "top_negative_drivers": [],
-      "updated_indicators": [],
+      "updated_indicators": [
+        "恒生指数"
+      ],
       "stale_indicators": [
         "社会消费品零售",
         "城镇调查失业率",
@@ -222,7 +224,7 @@
     {
       "dimension_id": "price_pressure",
       "dimension_name": "价格 / 通胀通缩压力",
-      "score": 0.12,
+      "score": 0.31,
       "label": "价格平稳 / 分化",
       "confidence": "中",
       "evidence_quality": "medium",
@@ -230,7 +232,7 @@
       "can_be_macro_state": true,
       "coverage": 0.8,
       "freshness": 0.8,
-      "agreement": 0.5,
+      "agreement": 0.69,
       "core_coverage": 1.0,
       "history_coverage": 1.0,
       "usable_core_indicators": 2,
@@ -239,9 +241,7 @@
       "top_positive_drivers": [
         "中国 PPI改善"
       ],
-      "top_negative_drivers": [
-        "铜走弱"
-      ],
+      "top_negative_drivers": [],
       "updated_indicators": [
         "Brent 原油",
         "铜"
@@ -340,7 +340,7 @@
       "evidence": [
         "中国生产 / 景气：生产平稳（0.21）",
         "中国内需 / 居民需求：内需改善（0.77）",
-        "价格 / 通胀通缩压力：价格平稳 / 分化（0.12）"
+        "价格 / 通胀通缩压力：价格平稳 / 分化（0.31）"
       ],
       "risk_note": "价格变化需区分需求修复与供给、能源冲击。",
       "confidence": "低",
@@ -353,7 +353,7 @@
       "conclusion": "全球需求与中国出口共同走弱",
       "relation_type": "formal",
       "evidence": [
-        "全球需求 / 外需：外需拖累（-0.71）",
+        "全球需求 / 外需：外需拖累（-0.56）",
         "中国出口单项得分：-1"
       ],
       "risk_note": "出口还会受到价格、基数和贸易结构影响。",
@@ -439,23 +439,28 @@
   "important_data_updates": [
     {
       "indicator": "USD/CNY",
-      "date": "2026-12-12",
+      "date": "2026-12-14",
+      "score": 0
+    },
+    {
+      "indicator": "恒生指数",
+      "date": "2026-12-14",
       "score": 0
     },
     {
       "indicator": "Brent 原油",
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "score": -1
     },
     {
       "indicator": "美元指数",
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "score": -1
     },
     {
       "indicator": "铜",
-      "date": "2026-12-11",
-      "score": -1
+      "date": "2026-12-14",
+      "score": 0
     }
   ],
   "missing_or_stale_data": [
@@ -499,8 +504,8 @@
     "china_triadic_patents"
   ],
   "data_status_summary": {
-    "new_update": 4,
-    "current_valid": 16,
+    "new_update": 5,
+    "current_valid": 15,
     "stale": 21,
     "missing": 17,
     "history_insufficient": 0
