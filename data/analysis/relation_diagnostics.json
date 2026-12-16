@@ -2,16 +2,16 @@
   {
     "relation_id": "production_vs_domestic_demand",
     "relation_name": "生产 vs 内需",
-    "conclusion": "观察信号：生产与内需信号尚未形成明确共振；暂不作为主判断，仍需后续数据确认。",
-    "relation_type": "watch",
+    "conclusion": "生产与内需信号尚未形成明确共振",
+    "relation_type": "formal",
     "evidence": [
-      "中国生产 / 景气：生产平稳（0.21）",
+      "中国生产 / 景气：生产平稳（-0.21）",
       "中国内需 / 居民需求：内需改善（0.79）"
     ],
     "risk_note": "中性区间不等于没有变化，需结合最新月度数据。",
-    "confidence": "低",
-    "evidence_quality": "weak",
-    "can_enter_summary": false
+    "confidence": "中",
+    "evidence_quality": "medium",
+    "can_enter_summary": true
   },
   {
     "relation_id": "credit_vs_domestic_demand",
@@ -44,17 +44,17 @@
   {
     "relation_id": "growth_vs_price",
     "relation_name": "增长 vs 价格",
-    "conclusion": "观察信号：增长与价格信号分化；暂不作为主判断，仍需后续数据确认。",
-    "relation_type": "watch",
+    "conclusion": "增长与价格信号分化",
+    "relation_type": "formal",
     "evidence": [
-      "中国生产 / 景气：生产平稳（0.21）",
+      "中国生产 / 景气：生产平稳（-0.21）",
       "中国内需 / 居民需求：内需改善（0.79）",
-      "价格 / 通胀通缩压力：价格平稳 / 分化（0.12）"
+      "价格 / 通胀通缩压力：价格平稳 / 分化（0.03）"
     ],
     "risk_note": "价格变化需区分需求修复与供给、能源冲击。",
-    "confidence": "低",
-    "evidence_quality": "weak",
-    "can_enter_summary": false
+    "confidence": "中",
+    "evidence_quality": "medium",
+    "can_enter_summary": true
   },
   {
     "relation_id": "global_demand_vs_china_exports",
@@ -76,7 +76,7 @@
     "conclusion": "观察信号：外部条件与中国资产信号分化；暂不作为主判断，仍需后续数据确认。",
     "relation_type": "watch",
     "evidence": [
-      "外部金融压力：外部金融中性（-0.3）",
+      "外部金融压力：外部金融中性（-0.09）",
       "中国资产合成方向：-1"
     ],
     "risk_note": "市场价格反映预期，不能替代基本面数据。",
