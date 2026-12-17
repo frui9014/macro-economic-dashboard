@@ -49,7 +49,7 @@
     "evidence": [
       "中国生产 / 景气：生产平稳（-0.21）",
       "中国内需 / 居民需求：内需改善（0.79）",
-      "价格 / 通胀通缩压力：价格平稳 / 分化（0.03）"
+      "价格 / 通胀通缩压力：价格平稳 / 分化（0.2）"
     ],
     "risk_note": "价格变化需区分需求修复与供给、能源冲击。",
     "confidence": "中",
@@ -59,10 +59,10 @@
   {
     "relation_id": "global_demand_vs_china_exports",
     "relation_name": "全球需求 vs 中国出口",
-    "conclusion": "全球需求与中国出口共同走弱",
+    "conclusion": "全球需求与中国出口尚未形成明确组合",
     "relation_type": "formal",
     "evidence": [
-      "全球需求 / 外需：外需拖累（-0.71）",
+      "全球需求 / 外需：外需中性（-0.49）",
       "中国出口单项得分：-1"
     ],
     "risk_note": "出口还会受到价格、基数和贸易结构影响。",
@@ -87,10 +87,10 @@
   {
     "relation_id": "innovation_vs_hightech_exports",
     "relation_name": "创新升级 vs 高技术出口",
-    "conclusion": "数据不足：创新投入与转化信号尚不充分，暂不能形成关系判断。",
-    "relation_type": "insufficient",
+    "conclusion": "观察信号：创新投入与转化信号尚不充分；暂不作为主判断，仍需后续数据确认。",
+    "relation_type": "watch",
     "evidence": [
-      "创新升级：数据不足（None）",
+      "创新升级：创新升级平稳（0.0）",
       "高技术产业与出口合成方向：0"
     ],
     "risk_note": "创新是慢变量，不宜根据单日或单月数据过度解读。",

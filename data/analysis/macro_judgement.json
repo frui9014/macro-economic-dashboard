@@ -1,5 +1,5 @@
 {
-  "one_sentence_summary": "当前更接近“数据分化、暂难判断”；主要支撑来自中国内需 / 居民需求；主要约束来自全球需求 / 外需。",
+  "one_sentence_summary": "当前更接近“数据分化、暂难判断”；主要支撑来自中国内需 / 居民需求。",
   "macro_state_labels": [
     "数据分化、暂难判断"
   ],
@@ -9,12 +9,9 @@
   "top_divergences": [],
   "main_judgement": "未启用 GPT 解读，仅展示规则引擎分析结果。",
   "next_watchlist": [
-    "美国 ISM 制造业 PMI",
-    "中国实际 GDP 增速",
-    "城镇调查失业率",
-    "社会融资规模增量",
-    "房地产景气指数",
-    "中国 R&D 经费强度"
+    "社融结构",
+    "PPI",
+    "CPI"
   ],
   "risk_notes": [
     "当前报告未包含 GPT 自然语言解读。",
