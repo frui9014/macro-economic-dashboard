@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-25T01:22:43+08:00",
-    "generated_label": "2026-12-25 01:22",
+    "generated_at": "2026-12-26T01:17:48+08:00",
+    "generated_label": "2026-12-26 01:17",
     "timezone": "Asia/Shanghai",
     "scheduled_time": "18:30",
     "status": "partial",
@@ -52,7 +52,7 @@
     },
     {
       "name": "通胀压力",
-      "status": "市场压力下降",
+      "status": "稳定",
       "confidence": "低",
       "freshness": "能源市场代理"
     },
@@ -329,7 +329,7 @@
       "released_at": "2026-12-15",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 27,
+      "age_days": 28,
       "freshness_limit_days": 75,
       "eligible_for_signal": true
     },
@@ -598,7 +598,7 @@
       "released_at": "2026-12-15",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 27,
+      "age_days": 28,
       "freshness_limit_days": 75,
       "eligible_for_signal": true
     },
@@ -867,7 +867,7 @@
       "released_at": "2026-12-10",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 27,
+      "age_days": 28,
       "freshness_limit_days": 75,
       "eligible_for_signal": true
     },
@@ -1136,7 +1136,7 @@
       "released_at": "2026-12-10",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 27,
+      "age_days": 28,
       "freshness_limit_days": 75,
       "eligible_for_signal": true
     },
@@ -1405,7 +1405,7 @@
       "released_at": "2026-12-09",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 27,
+      "age_days": 28,
       "freshness_limit_days": 75,
       "eligible_for_signal": true
     },
@@ -1674,7 +1674,7 @@
       "released_at": "2026-12-01",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 27,
+      "age_days": 28,
       "freshness_limit_days": 75,
       "eligible_for_signal": true
     },
@@ -1943,7 +1943,7 @@
       "released_at": "2026-10-20",
       "value_changed_since_last_run": false,
       "freshness_status": "stale",
-      "age_days": 272,
+      "age_days": 273,
       "freshness_limit_days": 160,
       "eligible_for_signal": false
     },
@@ -2212,7 +2212,7 @@
       "released_at": null,
       "value_changed_since_last_run": false,
       "freshness_status": "stale",
-      "age_days": 484,
+      "age_days": 485,
       "freshness_limit_days": 75,
       "eligible_for_signal": false
     },
@@ -2481,7 +2481,7 @@
       "released_at": "2026-12-09",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 27,
+      "age_days": 28,
       "freshness_limit_days": 75,
       "eligible_for_signal": true
     },
@@ -2750,7 +2750,7 @@
       "released_at": "2026-12-01",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 27,
+      "age_days": 28,
       "freshness_limit_days": 75,
       "eligible_for_signal": true
     },
@@ -3019,7 +3019,7 @@
       "released_at": "2026-12-15",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 27,
+      "age_days": 28,
       "freshness_limit_days": 75,
       "eligible_for_signal": true
     },
@@ -3052,7 +3052,7 @@
       "released_at": "2026-11-17",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 58,
+      "age_days": 59,
       "freshness_limit_days": 75,
       "eligible_for_signal": false,
       "stale_reason": "本次扫描失败，保留上次有效值"
@@ -3322,7 +3322,7 @@
       "released_at": "2026-12-16",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 27,
+      "age_days": 28,
       "freshness_limit_days": 75,
       "eligible_for_signal": true
     },
@@ -3591,7 +3591,7 @@
       "released_at": null,
       "value_changed_since_last_run": false,
       "freshness_status": "stale",
-      "age_days": 362,
+      "age_days": 363,
       "freshness_limit_days": 75,
       "eligible_for_signal": false
     },
@@ -3860,7 +3860,7 @@
       "released_at": "2026-12-15",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 27,
+      "age_days": 28,
       "freshness_limit_days": 75,
       "eligible_for_signal": true
     },
@@ -4129,7 +4129,7 @@
       "released_at": "2026-12-15",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 27,
+      "age_days": 28,
       "freshness_limit_days": 75,
       "eligible_for_signal": true
     },
@@ -4398,7 +4398,7 @@
       "released_at": null,
       "value_changed_since_last_run": false,
       "freshness_status": "stale",
-      "age_days": 241,
+      "age_days": 242,
       "freshness_limit_days": 75,
       "eligible_for_signal": false
     },
@@ -4406,13 +4406,13 @@
       "id": "usdcny",
       "name": "USD/CNY",
       "group": "中国市场",
-      "value": 6.6684,
+      "value": 6.6702,
       "unit": "人民币/美元",
       "decimals": 4,
-      "date": "2026-12-24",
-      "day_change": -0.5488,
-      "five_change": -0.6348,
-      "twenty_change": 0.066,
+      "date": "2026-12-25",
+      "day_change": -0.522,
+      "five_change": -0.522,
+      "twenty_change": 0.093,
       "change_unit": "%",
       "direction": "down",
       "reason": "数值上升表示人民币对美元走弱，需结合美元指数共同判断。",
@@ -4422,10 +4422,6 @@
       "frequency": "daily",
       "frequency_en": "Daily",
       "history": [
-        {
-          "date": "2025-12-24",
-          "value": 7.028
-        },
         {
           "date": "2025-12-26",
           "value": 7.028
@@ -5460,13 +5456,17 @@
         },
         {
           "date": "2026-12-24",
-          "value": 6.6684
+          "value": 6.7052
+        },
+        {
+          "date": "2026-12-25",
+          "value": 6.6702
         }
       ],
       "status": "ok",
-      "observation_period": "2026-12-24",
-      "fetched_at": "2026-12-25T01:22:43+08:00",
-      "released_at": "2026-12-24",
+      "observation_period": "2026-12-25",
+      "fetched_at": "2026-12-26T01:17:48+08:00",
+      "released_at": "2026-12-25",
       "value_changed_since_last_run": true,
       "freshness_status": "current",
       "age_days": 1,
@@ -5477,13 +5477,13 @@
       "id": "hsi",
       "name": "恒生指数",
       "group": "中国市场",
-      "value": 22593.490234,
+      "value": 22697.410156,
       "unit": "点",
       "decimals": 2,
-      "date": "2026-12-23",
-      "day_change": 1.632,
-      "five_change": 2.8997,
-      "twenty_change": 2.8566,
+      "date": "2026-12-24",
+      "day_change": 0.46,
+      "five_change": 3.7706,
+      "twenty_change": 2.1169,
       "change_unit": "%",
       "direction": "up",
       "reason": "同时受中国增长预期和全球美元流动性影响。",
@@ -6476,12 +6476,16 @@
         {
           "date": "2026-12-23",
           "value": 22593.490234
+        },
+        {
+          "date": "2026-12-24",
+          "value": 22697.410156
         }
       ],
       "status": "ok",
-      "observation_period": "2026-12-23",
-      "fetched_at": "2026-12-25T01:22:43+08:00",
-      "released_at": "2026-12-23",
+      "observation_period": "2026-12-24",
+      "fetched_at": "2026-12-26T01:17:48+08:00",
+      "released_at": "2026-12-24",
       "value_changed_since_last_run": true,
       "freshness_status": "current",
       "age_days": 2,
@@ -6499,16 +6503,12 @@
       "unit_en": "%",
       "source": "中债 / AkShare",
       "source_en": "ChinaBond / AkShare",
-      "value": 1.5367,
-      "date": "2026-12-24",
-      "previous_value": 1.5211,
+      "value": 1.5497,
+      "date": "2026-12-25",
+      "previous_value": 1.5367,
       "forecast": null,
       "decimals": 2,
       "history": [
-        {
-          "date": "2025-12-09",
-          "value": 1.8425
-        },
         {
           "date": "2025-12-10",
           "value": 1.8447
@@ -7544,13 +7544,17 @@
         {
           "date": "2026-12-24",
           "value": 1.5367
+        },
+        {
+          "date": "2026-12-25",
+          "value": 1.5497
         }
       ],
       "status": "ok",
       "source_url": "#",
-      "observation_period": "2026-12-24",
-      "fetched_at": "2026-12-25T01:22:43+08:00",
-      "released_at": "2026-12-24",
+      "observation_period": "2026-12-25",
+      "fetched_at": "2026-12-26T01:17:48+08:00",
+      "released_at": "2026-12-25",
       "value_changed_since_last_run": true,
       "freshness_status": "current",
       "age_days": 1,
@@ -7819,11 +7823,11 @@
       "source_url": "https://www.cpb.nl/system/files/cpbmedia/cpb-world-trade-monitor-october-2026.xlsx",
       "freshness_limit_days": 120,
       "observation_period": "2026-10",
-      "fetched_at": "2026-12-25T01:22:43+08:00",
+      "fetched_at": "2026-12-26T01:17:48+08:00",
       "released_at": "2026-12-25",
-      "value_changed_since_last_run": true,
+      "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 58,
+      "age_days": 59,
       "eligible_for_signal": true
     },
     {
@@ -8087,11 +8091,11 @@
       "status": "ok",
       "source_url": "https://sdmx.oecd.org/public/rest/v1/data/OECD.SDD.STES,DSD_STES@DF_CLI,4.1/G20.M.LI.IX._Z.AA.IX._Z.H?startPeriod=2018-01",
       "observation_period": "2026-11",
-      "fetched_at": "2026-12-25T01:22:43+08:00",
+      "fetched_at": "2026-12-26T01:17:48+08:00",
       "released_at": "2026-12-08",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 27,
+      "age_days": 28,
       "freshness_limit_days": 75,
       "eligible_for_signal": true
     },
@@ -8304,7 +8308,7 @@
       "released_at": "2026-12-11",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 27,
+      "age_days": 28,
       "freshness_limit_days": 75,
       "eligible_for_signal": true
     },
@@ -8573,7 +8577,7 @@
       "released_at": null,
       "value_changed_since_last_run": false,
       "freshness_status": "stale",
-      "age_days": 453,
+      "age_days": 454,
       "freshness_limit_days": 75,
       "eligible_for_signal": false
     },
@@ -8842,7 +8846,7 @@
       "released_at": null,
       "value_changed_since_last_run": false,
       "freshness_status": "stale",
-      "age_days": 453,
+      "age_days": 454,
       "freshness_limit_days": 75,
       "eligible_for_signal": false
     },
@@ -9111,7 +9115,7 @@
       "released_at": "2026-11-29",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 58,
+      "age_days": 59,
       "freshness_limit_days": 75,
       "eligible_for_signal": false,
       "stale_reason": "本次扫描失败，保留上次有效值"
@@ -9373,7 +9377,7 @@
       "released_at": "2026-12-05",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 27,
+      "age_days": 28,
       "freshness_limit_days": 75,
       "eligible_for_signal": true
     },
@@ -9586,7 +9590,7 @@
       "released_at": "2026-12-11",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 27,
+      "age_days": 28,
       "freshness_limit_days": 75,
       "eligible_for_signal": true
     },
@@ -9851,11 +9855,11 @@
       "status": "ok",
       "source_url": "#",
       "observation_period": "2025-08",
-      "fetched_at": "2026-12-25T01:22:43+08:00",
+      "fetched_at": "2026-12-26T01:17:48+08:00",
       "released_at": null,
       "value_changed_since_last_run": false,
       "freshness_status": "stale",
-      "age_days": 484,
+      "age_days": 485,
       "freshness_limit_days": 75,
       "eligible_for_signal": false
     },
@@ -10116,7 +10120,7 @@
       "released_at": "2026-12-05",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 27,
+      "age_days": 28,
       "freshness_limit_days": 75,
       "eligible_for_signal": true
     },
@@ -10124,13 +10128,13 @@
       "id": "us10y",
       "name": "美国 10 年期国债",
       "group": "全球利率",
-      "value": 5.03,
+      "value": 5.04,
       "unit": "%",
       "decimals": 2,
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "day_change": 1.0,
-      "five_change": 13.0,
-      "twenty_change": 12.0,
+      "five_change": 5.0,
+      "twenty_change": 19.0,
       "change_unit": "bp",
       "direction": "up",
       "reason": "美国国债收益率是全球资产定价和美元金融条件的重要锚。",
@@ -11119,12 +11123,16 @@
         {
           "date": "2026-12-23",
           "value": 5.03
+        },
+        {
+          "date": "2026-12-24",
+          "value": 5.04
         }
       ],
       "status": "ok",
-      "observation_period": "2026-12-23",
-      "fetched_at": "2026-12-25T01:22:43+08:00",
-      "released_at": "2026-12-23",
+      "observation_period": "2026-12-24",
+      "fetched_at": "2026-12-26T01:17:48+08:00",
+      "released_at": "2026-12-24",
       "value_changed_since_last_run": true,
       "freshness_status": "current",
       "age_days": 2,
@@ -11135,17 +11143,17 @@
       "id": "us2y",
       "name": "美国 2 年期国债",
       "group": "全球利率",
-      "value": 4.86,
+      "value": 4.85,
       "unit": "%",
       "decimals": 2,
-      "date": "2026-12-23",
-      "day_change": 1.0,
-      "five_change": 15.0,
-      "twenty_change": 23.0,
+      "date": "2026-12-24",
+      "day_change": -1.0,
+      "five_change": 4.0,
+      "twenty_change": 24.0,
       "change_unit": "bp",
-      "direction": "up",
+      "direction": "down",
       "reason": "美国国债收益率是全球资产定价和美元金融条件的重要锚。",
-      "consequence": "若持续上行，融资成本和风险资产估值压力可能增加。",
+      "consequence": "若持续回落，全球金融条件可能边际缓和，但也可能反映增长担忧。",
       "source": "U.S. Department of the Treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
       "frequency": "daily",
@@ -12130,12 +12138,16 @@
         {
           "date": "2026-12-23",
           "value": 4.86
+        },
+        {
+          "date": "2026-12-24",
+          "value": 4.85
         }
       ],
       "status": "ok",
-      "observation_period": "2026-12-23",
-      "fetched_at": "2026-12-25T01:22:43+08:00",
-      "released_at": "2026-12-23",
+      "observation_period": "2026-12-24",
+      "fetched_at": "2026-12-26T01:17:48+08:00",
+      "released_at": "2026-12-24",
       "value_changed_since_last_run": true,
       "freshness_status": "current",
       "age_days": 2,
@@ -12146,26 +12158,22 @@
       "id": "brent",
       "name": "Brent 原油",
       "group": "全球市场",
-      "value": 88.25,
+      "value": 90.800003,
       "unit": "美元/桶",
       "decimals": 2,
       "date": "2026-12-24",
-      "day_change": -2.6475,
-      "five_change": -1.5726,
-      "twenty_change": -6.7223,
+      "day_change": 0.1655,
+      "five_change": 1.2715,
+      "twenty_change": -4.0271,
       "change_unit": "%",
-      "direction": "down",
+      "direction": "up",
       "reason": "油价同时受全球需求、供给约束和地缘事件影响。",
-      "consequence": "若持续下降，通胀压力可能缓解，但也需排查需求走弱。",
+      "consequence": "若持续上升，能源通胀和企业成本压力可能增加。",
       "source": "Yahoo Finance / ICE Brent",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?range=1y&interval=1d&events=history",
       "frequency": "daily",
       "frequency_en": "Daily",
       "history": [
-        {
-          "date": "2025-12-24",
-          "value": 62.240002
-        },
         {
           "date": "2025-12-26",
           "value": 60.639999
@@ -13168,16 +13176,16 @@
         },
         {
           "date": "2026-12-24",
-          "value": 88.25
+          "value": 90.800003
         }
       ],
       "status": "ok",
       "observation_period": "2026-12-24",
-      "fetched_at": "2026-12-25T01:22:43+08:00",
+      "fetched_at": "2026-12-26T01:17:48+08:00",
       "released_at": "2026-12-24",
       "value_changed_since_last_run": true,
       "freshness_status": "current",
-      "age_days": 1,
+      "age_days": 2,
       "freshness_limit_days": 7,
       "eligible_for_signal": true
     },
@@ -13185,13 +13193,13 @@
       "id": "vix",
       "name": "VIX",
       "group": "全球市场",
-      "value": 14.97,
+      "value": 14.82,
       "unit": "点",
       "decimals": 2,
       "date": "2026-12-24",
-      "day_change": -4.5281,
-      "five_change": -26.5456,
-      "twenty_change": -44.1418,
+      "day_change": -5.4847,
+      "five_change": -27.2816,
+      "twenty_change": -44.7015,
       "change_unit": "%",
       "direction": "down",
       "reason": "VIX 反映美股期权隐含波动和全球避险温度。",
@@ -13201,10 +13209,6 @@
       "frequency": "daily",
       "frequency_en": "Daily",
       "history": [
-        {
-          "date": "2025-12-24",
-          "value": 13.47
-        },
         {
           "date": "2025-12-26",
           "value": 13.6
@@ -14219,16 +14223,16 @@
         },
         {
           "date": "2026-12-24",
-          "value": 14.97
+          "value": 14.82
         }
       ],
       "status": "ok",
       "observation_period": "2026-12-24",
-      "fetched_at": "2026-12-25T01:22:43+08:00",
+      "fetched_at": "2026-12-26T01:17:48+08:00",
       "released_at": "2026-12-24",
       "value_changed_since_last_run": true,
       "freshness_status": "current",
-      "age_days": 1,
+      "age_days": 2,
       "freshness_limit_days": 7,
       "eligible_for_signal": true
     },
@@ -14236,13 +14240,13 @@
       "id": "dxy",
       "name": "美元指数",
       "group": "全球市场",
-      "value": 106.053001,
+      "value": 106.059998,
       "unit": "点",
       "decimals": 2,
       "date": "2026-12-24",
-      "day_change": -0.298,
-      "five_change": 0.0028,
-      "twenty_change": 2.2986,
+      "day_change": -0.2914,
+      "five_change": 0.0094,
+      "twenty_change": 2.3054,
       "change_unit": "%",
       "direction": "down",
       "reason": "美元走强通常收紧非美经济体的金融条件。",
@@ -14252,10 +14256,6 @@
       "frequency": "daily",
       "frequency_en": "Daily",
       "history": [
-        {
-          "date": "2025-12-24",
-          "value": 97.980003
-        },
         {
           "date": "2025-12-26",
           "value": 98.019997
@@ -15258,16 +15258,16 @@
         },
         {
           "date": "2026-12-24",
-          "value": 106.053001
+          "value": 106.059998
         }
       ],
       "status": "ok",
       "observation_period": "2026-12-24",
-      "fetched_at": "2026-12-25T01:22:43+08:00",
+      "fetched_at": "2026-12-26T01:17:48+08:00",
       "released_at": "2026-12-24",
       "value_changed_since_last_run": true,
       "freshness_status": "current",
-      "age_days": 1,
+      "age_days": 2,
       "freshness_limit_days": 7,
       "eligible_for_signal": true
     },
@@ -15275,13 +15275,13 @@
       "id": "copper",
       "name": "铜",
       "group": "全球市场",
-      "value": 5.5165,
+      "value": 5.455,
       "unit": "美分/磅",
       "decimals": 2,
       "date": "2026-12-24",
-      "day_change": 1.9497,
-      "five_change": 1.9403,
-      "twenty_change": 3.4505,
+      "day_change": 0.8132,
+      "five_change": 0.8038,
+      "twenty_change": 2.2972,
       "change_unit": "%",
       "direction": "up",
       "reason": "铜价常被用于观察全球制造业与基建需求预期。",
@@ -15291,10 +15291,6 @@
       "frequency": "daily",
       "frequency_en": "Daily",
       "history": [
-        {
-          "date": "2025-12-24",
-          "value": 5.4985
-        },
         {
           "date": "2025-12-26",
           "value": 5.7665
@@ -16297,16 +16293,16 @@
         },
         {
           "date": "2026-12-24",
-          "value": 5.5165
+          "value": 5.455
         }
       ],
       "status": "ok",
       "observation_period": "2026-12-24",
-      "fetched_at": "2026-12-25T01:22:43+08:00",
+      "fetched_at": "2026-12-26T01:17:48+08:00",
       "released_at": "2026-12-24",
       "value_changed_since_last_run": true,
       "freshness_status": "current",
-      "age_days": 1,
+      "age_days": 2,
       "freshness_limit_days": 7,
       "eligible_for_signal": true
     },
@@ -16447,7 +16443,7 @@
       "released_at": null,
       "value_changed_since_last_run": false,
       "freshness_status": "stale",
-      "age_days": 1090,
+      "age_days": 1091,
       "freshness_limit_days": 900,
       "eligible_for_signal": false
     },
@@ -16632,11 +16628,11 @@
       "status": "ok",
       "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/IP.PAT.RESD?format=json&per_page=100",
       "observation_period": "2024",
-      "fetched_at": "2026-12-25T01:22:43+08:00",
+      "fetched_at": "2026-12-26T01:17:48+08:00",
       "released_at": "2026-10-10",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 724,
+      "age_days": 725,
       "freshness_limit_days": 900,
       "eligible_for_signal": true
     },
@@ -16669,7 +16665,7 @@
       "released_at": "2026-11-17",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 58,
+      "age_days": 59,
       "freshness_limit_days": 75,
       "eligible_for_signal": false,
       "stale_reason": "本次扫描失败，保留上次有效值"
@@ -16771,11 +16767,11 @@
       "status": "ok",
       "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/TX.VAL.TECH.MF.ZS?format=json&per_page=100",
       "observation_period": "2025",
-      "fetched_at": "2026-12-25T01:22:43+08:00",
+      "fetched_at": "2026-12-26T01:17:48+08:00",
       "released_at": "2026-12-18",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 359,
+      "age_days": 360,
       "freshness_limit_days": 900,
       "eligible_for_signal": true
     },
@@ -16808,7 +16804,7 @@
       "released_at": "2026-11-17",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 58,
+      "age_days": 59,
       "freshness_limit_days": 75,
       "eligible_for_signal": false,
       "stale_reason": "本次扫描失败，保留上次有效值"
@@ -16861,7 +16857,7 @@
       "action": "updated",
       "reason": "daily",
       "status": "ok",
-      "last_attempt": "2026-12-25"
+      "last_attempt": "2026-12-26"
     },
     {
       "id": "china_gdp",
@@ -16980,7 +16976,7 @@
       "action": "failed",
       "reason": "retry_after_failure",
       "status": "failed",
-      "last_attempt": "2026-12-25"
+      "last_attempt": "2026-12-26"
     },
     {
       "id": "us_nonfarm",
@@ -17013,16 +17009,16 @@
     {
       "id": "us_pce",
       "action": "failed",
-      "reason": "release_window",
+      "reason": "retry_after_failure",
       "status": "failed",
-      "last_attempt": "2026-12-25"
+      "last_attempt": "2026-12-26"
     },
     {
       "id": "us_core_pce",
       "action": "updated",
       "reason": "release_window",
       "status": "ok",
-      "last_attempt": "2026-12-25"
+      "last_attempt": "2026-12-26"
     },
     {
       "id": "us_ism_man",
@@ -17043,14 +17039,14 @@
       "action": "updated",
       "reason": "unknown_calendar_daily_check",
       "status": "ok",
-      "last_attempt": "2026-12-25"
+      "last_attempt": "2026-12-26"
     },
     {
       "id": "global_trade",
       "action": "updated",
       "reason": "unknown_calendar_daily_check",
       "status": "ok",
-      "last_attempt": "2026-12-25"
+      "last_attempt": "2026-12-26"
     },
     {
       "id": "china_rd",
@@ -17064,33 +17060,33 @@
       "action": "updated",
       "reason": "unknown_calendar_daily_check",
       "status": "ok",
-      "last_attempt": "2026-12-25"
+      "last_attempt": "2026-12-26"
     },
     {
       "id": "china_hightech_exports",
       "action": "updated",
       "reason": "unknown_calendar_daily_check",
       "status": "ok",
-      "last_attempt": "2026-12-25"
+      "last_attempt": "2026-12-26"
     },
     {
       "id": "china_hightech_output",
       "action": "failed",
       "reason": "retry_after_failure",
       "status": "failed",
-      "last_attempt": "2026-12-25"
+      "last_attempt": "2026-12-26"
     },
     {
       "id": "china_hightech_investment",
       "action": "failed",
       "reason": "retry_after_failure",
       "status": "failed",
-      "last_attempt": "2026-12-25"
+      "last_attempt": "2026-12-26"
     }
   ],
   "analysis": {
-    "date": "2026-12-25",
-    "generated_at": "2026-12-25T01:22:43+08:00",
+    "date": "2026-12-26",
+    "generated_at": "2026-12-26T01:17:48+08:00",
     "purpose": "基于公开宏观数据生成每日宏观观察报告，不做投资建议",
     "data_freshness": {
       "new_updates_today": [
@@ -17233,7 +17229,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 27,
+        "age_days": 28,
         "freshness_limit_days": 45
       },
       {
@@ -17258,7 +17254,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 27,
+        "age_days": 28,
         "freshness_limit_days": 45
       },
       {
@@ -17283,7 +17279,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 27,
+        "age_days": 28,
         "freshness_limit_days": 45
       },
       {
@@ -17308,7 +17304,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 27,
+        "age_days": 28,
         "freshness_limit_days": 45
       },
       {
@@ -17334,7 +17330,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 27,
+        "age_days": 28,
         "freshness_limit_days": 45
       },
       {
@@ -17359,7 +17355,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 27,
+        "age_days": 28,
         "freshness_limit_days": 45
       },
       {
@@ -17382,7 +17378,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 8,
-        "age_days": 272,
+        "age_days": 273,
         "freshness_limit_days": 120
       },
       {
@@ -17405,7 +17401,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 484,
+        "age_days": 485,
         "freshness_limit_days": 45
       },
       {
@@ -17430,7 +17426,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 27,
+        "age_days": 28,
         "freshness_limit_days": 45
       },
       {
@@ -17455,7 +17451,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 27,
+        "age_days": 28,
         "freshness_limit_days": 45
       },
       {
@@ -17480,7 +17476,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 27,
+        "age_days": 28,
         "freshness_limit_days": 45
       },
       {
@@ -17503,7 +17499,7 @@
         "history_status": "history_insufficient",
         "history_points": 1,
         "history_required": 12,
-        "age_days": 58,
+        "age_days": 59,
         "freshness_limit_days": 45
       },
       {
@@ -17529,7 +17525,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 27,
+        "age_days": 28,
         "freshness_limit_days": 45
       },
       {
@@ -17552,7 +17548,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 362,
+        "age_days": 363,
         "freshness_limit_days": 45
       },
       {
@@ -17577,7 +17573,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 27,
+        "age_days": 28,
         "freshness_limit_days": 45
       },
       {
@@ -17602,7 +17598,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 27,
+        "age_days": 28,
         "freshness_limit_days": 45
       },
       {
@@ -17625,18 +17621,18 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 241,
+        "age_days": 242,
         "freshness_limit_days": 45
       },
       {
         "indicator_id": "usdcny",
         "indicator_name": "USD/CNY",
-        "value": 6.6684,
+        "value": 6.6702,
         "frequency": "daily",
-        "date": "2026-12-24",
-        "observation_period": "2026-12-24",
-        "released_at": "2026-12-24",
-        "fetched_at": "2026-12-25T01:22:43+08:00",
+        "date": "2026-12-25",
+        "observation_period": "2026-12-25",
+        "released_at": "2026-12-25",
+        "fetched_at": "2026-12-26T01:17:48+08:00",
         "value_changed_since_last_run": true,
         "source": "Yahoo Finance / 公开外汇行情",
         "base_change": "flat",
@@ -17656,12 +17652,12 @@
       {
         "indicator_id": "hsi",
         "indicator_name": "恒生指数",
-        "value": 22593.490234,
+        "value": 22697.410156,
         "frequency": "daily",
-        "date": "2026-12-23",
-        "observation_period": "2026-12-23",
-        "released_at": "2026-12-23",
-        "fetched_at": "2026-12-25T01:22:43+08:00",
+        "date": "2026-12-24",
+        "observation_period": "2026-12-24",
+        "released_at": "2026-12-24",
+        "fetched_at": "2026-12-26T01:17:48+08:00",
         "value_changed_since_last_run": true,
         "source": "Yahoo Finance / 恒生指数公司",
         "base_change": "up",
@@ -17673,7 +17669,7 @@
         "status": "current",
         "data_status": "new_update",
         "history_status": "sufficient",
-        "history_points": 246,
+        "history_points": 247,
         "history_required": 20,
         "age_days": 2,
         "freshness_limit_days": 3
@@ -17681,12 +17677,12 @@
       {
         "indicator_id": "china10y",
         "indicator_name": "中国 10 年期国债",
-        "value": 1.5367,
+        "value": 1.5497,
         "frequency": "daily",
-        "date": "2026-12-24",
-        "observation_period": "2026-12-24",
-        "released_at": "2026-12-24",
-        "fetched_at": "2026-12-25T01:22:43+08:00",
+        "date": "2026-12-25",
+        "observation_period": "2026-12-25",
+        "released_at": "2026-12-25",
+        "fetched_at": "2026-12-26T01:17:48+08:00",
         "value_changed_since_last_run": true,
         "source": "中债 / AkShare",
         "base_change": null,
@@ -17709,8 +17705,8 @@
         "date": "2026-10-01",
         "observation_period": "2026-10",
         "released_at": "2026-12-25",
-        "fetched_at": "2026-12-25T01:22:43+08:00",
-        "value_changed_since_last_run": true,
+        "fetched_at": "2026-12-26T01:17:48+08:00",
+        "value_changed_since_last_run": false,
         "source": "荷兰经济政策分析局 CPB",
         "base_change": "up",
         "comparison_method": "yoy_rate_change_and_3_period_trend",
@@ -17721,7 +17717,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 58,
+        "age_days": 59,
         "freshness_limit_days": 45
       },
       {
@@ -17732,7 +17728,7 @@
         "date": "2026-11",
         "observation_period": "2026-11",
         "released_at": "2026-12-08",
-        "fetched_at": "2026-12-25T01:22:43+08:00",
+        "fetched_at": "2026-12-26T01:17:48+08:00",
         "value_changed_since_last_run": false,
         "source": "OECD SDMX",
         "base_change": "down",
@@ -17746,7 +17742,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 27,
+        "age_days": 28,
         "freshness_limit_days": 45
       },
       {
@@ -17769,7 +17765,7 @@
         "history_status": "sufficient",
         "history_points": 46,
         "history_required": 12,
-        "age_days": 27,
+        "age_days": 28,
         "freshness_limit_days": 45
       },
       {
@@ -17792,7 +17788,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 453,
+        "age_days": 454,
         "freshness_limit_days": 45
       },
       {
@@ -17815,7 +17811,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 453,
+        "age_days": 454,
         "freshness_limit_days": 45
       },
       {
@@ -17838,7 +17834,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 58,
+        "age_days": 59,
         "freshness_limit_days": 45
       },
       {
@@ -17863,7 +17859,7 @@
         "history_status": "sufficient",
         "history_points": 58,
         "history_required": 12,
-        "age_days": 27,
+        "age_days": 28,
         "freshness_limit_days": 45
       },
       {
@@ -17886,7 +17882,7 @@
         "history_status": "sufficient",
         "history_points": 46,
         "history_required": 12,
-        "age_days": 27,
+        "age_days": 28,
         "freshness_limit_days": 45
       },
       {
@@ -17897,7 +17893,7 @@
         "date": "2025-08-29",
         "observation_period": "2025-08",
         "released_at": null,
-        "fetched_at": "2026-12-25T01:22:43+08:00",
+        "fetched_at": "2026-12-26T01:17:48+08:00",
         "value_changed_since_last_run": false,
         "source": "BEA / AkShare",
         "base_change": "up",
@@ -17909,7 +17905,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 484,
+        "age_days": 485,
         "freshness_limit_days": 45
       },
       {
@@ -17934,30 +17930,30 @@
         "history_status": "sufficient",
         "history_points": 58,
         "history_required": 12,
-        "age_days": 27,
+        "age_days": 28,
         "freshness_limit_days": 45
       },
       {
         "indicator_id": "us10y",
         "indicator_name": "美国 10 年期国债",
-        "value": 5.03,
+        "value": 5.04,
         "frequency": "daily",
-        "date": "2026-12-23",
-        "observation_period": "2026-12-23",
-        "released_at": "2026-12-23",
-        "fetched_at": "2026-12-25T01:22:43+08:00",
+        "date": "2026-12-24",
+        "observation_period": "2026-12-24",
+        "released_at": "2026-12-24",
+        "fetched_at": "2026-12-26T01:17:48+08:00",
         "value_changed_since_last_run": true,
         "source": "U.S. Department of the Treasury",
-        "base_change": "up",
+        "base_change": "flat",
         "comparison_method": "5d_20d_direction",
-        "indicator_score": -1,
+        "indicator_score": 0,
         "dimension_contributions": {
-          "external_financial_pressure": -1
+          "external_financial_pressure": 0
         },
         "status": "current",
         "data_status": "new_update",
         "history_status": "sufficient",
-        "history_points": 245,
+        "history_points": 246,
         "history_required": 20,
         "age_days": 2,
         "freshness_limit_days": 3
@@ -17965,24 +17961,24 @@
       {
         "indicator_id": "us2y",
         "indicator_name": "美国 2 年期国债",
-        "value": 4.86,
+        "value": 4.85,
         "frequency": "daily",
-        "date": "2026-12-23",
-        "observation_period": "2026-12-23",
-        "released_at": "2026-12-23",
-        "fetched_at": "2026-12-25T01:22:43+08:00",
+        "date": "2026-12-24",
+        "observation_period": "2026-12-24",
+        "released_at": "2026-12-24",
+        "fetched_at": "2026-12-26T01:17:48+08:00",
         "value_changed_since_last_run": true,
         "source": "U.S. Department of the Treasury",
-        "base_change": "up",
+        "base_change": "flat",
         "comparison_method": "5d_20d_direction",
-        "indicator_score": -1,
+        "indicator_score": 0,
         "dimension_contributions": {
-          "external_financial_pressure": -1
+          "external_financial_pressure": 0
         },
         "status": "current",
         "data_status": "new_update",
         "history_status": "sufficient",
-        "history_points": 245,
+        "history_points": 246,
         "history_required": 20,
         "age_days": 2,
         "freshness_limit_days": 3
@@ -17990,17 +17986,17 @@
       {
         "indicator_id": "brent",
         "indicator_name": "Brent 原油",
-        "value": 88.25,
+        "value": 90.800003,
         "frequency": "daily",
         "date": "2026-12-24",
         "observation_period": "2026-12-24",
         "released_at": "2026-12-24",
-        "fetched_at": "2026-12-25T01:22:43+08:00",
+        "fetched_at": "2026-12-26T01:17:48+08:00",
         "value_changed_since_last_run": true,
         "source": "Yahoo Finance / ICE Brent",
-        "base_change": "down",
+        "base_change": "flat",
         "comparison_method": "5d_20d_direction",
-        "indicator_score": -1,
+        "indicator_score": 0,
         "dimension_contributions": {
           "global_demand": 0,
           "price_pressure": 0
@@ -18008,20 +18004,20 @@
         "status": "current",
         "data_status": "new_update",
         "history_status": "sufficient",
-        "history_points": 252,
+        "history_points": 251,
         "history_required": 20,
-        "age_days": 1,
+        "age_days": 2,
         "freshness_limit_days": 3
       },
       {
         "indicator_id": "vix",
         "indicator_name": "VIX",
-        "value": 14.97,
+        "value": 14.82,
         "frequency": "daily",
         "date": "2026-12-24",
         "observation_period": "2026-12-24",
         "released_at": "2026-12-24",
-        "fetched_at": "2026-12-25T01:22:43+08:00",
+        "fetched_at": "2026-12-26T01:17:48+08:00",
         "value_changed_since_last_run": true,
         "source": "Yahoo Finance / CBOE",
         "base_change": "down",
@@ -18033,20 +18029,20 @@
         "status": "current",
         "data_status": "new_update",
         "history_status": "sufficient",
-        "history_points": 255,
+        "history_points": 254,
         "history_required": 20,
-        "age_days": 1,
+        "age_days": 2,
         "freshness_limit_days": 3
       },
       {
         "indicator_id": "dxy",
         "indicator_name": "美元指数",
-        "value": 106.053001,
+        "value": 106.059998,
         "frequency": "daily",
         "date": "2026-12-24",
         "observation_period": "2026-12-24",
         "released_at": "2026-12-24",
-        "fetched_at": "2026-12-25T01:22:43+08:00",
+        "fetched_at": "2026-12-26T01:17:48+08:00",
         "value_changed_since_last_run": true,
         "source": "Yahoo Finance / ICE DXY",
         "base_change": "flat",
@@ -18058,20 +18054,20 @@
         "status": "current",
         "data_status": "new_update",
         "history_status": "sufficient",
-        "history_points": 252,
+        "history_points": 251,
         "history_required": 20,
-        "age_days": 1,
+        "age_days": 2,
         "freshness_limit_days": 3
       },
       {
         "indicator_id": "copper",
         "indicator_name": "铜",
-        "value": 5.5165,
+        "value": 5.455,
         "frequency": "daily",
         "date": "2026-12-24",
         "observation_period": "2026-12-24",
         "released_at": "2026-12-24",
-        "fetched_at": "2026-12-25T01:22:43+08:00",
+        "fetched_at": "2026-12-26T01:17:48+08:00",
         "value_changed_since_last_run": true,
         "source": "Yahoo Finance / COMEX",
         "base_change": "up",
@@ -18084,9 +18080,9 @@
         "status": "current",
         "data_status": "new_update",
         "history_status": "sufficient",
-        "history_points": 252,
+        "history_points": 251,
         "history_required": 20,
-        "age_days": 1,
+        "age_days": 2,
         "freshness_limit_days": 3
       },
       {
@@ -18109,7 +18105,7 @@
         "history_status": "sufficient",
         "history_points": 28,
         "history_required": 3,
-        "age_days": 1090,
+        "age_days": 1091,
         "freshness_limit_days": 450
       },
       {
@@ -18120,7 +18116,7 @@
         "date": "2024",
         "observation_period": "2024",
         "released_at": "2026-10-10",
-        "fetched_at": "2026-12-25T01:22:43+08:00",
+        "fetched_at": "2026-12-26T01:17:48+08:00",
         "value_changed_since_last_run": false,
         "source": "世界银行 / WIPO",
         "base_change": "up",
@@ -18132,7 +18128,7 @@
         "history_status": "sufficient",
         "history_points": 40,
         "history_required": 3,
-        "age_days": 724,
+        "age_days": 725,
         "freshness_limit_days": 450
       },
       {
@@ -18155,7 +18151,7 @@
         "history_status": "history_insufficient",
         "history_points": 1,
         "history_required": 12,
-        "age_days": 58,
+        "age_days": 59,
         "freshness_limit_days": 45
       },
       {
@@ -18166,7 +18162,7 @@
         "date": "2025",
         "observation_period": "2025",
         "released_at": "2026-12-18",
-        "fetched_at": "2026-12-25T01:22:43+08:00",
+        "fetched_at": "2026-12-26T01:17:48+08:00",
         "value_changed_since_last_run": false,
         "source": "世界银行 / 海关总署",
         "base_change": "flat",
@@ -18180,7 +18176,7 @@
         "history_status": "sufficient",
         "history_points": 19,
         "history_required": 3,
-        "age_days": 359,
+        "age_days": 360,
         "freshness_limit_days": 450
       },
       {
@@ -18203,7 +18199,7 @@
         "history_status": "history_insufficient",
         "history_points": 1,
         "history_required": 12,
-        "age_days": 58,
+        "age_days": 59,
         "freshness_limit_days": 45
       }
     ],
@@ -18211,15 +18207,15 @@
       {
         "dimension_id": "external_financial_pressure",
         "dimension_name": "外部金融压力",
-        "score": -0.13,
+        "score": 0.22,
         "label": "外部金融中性",
-        "confidence": "中",
-        "evidence_quality": "medium",
+        "confidence": "高",
+        "evidence_quality": "strong",
         "can_enter_summary": false,
         "can_be_macro_state": true,
         "coverage": 0.83,
         "freshness": 1.0,
-        "agreement": 0.43,
+        "agreement": 0.78,
         "core_coverage": 1.0,
         "history_coverage": 1.0,
         "usable_core_indicators": 4,
@@ -18228,10 +18224,7 @@
         "top_positive_drivers": [
           "VIX改善"
         ],
-        "top_negative_drivers": [
-          "美国 10 年期国债走弱",
-          "美国 2 年期国债走弱"
-        ],
+        "top_negative_drivers": [],
         "updated_indicators": [
           "美国 10 年期国债",
           "美元指数",
@@ -18577,7 +18570,7 @@
         "conclusion": "观察信号：外部条件与中国资产信号分化；暂不作为主判断，仍需后续数据确认。",
         "relation_type": "watch",
         "evidence": [
-          "外部金融压力：外部金融中性（-0.13）",
+          "外部金融压力：外部金融中性（0.22）",
           "中国资产合成方向：1"
         ],
         "risk_note": "市场价格反映预期，不能替代基本面数据。",
@@ -18660,33 +18653,33 @@
     "important_data_updates": [
       {
         "indicator": "USD/CNY",
-        "date": "2026-12-24",
+        "date": "2026-12-25",
         "score": 0
       },
       {
         "indicator": "恒生指数",
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "score": 1
       },
       {
         "indicator": "中国 10 年期国债",
-        "date": "2026-12-24",
+        "date": "2026-12-25",
         "score": null
       },
       {
         "indicator": "美国 10 年期国债",
-        "date": "2026-12-23",
-        "score": -1
+        "date": "2026-12-24",
+        "score": 0
       },
       {
         "indicator": "美国 2 年期国债",
-        "date": "2026-12-23",
-        "score": -1
+        "date": "2026-12-24",
+        "score": 0
       },
       {
         "indicator": "Brent 原油",
         "date": "2026-12-24",
-        "score": -1
+        "score": 0
       },
       {
         "indicator": "VIX",
@@ -18739,40 +18732,22 @@
     ],
     "raw_key_values_summary": [
       {
-        "indicator": "Brent 原油",
+        "indicator": "恒生指数",
         "date": "2026-12-24",
-        "value": 88.25,
-        "score": -1
+        "value": 22697.410156,
+        "score": 1
       },
       {
         "indicator": "VIX",
         "date": "2026-12-24",
-        "value": 14.97,
+        "value": 14.82,
         "score": 1
       },
       {
         "indicator": "铜",
         "date": "2026-12-24",
-        "value": 5.5165,
+        "value": 5.455,
         "score": 1
-      },
-      {
-        "indicator": "恒生指数",
-        "date": "2026-12-23",
-        "value": 22593.490234,
-        "score": 1
-      },
-      {
-        "indicator": "美国 10 年期国债",
-        "date": "2026-12-23",
-        "value": 5.03,
-        "score": -1
-      },
-      {
-        "indicator": "美国 2 年期国债",
-        "date": "2026-12-23",
-        "value": 4.86,
-        "score": -1
       },
       {
         "indicator": "中国 CPI",
@@ -18808,6 +18783,24 @@
         "indicator": "固定资产投资",
         "date": "2026年11月份",
         "value": -13.78,
+        "score": 1
+      },
+      {
+        "indicator": "工业增加值",
+        "date": "2026年11月份",
+        "value": 4.6,
+        "score": -1
+      },
+      {
+        "indicator": "新增人民币贷款",
+        "date": "2026年11月份",
+        "value": 713.0,
+        "score": -1
+      },
+      {
+        "indicator": "社会消费品零售",
+        "date": "2026年11月份",
+        "value": 0.5,
         "score": 1
       }
     ],
