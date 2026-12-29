@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "dimension_scores": [
     {
       "dimension_id": "external_financial_pressure",
       "dimension_name": "外部金融压力",
-      "score": 0.0,
+      "score": -0.22,
       "label": "外部金融中性",
       "confidence": "中",
       "evidence_quality": "medium",
@@ -12,7 +12,7 @@
       "can_be_macro_state": true,
       "coverage": 0.83,
       "freshness": 1.0,
-      "agreement": 0.57,
+      "agreement": 0.35,
       "core_coverage": 1.0,
       "history_coverage": 1.0,
       "usable_core_indicators": 4,
@@ -22,14 +22,13 @@
         "VIX改善"
       ],
       "top_negative_drivers": [
-        "美国 10 年期国债走弱"
+        "美国 10 年期国债走弱",
+        "美元指数走弱"
       ],
       "updated_indicators": [
-        "美国 10 年期国债",
         "美元指数",
         "VIX",
-        "USD/CNY",
-        "美国 2 年期国债"
+        "USD/CNY"
       ],
       "stale_indicators": [],
       "missing_indicators": [
@@ -114,15 +113,15 @@
     {
       "dimension_id": "china_domestic_demand",
       "dimension_name": "中国内需 / 居民需求",
-      "score": 1.0,
+      "score": 0.9,
       "label": "内需改善",
-      "confidence": "低",
-      "evidence_quality": "weak",
-      "can_enter_summary": false,
-      "can_be_macro_state": false,
-      "coverage": 0.33,
-      "freshness": 0.6,
-      "agreement": 1.0,
+      "confidence": "中",
+      "evidence_quality": "medium",
+      "can_enter_summary": true,
+      "can_be_macro_state": true,
+      "coverage": 0.44,
+      "freshness": 0.8,
+      "agreement": 0.9,
       "core_coverage": 0.67,
       "history_coverage": 1.0,
       "usable_core_indicators": 2,
@@ -134,10 +133,11 @@
         "固定资产投资改善"
       ],
       "top_negative_drivers": [],
-      "updated_indicators": [],
-      "stale_indicators": [
-        "城镇调查失业率",
+      "updated_indicators": [
         "恒生指数"
+      ],
+      "stale_indicators": [
+        "城镇调查失业率"
       ],
       "missing_indicators": [
         "china_youth_unemployment",
@@ -292,16 +292,16 @@
     {
       "relation_id": "production_vs_domestic_demand",
       "relation_name": "生产 vs 内需",
-      "conclusion": "观察信号：生产与内需信号尚未形成明确共振；暂不作为主判断，仍需后续数据确认。",
-      "relation_type": "watch",
+      "conclusion": "生产与内需信号尚未形成明确共振",
+      "relation_type": "formal",
       "evidence": [
         "中国生产 / 景气：生产平稳（-0.21）",
-        "中国内需 / 居民需求：内需改善（1.0）"
+        "中国内需 / 居民需求：内需改善（0.9）"
       ],
       "risk_note": "中性区间不等于没有变化，需结合最新月度数据。",
-      "confidence": "低",
-      "evidence_quality": "weak",
-      "can_enter_summary": false
+      "confidence": "中",
+      "evidence_quality": "medium",
+      "can_enter_summary": true
     },
     {
       "relation_id": "credit_vs_domestic_demand",
@@ -310,7 +310,7 @@
       "relation_type": "watch",
       "evidence": [
         "信用扩张：信用偏弱（-0.62）",
-        "中国内需 / 居民需求：内需改善（1.0）"
+        "中国内需 / 居民需求：内需改善（0.9）"
       ],
       "risk_note": "社融总量改善不必然代表居民与企业融资需求改善。",
       "confidence": "低",
@@ -334,17 +334,17 @@
     {
       "relation_id": "growth_vs_price",
       "relation_name": "增长 vs 价格",
-      "conclusion": "观察信号：增长与价格信号分化；暂不作为主判断，仍需后续数据确认。",
-      "relation_type": "watch",
+      "conclusion": "增长与价格信号分化",
+      "relation_type": "formal",
       "evidence": [
         "中国生产 / 景气：生产平稳（-0.21）",
-        "中国内需 / 居民需求：内需改善（1.0）",
+        "中国内需 / 居民需求：内需改善（0.9）",
         "价格 / 通胀通缩压力：价格平稳 / 分化（0.2）"
       ],
       "risk_note": "价格变化需区分需求修复与供给、能源冲击。",
-      "confidence": "低",
-      "evidence_quality": "weak",
-      "can_enter_summary": false
+      "confidence": "中",
+      "evidence_quality": "medium",
+      "can_enter_summary": true
     },
     {
       "relation_id": "global_demand_vs_china_exports",
@@ -363,10 +363,10 @@
     {
       "relation_id": "external_financial_pressure_vs_china_assets",
       "relation_name": "外部金融压力 vs 中国资产",
-      "conclusion": "数据不足：外部条件与中国资产信号分化，暂不能形成关系判断。",
-      "relation_type": "insufficient",
+      "conclusion": "观察信号：外部条件与中国资产信号分化；暂不作为主判断，仍需后续数据确认。",
+      "relation_type": "watch",
       "evidence": [
-        "外部金融压力：外部金融中性（0.0）",
+        "外部金融压力：外部金融中性（-0.22）",
         "中国资产合成方向：0"
       ],
       "risk_note": "市场价格反映预期，不能替代基本面数据。",
@@ -440,42 +440,37 @@
   "important_data_updates": [
     {
       "indicator": "USD/CNY",
+      "date": "2026-12-29",
+      "score": 0
+    },
+    {
+      "indicator": "恒生指数",
       "date": "2026-12-28",
       "score": 0
     },
     {
       "indicator": "中国 10 年期国债",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "score": null
     },
     {
-      "indicator": "美国 10 年期国债",
-      "date": "2026-12-28",
-      "score": -1
-    },
-    {
-      "indicator": "美国 2 年期国债",
-      "date": "2026-12-28",
-      "score": 0
-    },
-    {
       "indicator": "Brent 原油",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "score": -1
     },
     {
       "indicator": "VIX",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "score": 1
     },
     {
       "indicator": "美元指数",
-      "date": "2026-12-28",
-      "score": 0
+      "date": "2026-12-29",
+      "score": -1
     },
     {
       "indicator": "铜",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "score": 0
     }
   ],
@@ -485,7 +480,6 @@
     "城镇调查失业率",
     "房地产景气指数",
     "社会融资规模增量",
-    "恒生指数",
     "CPB 全球贸易量",
     "美国 ISM 制造业 PMI",
     "美国 ISM 服务业 PMI",
@@ -514,9 +508,9 @@
     "china_triadic_patents"
   ],
   "data_status_summary": {
-    "new_update": 8,
-    "current_valid": 18,
-    "stale": 15,
+    "new_update": 7,
+    "current_valid": 20,
+    "stale": 14,
     "missing": 17,
     "history_insufficient": 0
   },
