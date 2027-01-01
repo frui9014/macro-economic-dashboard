@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generated_at": "2027-01-01T01:59:17+08:00",
-    "generated_label": "2027-01-01 01:59",
+    "generated_at": "2027-01-02T02:22:04+08:00",
+    "generated_label": "2027-01-02 02:22",
     "timezone": "Asia/Shanghai",
     "scheduled_time": "18:30",
     "status": "partial",
-    "error_count": 7,
-    "indicator_count": 41,
+    "error_count": 6,
+    "indicator_count": 39,
     "registered_count": 42,
-    "scan_count": 41,
-    "fresh_count": 33,
+    "scan_count": 23,
+    "fresh_count": 31,
     "stale_count": 8,
     "notice": "用于宏观学习与公共政策研究，不构成投资建议。"
   },
@@ -329,7 +329,7 @@
       "released_at": "2026-12-15",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 34,
+      "age_days": 35,
       "freshness_limit_days": 75,
       "eligible_for_signal": true
     },
@@ -598,7 +598,7 @@
       "released_at": "2026-12-15",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 34,
+      "age_days": 35,
       "freshness_limit_days": 75,
       "eligible_for_signal": true
     },
@@ -867,7 +867,7 @@
       "released_at": "2026-12-10",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 34,
+      "age_days": 35,
       "freshness_limit_days": 75,
       "eligible_for_signal": true
     },
@@ -1136,7 +1136,7 @@
       "released_at": "2026-12-10",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 34,
+      "age_days": 35,
       "freshness_limit_days": 75,
       "eligible_for_signal": true
     },
@@ -1405,7 +1405,7 @@
       "released_at": "2026-12-09",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 34,
+      "age_days": 35,
       "freshness_limit_days": 75,
       "eligible_for_signal": true
     },
@@ -1670,11 +1670,11 @@
       "status": "ok",
       "source_url": "#",
       "observation_period": "2026-12",
-      "fetched_at": "2027-01-01T01:59:17+08:00",
+      "fetched_at": "2027-01-02T02:22:04+08:00",
       "released_at": "2027-01-01",
-      "value_changed_since_last_run": true,
+      "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 4,
+      "age_days": 5,
       "freshness_limit_days": 75,
       "eligible_for_signal": true
     },
@@ -1943,7 +1943,7 @@
       "released_at": "2026-10-20",
       "value_changed_since_last_run": false,
       "freshness_status": "stale",
-      "age_days": 279,
+      "age_days": 280,
       "freshness_limit_days": 160,
       "eligible_for_signal": false
     },
@@ -2212,7 +2212,7 @@
       "released_at": null,
       "value_changed_since_last_run": false,
       "freshness_status": "stale",
-      "age_days": 491,
+      "age_days": 492,
       "freshness_limit_days": 75,
       "eligible_for_signal": false
     },
@@ -2481,7 +2481,7 @@
       "released_at": "2026-12-09",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 34,
+      "age_days": 35,
       "freshness_limit_days": 75,
       "eligible_for_signal": true
     },
@@ -2746,11 +2746,11 @@
       "status": "ok",
       "source_url": "#",
       "observation_period": "2026-12",
-      "fetched_at": "2027-01-01T01:59:17+08:00",
+      "fetched_at": "2027-01-02T02:22:04+08:00",
       "released_at": "2027-01-01",
-      "value_changed_since_last_run": true,
+      "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 4,
+      "age_days": 5,
       "freshness_limit_days": 75,
       "eligible_for_signal": true
     },
@@ -3019,7 +3019,7 @@
       "released_at": "2026-12-15",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 34,
+      "age_days": 35,
       "freshness_limit_days": 75,
       "eligible_for_signal": true
     },
@@ -3052,7 +3052,7 @@
       "released_at": "2026-11-17",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 65,
+      "age_days": 66,
       "freshness_limit_days": 75,
       "eligible_for_signal": false,
       "stale_reason": "本次扫描失败，保留上次有效值"
@@ -3322,7 +3322,7 @@
       "released_at": "2026-12-16",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 34,
+      "age_days": 35,
       "freshness_limit_days": 75,
       "eligible_for_signal": true
     },
@@ -3591,7 +3591,7 @@
       "released_at": null,
       "value_changed_since_last_run": false,
       "freshness_status": "stale",
-      "age_days": 369,
+      "age_days": 370,
       "freshness_limit_days": 75,
       "eligible_for_signal": false
     },
@@ -3860,7 +3860,7 @@
       "released_at": "2026-12-15",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 34,
+      "age_days": 35,
       "freshness_limit_days": 75,
       "eligible_for_signal": true
     },
@@ -4129,7 +4129,7 @@
       "released_at": "2026-12-15",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 34,
+      "age_days": 35,
       "freshness_limit_days": 75,
       "eligible_for_signal": true
     },
@@ -4398,7 +4398,7 @@
       "released_at": null,
       "value_changed_since_last_run": false,
       "freshness_status": "stale",
-      "age_days": 248,
+      "age_days": 249,
       "freshness_limit_days": 75,
       "eligible_for_signal": false
     },
@@ -4406,13 +4406,13 @@
       "id": "usdcny",
       "name": "USD/CNY",
       "group": "中国市场",
-      "value": 6.6536,
+      "value": 6.6543,
       "unit": "人民币/美元",
       "decimals": 4,
-      "date": "2026-12-31",
-      "day_change": -0.7696,
-      "five_change": -0.7696,
-      "twenty_change": -0.1456,
+      "date": "2027-01-01",
+      "day_change": -0.7591,
+      "five_change": -0.7591,
+      "twenty_change": -0.0946,
       "change_unit": "%",
       "direction": "down",
       "reason": "数值上升表示人民币对美元走弱，需结合美元指数共同判断。",
@@ -4422,10 +4422,6 @@
       "frequency": "daily",
       "frequency_en": "Daily",
       "history": [
-        {
-          "date": "2025-12-31",
-          "value": 6.9961
-        },
         {
           "date": "2026-01-02",
           "value": 6.9961
@@ -5460,13 +5456,17 @@
         },
         {
           "date": "2026-12-31",
-          "value": 6.6536
+          "value": 6.7052
+        },
+        {
+          "date": "2027-01-01",
+          "value": 6.6543
         }
       ],
       "status": "ok",
-      "observation_period": "2026-12-31",
-      "fetched_at": "2027-01-01T01:59:17+08:00",
-      "released_at": "2026-12-31",
+      "observation_period": "2027-01-01",
+      "fetched_at": "2027-01-02T02:22:04+08:00",
+      "released_at": "2027-01-01",
       "value_changed_since_last_run": true,
       "freshness_status": "current",
       "age_days": 1,
@@ -5477,13 +5477,13 @@
       "id": "hsi",
       "name": "恒生指数",
       "group": "中国市场",
-      "value": 22723.810547,
+      "value": 22773.480469,
       "unit": "点",
       "decimals": 2,
-      "date": "2026-12-30",
-      "day_change": 1.0123,
-      "five_change": 2.2182,
-      "twenty_change": -0.3381,
+      "date": "2026-12-31",
+      "day_change": 0.2186,
+      "five_change": 0.7966,
+      "twenty_change": 0.4859,
       "change_unit": "%",
       "direction": "up",
       "reason": "同时受中国增长预期和全球美元流动性影响。",
@@ -6480,12 +6480,16 @@
         {
           "date": "2026-12-30",
           "value": 22723.810547
+        },
+        {
+          "date": "2026-12-31",
+          "value": 22773.480469
         }
       ],
       "status": "ok",
-      "observation_period": "2026-12-30",
-      "fetched_at": "2027-01-01T01:59:17+08:00",
-      "released_at": "2026-12-30",
+      "observation_period": "2026-12-31",
+      "fetched_at": "2027-01-02T02:22:04+08:00",
+      "released_at": "2026-12-31",
       "value_changed_since_last_run": true,
       "freshness_status": "current",
       "age_days": 2,
@@ -7553,11 +7557,11 @@
       "status": "ok",
       "source_url": "#",
       "observation_period": "2026-12-31",
-      "fetched_at": "2027-01-01T01:59:17+08:00",
+      "fetched_at": "2027-01-02T02:22:04+08:00",
       "released_at": "2026-12-31",
-      "value_changed_since_last_run": true,
+      "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 1,
+      "age_days": 2,
       "freshness_limit_days": 7,
       "eligible_for_signal": true
     },
@@ -7823,11 +7827,11 @@
       "source_url": "https://www.cpb.nl/system/files/cpbmedia/cpb-world-trade-monitor-october-2026.xlsx",
       "freshness_limit_days": 120,
       "observation_period": "2026-10",
-      "fetched_at": "2027-01-01T01:59:17+08:00",
+      "fetched_at": "2027-01-02T02:22:04+08:00",
       "released_at": "2026-12-25",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 65,
+      "age_days": 66,
       "eligible_for_signal": true
     },
     {
@@ -8091,11 +8095,11 @@
       "status": "ok",
       "source_url": "https://sdmx.oecd.org/public/rest/v1/data/OECD.SDD.STES,DSD_STES@DF_CLI,4.1/G20.M.LI.IX._Z.AA.IX._Z.H?startPeriod=2018-01",
       "observation_period": "2026-11",
-      "fetched_at": "2027-01-01T01:59:17+08:00",
+      "fetched_at": "2027-01-02T02:22:04+08:00",
       "released_at": "2026-12-08",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 34,
+      "age_days": 35,
       "freshness_limit_days": 75,
       "eligible_for_signal": true
     },
@@ -8308,7 +8312,7 @@
       "released_at": "2026-12-11",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 34,
+      "age_days": 35,
       "freshness_limit_days": 75,
       "eligible_for_signal": true
     },
@@ -8573,11 +8577,11 @@
       "status": "ok",
       "source_url": "#",
       "observation_period": "2025-09",
-      "fetched_at": "2027-01-01T01:59:17+08:00",
+      "fetched_at": "2027-01-02T02:22:04+08:00",
       "released_at": null,
       "value_changed_since_last_run": false,
       "freshness_status": "stale",
-      "age_days": 460,
+      "age_days": 461,
       "freshness_limit_days": 75,
       "eligible_for_signal": false
     },
@@ -8846,7 +8850,7 @@
       "released_at": null,
       "value_changed_since_last_run": false,
       "freshness_status": "stale",
-      "age_days": 460,
+      "age_days": 461,
       "freshness_limit_days": 75,
       "eligible_for_signal": false
     },
@@ -9115,7 +9119,7 @@
       "released_at": "2026-11-29",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 65,
+      "age_days": 66,
       "freshness_limit_days": 75,
       "eligible_for_signal": false,
       "stale_reason": "本次扫描失败，保留上次有效值"
@@ -9137,54 +9141,6 @@
       "forecast": null,
       "decimals": 2,
       "history": [
-        {
-          "date": "2022-01-01",
-          "value": 4.0
-        },
-        {
-          "date": "2022-02-01",
-          "value": 3.9
-        },
-        {
-          "date": "2022-03-01",
-          "value": 3.7
-        },
-        {
-          "date": "2022-04-01",
-          "value": 3.7
-        },
-        {
-          "date": "2022-05-01",
-          "value": 3.6
-        },
-        {
-          "date": "2022-06-01",
-          "value": 3.6
-        },
-        {
-          "date": "2022-07-01",
-          "value": 3.5
-        },
-        {
-          "date": "2022-08-01",
-          "value": 3.6
-        },
-        {
-          "date": "2022-09-01",
-          "value": 3.5
-        },
-        {
-          "date": "2022-10-01",
-          "value": 3.6
-        },
-        {
-          "date": "2022-11-01",
-          "value": 3.6
-        },
-        {
-          "date": "2022-12-01",
-          "value": 3.5
-        },
         {
           "date": "2023-01-01",
           "value": 3.5
@@ -9373,11 +9329,11 @@
       "status": "ok",
       "source_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
       "observation_period": "2026-11",
-      "fetched_at": "2027-01-01T01:59:17+08:00",
+      "fetched_at": "2027-01-02T02:22:04+08:00",
       "released_at": "2026-12-05",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 34,
+      "age_days": 35,
       "freshness_limit_days": 75,
       "eligible_for_signal": true
     },
@@ -9590,7 +9546,7 @@
       "released_at": "2026-12-11",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 34,
+      "age_days": 35,
       "freshness_limit_days": 75,
       "eligible_for_signal": true
     },
@@ -9859,7 +9815,7 @@
       "released_at": null,
       "value_changed_since_last_run": false,
       "freshness_status": "stale",
-      "age_days": 491,
+      "age_days": 492,
       "freshness_limit_days": 75,
       "eligible_for_signal": false
     },
@@ -9880,54 +9836,6 @@
       "forecast": null,
       "decimals": 2,
       "history": [
-        {
-          "date": "2022-02-01",
-          "value": 81.9
-        },
-        {
-          "date": "2022-03-01",
-          "value": 49.0
-        },
-        {
-          "date": "2022-04-01",
-          "value": 30.8
-        },
-        {
-          "date": "2022-05-01",
-          "value": 30.1
-        },
-        {
-          "date": "2022-06-01",
-          "value": 43.4
-        },
-        {
-          "date": "2022-07-01",
-          "value": 71.4
-        },
-        {
-          "date": "2022-08-01",
-          "value": 29.0
-        },
-        {
-          "date": "2022-09-01",
-          "value": 22.0
-        },
-        {
-          "date": "2022-10-01",
-          "value": 35.7
-        },
-        {
-          "date": "2022-11-01",
-          "value": 30.3
-        },
-        {
-          "date": "2022-12-01",
-          "value": 10.0
-        },
-        {
-          "date": "2023-01-01",
-          "value": 43.4
-        },
         {
           "date": "2023-02-01",
           "value": 29.0
@@ -10116,2081 +10024,25 @@
       "status": "ok",
       "source_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
       "observation_period": "2026-11",
-      "fetched_at": "2027-01-01T01:59:17+08:00",
+      "fetched_at": "2027-01-02T02:22:04+08:00",
       "released_at": "2026-12-05",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 34,
+      "age_days": 35,
       "freshness_limit_days": 75,
       "eligible_for_signal": true
-    },
-    {
-      "id": "us10y",
-      "name": "美国 10 年期国债",
-      "group": "全球利率",
-      "value": 5.06,
-      "unit": "%",
-      "decimals": 2,
-      "date": "2026-12-30",
-      "day_change": -1.0,
-      "five_change": 4.0,
-      "twenty_change": 0.0,
-      "change_unit": "bp",
-      "direction": "down",
-      "reason": "美国国债收益率是全球资产定价和美元金融条件的重要锚。",
-      "consequence": "若持续回落，全球金融条件可能边际缓和，但也可能反映增长担忧。",
-      "source": "U.S. Department of the Treasury",
-      "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
-      "frequency": "daily",
-      "frequency_en": "Daily",
-      "history": [
-        {
-          "date": "2026-01-02",
-          "value": 4.19
-        },
-        {
-          "date": "2026-01-05",
-          "value": 4.17
-        },
-        {
-          "date": "2026-01-06",
-          "value": 4.18
-        },
-        {
-          "date": "2026-01-07",
-          "value": 4.15
-        },
-        {
-          "date": "2026-01-08",
-          "value": 4.19
-        },
-        {
-          "date": "2026-01-09",
-          "value": 4.18
-        },
-        {
-          "date": "2026-01-12",
-          "value": 4.19
-        },
-        {
-          "date": "2026-01-13",
-          "value": 4.18
-        },
-        {
-          "date": "2026-01-14",
-          "value": 4.15
-        },
-        {
-          "date": "2026-01-15",
-          "value": 4.17
-        },
-        {
-          "date": "2026-01-16",
-          "value": 4.24
-        },
-        {
-          "date": "2026-01-20",
-          "value": 4.3
-        },
-        {
-          "date": "2026-01-21",
-          "value": 4.26
-        },
-        {
-          "date": "2026-01-22",
-          "value": 4.26
-        },
-        {
-          "date": "2026-01-23",
-          "value": 4.24
-        },
-        {
-          "date": "2026-01-26",
-          "value": 4.22
-        },
-        {
-          "date": "2026-01-27",
-          "value": 4.24
-        },
-        {
-          "date": "2026-01-28",
-          "value": 4.26
-        },
-        {
-          "date": "2026-01-29",
-          "value": 4.24
-        },
-        {
-          "date": "2026-01-30",
-          "value": 4.26
-        },
-        {
-          "date": "2026-02-02",
-          "value": 4.29
-        },
-        {
-          "date": "2026-02-03",
-          "value": 4.28
-        },
-        {
-          "date": "2026-02-04",
-          "value": 4.29
-        },
-        {
-          "date": "2026-02-05",
-          "value": 4.21
-        },
-        {
-          "date": "2026-02-06",
-          "value": 4.22
-        },
-        {
-          "date": "2026-02-09",
-          "value": 4.22
-        },
-        {
-          "date": "2026-02-10",
-          "value": 4.16
-        },
-        {
-          "date": "2026-02-11",
-          "value": 4.18
-        },
-        {
-          "date": "2026-02-12",
-          "value": 4.09
-        },
-        {
-          "date": "2026-02-13",
-          "value": 4.04
-        },
-        {
-          "date": "2026-02-17",
-          "value": 4.05
-        },
-        {
-          "date": "2026-02-18",
-          "value": 4.09
-        },
-        {
-          "date": "2026-02-19",
-          "value": 4.08
-        },
-        {
-          "date": "2026-02-20",
-          "value": 4.08
-        },
-        {
-          "date": "2026-02-23",
-          "value": 4.03
-        },
-        {
-          "date": "2026-02-24",
-          "value": 4.04
-        },
-        {
-          "date": "2026-02-25",
-          "value": 4.05
-        },
-        {
-          "date": "2026-02-26",
-          "value": 4.02
-        },
-        {
-          "date": "2026-02-27",
-          "value": 3.97
-        },
-        {
-          "date": "2026-03-02",
-          "value": 4.05
-        },
-        {
-          "date": "2026-03-03",
-          "value": 4.06
-        },
-        {
-          "date": "2026-03-04",
-          "value": 4.09
-        },
-        {
-          "date": "2026-03-05",
-          "value": 4.13
-        },
-        {
-          "date": "2026-03-06",
-          "value": 4.15
-        },
-        {
-          "date": "2026-03-09",
-          "value": 4.12
-        },
-        {
-          "date": "2026-03-10",
-          "value": 4.15
-        },
-        {
-          "date": "2026-03-11",
-          "value": 4.21
-        },
-        {
-          "date": "2026-03-12",
-          "value": 4.27
-        },
-        {
-          "date": "2026-03-13",
-          "value": 4.28
-        },
-        {
-          "date": "2026-03-16",
-          "value": 4.23
-        },
-        {
-          "date": "2026-03-17",
-          "value": 4.2
-        },
-        {
-          "date": "2026-03-18",
-          "value": 4.26
-        },
-        {
-          "date": "2026-03-19",
-          "value": 4.25
-        },
-        {
-          "date": "2026-03-20",
-          "value": 4.39
-        },
-        {
-          "date": "2026-03-23",
-          "value": 4.34
-        },
-        {
-          "date": "2026-03-24",
-          "value": 4.39
-        },
-        {
-          "date": "2026-03-25",
-          "value": 4.33
-        },
-        {
-          "date": "2026-03-26",
-          "value": 4.42
-        },
-        {
-          "date": "2026-03-27",
-          "value": 4.44
-        },
-        {
-          "date": "2026-03-30",
-          "value": 4.35
-        },
-        {
-          "date": "2026-03-31",
-          "value": 4.3
-        },
-        {
-          "date": "2026-04-01",
-          "value": 4.33
-        },
-        {
-          "date": "2026-04-02",
-          "value": 4.31
-        },
-        {
-          "date": "2026-04-03",
-          "value": 4.35
-        },
-        {
-          "date": "2026-04-06",
-          "value": 4.34
-        },
-        {
-          "date": "2026-04-07",
-          "value": 4.33
-        },
-        {
-          "date": "2026-04-08",
-          "value": 4.29
-        },
-        {
-          "date": "2026-04-09",
-          "value": 4.29
-        },
-        {
-          "date": "2026-04-10",
-          "value": 4.31
-        },
-        {
-          "date": "2026-04-13",
-          "value": 4.3
-        },
-        {
-          "date": "2026-04-14",
-          "value": 4.26
-        },
-        {
-          "date": "2026-04-15",
-          "value": 4.29
-        },
-        {
-          "date": "2026-04-16",
-          "value": 4.32
-        },
-        {
-          "date": "2026-04-17",
-          "value": 4.26
-        },
-        {
-          "date": "2026-04-20",
-          "value": 4.26
-        },
-        {
-          "date": "2026-04-21",
-          "value": 4.3
-        },
-        {
-          "date": "2026-04-22",
-          "value": 4.3
-        },
-        {
-          "date": "2026-04-23",
-          "value": 4.34
-        },
-        {
-          "date": "2026-04-24",
-          "value": 4.31
-        },
-        {
-          "date": "2026-04-27",
-          "value": 4.35
-        },
-        {
-          "date": "2026-04-28",
-          "value": 4.36
-        },
-        {
-          "date": "2026-04-29",
-          "value": 4.42
-        },
-        {
-          "date": "2026-04-30",
-          "value": 4.4
-        },
-        {
-          "date": "2026-05-01",
-          "value": 4.39
-        },
-        {
-          "date": "2026-05-04",
-          "value": 4.45
-        },
-        {
-          "date": "2026-05-05",
-          "value": 4.43
-        },
-        {
-          "date": "2026-05-06",
-          "value": 4.36
-        },
-        {
-          "date": "2026-05-07",
-          "value": 4.41
-        },
-        {
-          "date": "2026-05-08",
-          "value": 4.38
-        },
-        {
-          "date": "2026-05-11",
-          "value": 4.42
-        },
-        {
-          "date": "2026-05-12",
-          "value": 4.46
-        },
-        {
-          "date": "2026-05-13",
-          "value": 4.46
-        },
-        {
-          "date": "2026-05-14",
-          "value": 4.47
-        },
-        {
-          "date": "2026-05-15",
-          "value": 4.59
-        },
-        {
-          "date": "2026-05-18",
-          "value": 4.61
-        },
-        {
-          "date": "2026-05-19",
-          "value": 4.67
-        },
-        {
-          "date": "2026-05-20",
-          "value": 4.57
-        },
-        {
-          "date": "2026-05-21",
-          "value": 4.57
-        },
-        {
-          "date": "2026-05-22",
-          "value": 4.56
-        },
-        {
-          "date": "2026-05-26",
-          "value": 4.5
-        },
-        {
-          "date": "2026-05-27",
-          "value": 4.48
-        },
-        {
-          "date": "2026-05-28",
-          "value": 4.45
-        },
-        {
-          "date": "2026-05-29",
-          "value": 4.45
-        },
-        {
-          "date": "2026-06-01",
-          "value": 4.47
-        },
-        {
-          "date": "2026-06-02",
-          "value": 4.46
-        },
-        {
-          "date": "2026-06-03",
-          "value": 4.49
-        },
-        {
-          "date": "2026-06-04",
-          "value": 4.47
-        },
-        {
-          "date": "2026-06-05",
-          "value": 4.55
-        },
-        {
-          "date": "2026-06-08",
-          "value": 4.56
-        },
-        {
-          "date": "2026-06-09",
-          "value": 4.53
-        },
-        {
-          "date": "2026-06-10",
-          "value": 4.55
-        },
-        {
-          "date": "2026-06-11",
-          "value": 4.45
-        },
-        {
-          "date": "2026-06-12",
-          "value": 4.48
-        },
-        {
-          "date": "2026-06-15",
-          "value": 4.47
-        },
-        {
-          "date": "2026-06-16",
-          "value": 4.43
-        },
-        {
-          "date": "2026-06-17",
-          "value": 4.49
-        },
-        {
-          "date": "2026-06-18",
-          "value": 4.46
-        },
-        {
-          "date": "2026-06-22",
-          "value": 4.51
-        },
-        {
-          "date": "2026-06-23",
-          "value": 4.5
-        },
-        {
-          "date": "2026-06-24",
-          "value": 4.41
-        },
-        {
-          "date": "2026-06-25",
-          "value": 4.4
-        },
-        {
-          "date": "2026-06-26",
-          "value": 4.38
-        },
-        {
-          "date": "2026-06-29",
-          "value": 4.38
-        },
-        {
-          "date": "2026-06-30",
-          "value": 4.44
-        },
-        {
-          "date": "2026-07-01",
-          "value": 4.48
-        },
-        {
-          "date": "2026-07-02",
-          "value": 4.49
-        },
-        {
-          "date": "2026-07-06",
-          "value": 4.48
-        },
-        {
-          "date": "2026-07-07",
-          "value": 4.55
-        },
-        {
-          "date": "2026-07-08",
-          "value": 4.56
-        },
-        {
-          "date": "2026-07-09",
-          "value": 4.54
-        },
-        {
-          "date": "2026-07-10",
-          "value": 4.56
-        },
-        {
-          "date": "2026-07-13",
-          "value": 4.62
-        },
-        {
-          "date": "2026-07-14",
-          "value": 4.58
-        },
-        {
-          "date": "2026-07-15",
-          "value": 4.55
-        },
-        {
-          "date": "2026-07-16",
-          "value": 4.57
-        },
-        {
-          "date": "2026-07-17",
-          "value": 4.55
-        },
-        {
-          "date": "2026-07-20",
-          "value": 4.6
-        },
-        {
-          "date": "2026-07-21",
-          "value": 4.63
-        },
-        {
-          "date": "2026-07-22",
-          "value": 4.67
-        },
-        {
-          "date": "2026-07-23",
-          "value": 4.71
-        },
-        {
-          "date": "2026-07-24",
-          "value": 4.69
-        },
-        {
-          "date": "2026-07-27",
-          "value": 4.65
-        },
-        {
-          "date": "2026-07-28",
-          "value": 4.61
-        },
-        {
-          "date": "2026-07-29",
-          "value": 4.67
-        },
-        {
-          "date": "2026-07-30",
-          "value": 4.68
-        },
-        {
-          "date": "2026-07-31",
-          "value": 4.75
-        },
-        {
-          "date": "2026-08-03",
-          "value": 4.7
-        },
-        {
-          "date": "2026-08-04",
-          "value": 4.63
-        },
-        {
-          "date": "2026-08-05",
-          "value": 4.63
-        },
-        {
-          "date": "2026-08-06",
-          "value": 4.69
-        },
-        {
-          "date": "2026-08-07",
-          "value": 4.65
-        },
-        {
-          "date": "2026-08-10",
-          "value": 4.72
-        },
-        {
-          "date": "2026-08-11",
-          "value": 4.7
-        },
-        {
-          "date": "2026-08-12",
-          "value": 4.68
-        },
-        {
-          "date": "2026-08-13",
-          "value": 4.63
-        },
-        {
-          "date": "2026-08-14",
-          "value": 4.68
-        },
-        {
-          "date": "2026-08-17",
-          "value": 4.72
-        },
-        {
-          "date": "2026-08-18",
-          "value": 4.71
-        },
-        {
-          "date": "2026-08-19",
-          "value": 4.65
-        },
-        {
-          "date": "2026-08-20",
-          "value": 4.69
-        },
-        {
-          "date": "2026-08-21",
-          "value": 4.74
-        },
-        {
-          "date": "2026-08-24",
-          "value": 4.7
-        },
-        {
-          "date": "2026-08-25",
-          "value": 4.64
-        },
-        {
-          "date": "2026-08-26",
-          "value": 4.66
-        },
-        {
-          "date": "2026-08-27",
-          "value": 4.67
-        },
-        {
-          "date": "2026-08-28",
-          "value": 4.73
-        },
-        {
-          "date": "2026-08-31",
-          "value": 4.75
-        },
-        {
-          "date": "2026-09-01",
-          "value": 4.79
-        },
-        {
-          "date": "2026-09-02",
-          "value": 4.79
-        },
-        {
-          "date": "2026-09-03",
-          "value": 4.77
-        },
-        {
-          "date": "2026-09-04",
-          "value": 4.78
-        },
-        {
-          "date": "2026-09-08",
-          "value": 4.8
-        },
-        {
-          "date": "2026-09-09",
-          "value": 4.83
-        },
-        {
-          "date": "2026-09-10",
-          "value": 4.95
-        },
-        {
-          "date": "2026-09-11",
-          "value": 4.96
-        },
-        {
-          "date": "2026-09-14",
-          "value": 4.97
-        },
-        {
-          "date": "2026-09-15",
-          "value": 5.0
-        },
-        {
-          "date": "2026-09-16",
-          "value": 5.01
-        },
-        {
-          "date": "2026-09-17",
-          "value": 4.94
-        },
-        {
-          "date": "2026-09-18",
-          "value": 5.01
-        },
-        {
-          "date": "2026-09-21",
-          "value": 4.96
-        },
-        {
-          "date": "2026-09-22",
-          "value": 4.96
-        },
-        {
-          "date": "2026-09-23",
-          "value": 5.11
-        },
-        {
-          "date": "2026-09-24",
-          "value": 5.18
-        },
-        {
-          "date": "2026-09-25",
-          "value": 5.17
-        },
-        {
-          "date": "2026-09-28",
-          "value": 5.24
-        },
-        {
-          "date": "2026-09-29",
-          "value": 5.26
-        },
-        {
-          "date": "2026-09-30",
-          "value": 5.29
-        },
-        {
-          "date": "2026-10-01",
-          "value": 5.24
-        },
-        {
-          "date": "2026-10-02",
-          "value": 5.28
-        },
-        {
-          "date": "2026-10-05",
-          "value": 5.31
-        },
-        {
-          "date": "2026-10-06",
-          "value": 5.27
-        },
-        {
-          "date": "2026-10-07",
-          "value": 5.28
-        },
-        {
-          "date": "2026-10-08",
-          "value": 5.22
-        },
-        {
-          "date": "2026-10-09",
-          "value": 5.24
-        },
-        {
-          "date": "2026-10-13",
-          "value": 5.21
-        },
-        {
-          "date": "2026-10-14",
-          "value": 5.19
-        },
-        {
-          "date": "2026-10-15",
-          "value": 5.1
-        },
-        {
-          "date": "2026-10-16",
-          "value": 5.09
-        },
-        {
-          "date": "2026-10-19",
-          "value": 5.15
-        },
-        {
-          "date": "2026-10-20",
-          "value": 5.12
-        },
-        {
-          "date": "2026-10-21",
-          "value": 5.13
-        },
-        {
-          "date": "2026-10-22",
-          "value": 4.96
-        },
-        {
-          "date": "2026-10-23",
-          "value": 5.0
-        },
-        {
-          "date": "2026-10-26",
-          "value": 5.0
-        },
-        {
-          "date": "2026-10-27",
-          "value": 4.99
-        },
-        {
-          "date": "2026-10-28",
-          "value": 5.05
-        },
-        {
-          "date": "2026-10-29",
-          "value": 4.98
-        },
-        {
-          "date": "2026-10-30",
-          "value": 4.94
-        },
-        {
-          "date": "2026-11-02",
-          "value": 4.91
-        },
-        {
-          "date": "2026-11-03",
-          "value": 4.95
-        },
-        {
-          "date": "2026-11-04",
-          "value": 4.9
-        },
-        {
-          "date": "2026-11-05",
-          "value": 4.84
-        },
-        {
-          "date": "2026-11-06",
-          "value": 4.86
-        },
-        {
-          "date": "2026-11-09",
-          "value": 4.88
-        },
-        {
-          "date": "2026-11-10",
-          "value": 4.98
-        },
-        {
-          "date": "2026-11-12",
-          "value": 5.1
-        },
-        {
-          "date": "2026-11-13",
-          "value": 5.15
-        },
-        {
-          "date": "2026-11-16",
-          "value": 5.12
-        },
-        {
-          "date": "2026-11-17",
-          "value": 5.1
-        },
-        {
-          "date": "2026-11-18",
-          "value": 5.07
-        },
-        {
-          "date": "2026-11-19",
-          "value": 5.04
-        },
-        {
-          "date": "2026-11-20",
-          "value": 4.92
-        },
-        {
-          "date": "2026-11-23",
-          "value": 4.92
-        },
-        {
-          "date": "2026-11-24",
-          "value": 4.91
-        },
-        {
-          "date": "2026-11-25",
-          "value": 4.85
-        },
-        {
-          "date": "2026-11-27",
-          "value": 4.94
-        },
-        {
-          "date": "2026-11-30",
-          "value": 4.93
-        },
-        {
-          "date": "2026-12-01",
-          "value": 5.06
-        },
-        {
-          "date": "2026-12-02",
-          "value": 5.07
-        },
-        {
-          "date": "2026-12-03",
-          "value": 5.08
-        },
-        {
-          "date": "2026-12-04",
-          "value": 5.01
-        },
-        {
-          "date": "2026-12-07",
-          "value": 5.01
-        },
-        {
-          "date": "2026-12-08",
-          "value": 5.01
-        },
-        {
-          "date": "2026-12-09",
-          "value": 4.92
-        },
-        {
-          "date": "2026-12-10",
-          "value": 4.93
-        },
-        {
-          "date": "2026-12-11",
-          "value": 4.88
-        },
-        {
-          "date": "2026-12-14",
-          "value": 4.86
-        },
-        {
-          "date": "2026-12-15",
-          "value": 4.84
-        },
-        {
-          "date": "2026-12-16",
-          "value": 4.9
-        },
-        {
-          "date": "2026-12-17",
-          "value": 4.99
-        },
-        {
-          "date": "2026-12-18",
-          "value": 4.98
-        },
-        {
-          "date": "2026-12-21",
-          "value": 5.02
-        },
-        {
-          "date": "2026-12-22",
-          "value": 5.02
-        },
-        {
-          "date": "2026-12-23",
-          "value": 5.03
-        },
-        {
-          "date": "2026-12-24",
-          "value": 5.04
-        },
-        {
-          "date": "2026-12-28",
-          "value": 5.04
-        },
-        {
-          "date": "2026-12-29",
-          "value": 5.07
-        },
-        {
-          "date": "2026-12-30",
-          "value": 5.06
-        }
-      ],
-      "status": "stale",
-      "observation_period": "2026-12-30",
-      "fetched_at": "2026-12-31T06:45:51+08:00",
-      "released_at": "2026-12-30",
-      "value_changed_since_last_run": false,
-      "freshness_status": "current",
-      "age_days": 2,
-      "freshness_limit_days": 7,
-      "eligible_for_signal": false,
-      "stale_reason": "本次抓取失败，保留上次有效值"
-    },
-    {
-      "id": "us2y",
-      "name": "美国 2 年期国债",
-      "group": "全球利率",
-      "value": 4.83,
-      "unit": "%",
-      "decimals": 2,
-      "date": "2026-12-30",
-      "day_change": -2.0,
-      "five_change": -2.0,
-      "twenty_change": -1.0,
-      "change_unit": "bp",
-      "direction": "down",
-      "reason": "美国国债收益率是全球资产定价和美元金融条件的重要锚。",
-      "consequence": "若持续回落，全球金融条件可能边际缓和，但也可能反映增长担忧。",
-      "source": "U.S. Department of the Treasury",
-      "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
-      "frequency": "daily",
-      "frequency_en": "Daily",
-      "history": [
-        {
-          "date": "2026-01-02",
-          "value": 3.47
-        },
-        {
-          "date": "2026-01-05",
-          "value": 3.46
-        },
-        {
-          "date": "2026-01-06",
-          "value": 3.47
-        },
-        {
-          "date": "2026-01-07",
-          "value": 3.47
-        },
-        {
-          "date": "2026-01-08",
-          "value": 3.49
-        },
-        {
-          "date": "2026-01-09",
-          "value": 3.54
-        },
-        {
-          "date": "2026-01-12",
-          "value": 3.54
-        },
-        {
-          "date": "2026-01-13",
-          "value": 3.53
-        },
-        {
-          "date": "2026-01-14",
-          "value": 3.51
-        },
-        {
-          "date": "2026-01-15",
-          "value": 3.56
-        },
-        {
-          "date": "2026-01-16",
-          "value": 3.59
-        },
-        {
-          "date": "2026-01-20",
-          "value": 3.6
-        },
-        {
-          "date": "2026-01-21",
-          "value": 3.6
-        },
-        {
-          "date": "2026-01-22",
-          "value": 3.61
-        },
-        {
-          "date": "2026-01-23",
-          "value": 3.6
-        },
-        {
-          "date": "2026-01-26",
-          "value": 3.56
-        },
-        {
-          "date": "2026-01-27",
-          "value": 3.53
-        },
-        {
-          "date": "2026-01-28",
-          "value": 3.56
-        },
-        {
-          "date": "2026-01-29",
-          "value": 3.53
-        },
-        {
-          "date": "2026-01-30",
-          "value": 3.52
-        },
-        {
-          "date": "2026-02-02",
-          "value": 3.57
-        },
-        {
-          "date": "2026-02-03",
-          "value": 3.57
-        },
-        {
-          "date": "2026-02-04",
-          "value": 3.57
-        },
-        {
-          "date": "2026-02-05",
-          "value": 3.47
-        },
-        {
-          "date": "2026-02-06",
-          "value": 3.5
-        },
-        {
-          "date": "2026-02-09",
-          "value": 3.48
-        },
-        {
-          "date": "2026-02-10",
-          "value": 3.45
-        },
-        {
-          "date": "2026-02-11",
-          "value": 3.52
-        },
-        {
-          "date": "2026-02-12",
-          "value": 3.47
-        },
-        {
-          "date": "2026-02-13",
-          "value": 3.4
-        },
-        {
-          "date": "2026-02-17",
-          "value": 3.43
-        },
-        {
-          "date": "2026-02-18",
-          "value": 3.47
-        },
-        {
-          "date": "2026-02-19",
-          "value": 3.47
-        },
-        {
-          "date": "2026-02-20",
-          "value": 3.48
-        },
-        {
-          "date": "2026-02-23",
-          "value": 3.43
-        },
-        {
-          "date": "2026-02-24",
-          "value": 3.43
-        },
-        {
-          "date": "2026-02-25",
-          "value": 3.45
-        },
-        {
-          "date": "2026-02-26",
-          "value": 3.42
-        },
-        {
-          "date": "2026-02-27",
-          "value": 3.38
-        },
-        {
-          "date": "2026-03-02",
-          "value": 3.47
-        },
-        {
-          "date": "2026-03-03",
-          "value": 3.51
-        },
-        {
-          "date": "2026-03-04",
-          "value": 3.54
-        },
-        {
-          "date": "2026-03-05",
-          "value": 3.57
-        },
-        {
-          "date": "2026-03-06",
-          "value": 3.56
-        },
-        {
-          "date": "2026-03-09",
-          "value": 3.56
-        },
-        {
-          "date": "2026-03-10",
-          "value": 3.57
-        },
-        {
-          "date": "2026-03-11",
-          "value": 3.64
-        },
-        {
-          "date": "2026-03-12",
-          "value": 3.76
-        },
-        {
-          "date": "2026-03-13",
-          "value": 3.73
-        },
-        {
-          "date": "2026-03-16",
-          "value": 3.68
-        },
-        {
-          "date": "2026-03-17",
-          "value": 3.68
-        },
-        {
-          "date": "2026-03-18",
-          "value": 3.76
-        },
-        {
-          "date": "2026-03-19",
-          "value": 3.79
-        },
-        {
-          "date": "2026-03-20",
-          "value": 3.88
-        },
-        {
-          "date": "2026-03-23",
-          "value": 3.83
-        },
-        {
-          "date": "2026-03-24",
-          "value": 3.9
-        },
-        {
-          "date": "2026-03-25",
-          "value": 3.84
-        },
-        {
-          "date": "2026-03-26",
-          "value": 3.96
-        },
-        {
-          "date": "2026-03-27",
-          "value": 3.88
-        },
-        {
-          "date": "2026-03-30",
-          "value": 3.82
-        },
-        {
-          "date": "2026-03-31",
-          "value": 3.79
-        },
-        {
-          "date": "2026-04-01",
-          "value": 3.81
-        },
-        {
-          "date": "2026-04-02",
-          "value": 3.79
-        },
-        {
-          "date": "2026-04-03",
-          "value": 3.84
-        },
-        {
-          "date": "2026-04-06",
-          "value": 3.84
-        },
-        {
-          "date": "2026-04-07",
-          "value": 3.81
-        },
-        {
-          "date": "2026-04-08",
-          "value": 3.79
-        },
-        {
-          "date": "2026-04-09",
-          "value": 3.78
-        },
-        {
-          "date": "2026-04-10",
-          "value": 3.81
-        },
-        {
-          "date": "2026-04-13",
-          "value": 3.78
-        },
-        {
-          "date": "2026-04-14",
-          "value": 3.76
-        },
-        {
-          "date": "2026-04-15",
-          "value": 3.76
-        },
-        {
-          "date": "2026-04-16",
-          "value": 3.78
-        },
-        {
-          "date": "2026-04-17",
-          "value": 3.71
-        },
-        {
-          "date": "2026-04-20",
-          "value": 3.72
-        },
-        {
-          "date": "2026-04-21",
-          "value": 3.78
-        },
-        {
-          "date": "2026-04-22",
-          "value": 3.79
-        },
-        {
-          "date": "2026-04-23",
-          "value": 3.83
-        },
-        {
-          "date": "2026-04-24",
-          "value": 3.78
-        },
-        {
-          "date": "2026-04-27",
-          "value": 3.78
-        },
-        {
-          "date": "2026-04-28",
-          "value": 3.84
-        },
-        {
-          "date": "2026-04-29",
-          "value": 3.92
-        },
-        {
-          "date": "2026-04-30",
-          "value": 3.88
-        },
-        {
-          "date": "2026-05-01",
-          "value": 3.88
-        },
-        {
-          "date": "2026-05-04",
-          "value": 3.95
-        },
-        {
-          "date": "2026-05-05",
-          "value": 3.93
-        },
-        {
-          "date": "2026-05-06",
-          "value": 3.87
-        },
-        {
-          "date": "2026-05-07",
-          "value": 3.92
-        },
-        {
-          "date": "2026-05-08",
-          "value": 3.9
-        },
-        {
-          "date": "2026-05-11",
-          "value": 3.95
-        },
-        {
-          "date": "2026-05-12",
-          "value": 4.0
-        },
-        {
-          "date": "2026-05-13",
-          "value": 3.98
-        },
-        {
-          "date": "2026-05-14",
-          "value": 4.0
-        },
-        {
-          "date": "2026-05-15",
-          "value": 4.09
-        },
-        {
-          "date": "2026-05-18",
-          "value": 4.07
-        },
-        {
-          "date": "2026-05-19",
-          "value": 4.13
-        },
-        {
-          "date": "2026-05-20",
-          "value": 4.04
-        },
-        {
-          "date": "2026-05-21",
-          "value": 4.08
-        },
-        {
-          "date": "2026-05-22",
-          "value": 4.13
-        },
-        {
-          "date": "2026-05-26",
-          "value": 4.01
-        },
-        {
-          "date": "2026-05-27",
-          "value": 4.0
-        },
-        {
-          "date": "2026-05-28",
-          "value": 3.99
-        },
-        {
-          "date": "2026-05-29",
-          "value": 3.98
-        },
-        {
-          "date": "2026-06-01",
-          "value": 4.05
-        },
-        {
-          "date": "2026-06-02",
-          "value": 4.05
-        },
-        {
-          "date": "2026-06-03",
-          "value": 4.08
-        },
-        {
-          "date": "2026-06-04",
-          "value": 4.05
-        },
-        {
-          "date": "2026-06-05",
-          "value": 4.17
-        },
-        {
-          "date": "2026-06-08",
-          "value": 4.15
-        },
-        {
-          "date": "2026-06-09",
-          "value": 4.13
-        },
-        {
-          "date": "2026-06-10",
-          "value": 4.13
-        },
-        {
-          "date": "2026-06-11",
-          "value": 4.05
-        },
-        {
-          "date": "2026-06-12",
-          "value": 4.09
-        },
-        {
-          "date": "2026-06-15",
-          "value": 4.07
-        },
-        {
-          "date": "2026-06-16",
-          "value": 4.05
-        },
-        {
-          "date": "2026-06-17",
-          "value": 4.2
-        },
-        {
-          "date": "2026-06-18",
-          "value": 4.19
-        },
-        {
-          "date": "2026-06-22",
-          "value": 4.24
-        },
-        {
-          "date": "2026-06-23",
-          "value": 4.16
-        },
-        {
-          "date": "2026-06-24",
-          "value": 4.11
-        },
-        {
-          "date": "2026-06-25",
-          "value": 4.09
-        },
-        {
-          "date": "2026-06-26",
-          "value": 4.07
-        },
-        {
-          "date": "2026-06-29",
-          "value": 4.1
-        },
-        {
-          "date": "2026-06-30",
-          "value": 4.14
-        },
-        {
-          "date": "2026-07-01",
-          "value": 4.17
-        },
-        {
-          "date": "2026-07-02",
-          "value": 4.14
-        },
-        {
-          "date": "2026-07-06",
-          "value": 4.13
-        },
-        {
-          "date": "2026-07-07",
-          "value": 4.19
-        },
-        {
-          "date": "2026-07-08",
-          "value": 4.21
-        },
-        {
-          "date": "2026-07-09",
-          "value": 4.16
-        },
-        {
-          "date": "2026-07-10",
-          "value": 4.21
-        },
-        {
-          "date": "2026-07-13",
-          "value": 4.26
-        },
-        {
-          "date": "2026-07-14",
-          "value": 4.18
-        },
-        {
-          "date": "2026-07-15",
-          "value": 4.13
-        },
-        {
-          "date": "2026-07-16",
-          "value": 4.16
-        },
-        {
-          "date": "2026-07-17",
-          "value": 4.18
-        },
-        {
-          "date": "2026-07-20",
-          "value": 4.21
-        },
-        {
-          "date": "2026-07-21",
-          "value": 4.26
-        },
-        {
-          "date": "2026-07-22",
-          "value": 4.31
-        },
-        {
-          "date": "2026-07-23",
-          "value": 4.37
-        },
-        {
-          "date": "2026-07-24",
-          "value": 4.33
-        },
-        {
-          "date": "2026-07-27",
-          "value": 4.31
-        },
-        {
-          "date": "2026-07-28",
-          "value": 4.26
-        },
-        {
-          "date": "2026-07-29",
-          "value": 4.22
-        },
-        {
-          "date": "2026-07-30",
-          "value": 4.23
-        },
-        {
-          "date": "2026-07-31",
-          "value": 4.28
-        },
-        {
-          "date": "2026-08-03",
-          "value": 4.25
-        },
-        {
-          "date": "2026-08-04",
-          "value": 4.2
-        },
-        {
-          "date": "2026-08-05",
-          "value": 4.18
-        },
-        {
-          "date": "2026-08-06",
-          "value": 4.25
-        },
-        {
-          "date": "2026-08-07",
-          "value": 4.19
-        },
-        {
-          "date": "2026-08-10",
-          "value": 4.25
-        },
-        {
-          "date": "2026-08-11",
-          "value": 4.22
-        },
-        {
-          "date": "2026-08-12",
-          "value": 4.2
-        },
-        {
-          "date": "2026-08-13",
-          "value": 4.15
-        },
-        {
-          "date": "2026-08-14",
-          "value": 4.17
-        },
-        {
-          "date": "2026-08-17",
-          "value": 4.19
-        },
-        {
-          "date": "2026-08-18",
-          "value": 4.19
-        },
-        {
-          "date": "2026-08-19",
-          "value": 4.19
-        },
-        {
-          "date": "2026-08-20",
-          "value": 4.19
-        },
-        {
-          "date": "2026-08-21",
-          "value": 4.24
-        },
-        {
-          "date": "2026-08-24",
-          "value": 4.24
-        },
-        {
-          "date": "2026-08-25",
-          "value": 4.17
-        },
-        {
-          "date": "2026-08-26",
-          "value": 4.19
-        },
-        {
-          "date": "2026-08-27",
-          "value": 4.2
-        },
-        {
-          "date": "2026-08-28",
-          "value": 4.34
-        },
-        {
-          "date": "2026-08-31",
-          "value": 4.34
-        },
-        {
-          "date": "2026-09-01",
-          "value": 4.39
-        },
-        {
-          "date": "2026-09-02",
-          "value": 4.39
-        },
-        {
-          "date": "2026-09-03",
-          "value": 4.34
-        },
-        {
-          "date": "2026-09-04",
-          "value": 4.37
-        },
-        {
-          "date": "2026-09-08",
-          "value": 4.39
-        },
-        {
-          "date": "2026-09-09",
-          "value": 4.43
-        },
-        {
-          "date": "2026-09-10",
-          "value": 4.56
-        },
-        {
-          "date": "2026-09-11",
-          "value": 4.63
-        },
-        {
-          "date": "2026-09-14",
-          "value": 4.65
-        },
-        {
-          "date": "2026-09-15",
-          "value": 4.67
-        },
-        {
-          "date": "2026-09-16",
-          "value": 4.74
-        },
-        {
-          "date": "2026-09-17",
-          "value": 4.67
-        },
-        {
-          "date": "2026-09-18",
-          "value": 4.76
-        },
-        {
-          "date": "2026-09-21",
-          "value": 4.76
-        },
-        {
-          "date": "2026-09-22",
-          "value": 4.71
-        },
-        {
-          "date": "2026-09-23",
-          "value": 4.85
-        },
-        {
-          "date": "2026-09-24",
-          "value": 4.87
-        },
-        {
-          "date": "2026-09-25",
-          "value": 4.81
-        },
-        {
-          "date": "2026-09-28",
-          "value": 4.92
-        },
-        {
-          "date": "2026-09-29",
-          "value": 4.89
-        },
-        {
-          "date": "2026-09-30",
-          "value": 4.88
-        },
-        {
-          "date": "2026-10-01",
-          "value": 4.78
-        },
-        {
-          "date": "2026-10-02",
-          "value": 4.83
-        },
-        {
-          "date": "2026-10-05",
-          "value": 4.84
-        },
-        {
-          "date": "2026-10-06",
-          "value": 4.79
-        },
-        {
-          "date": "2026-10-07",
-          "value": 4.77
-        },
-        {
-          "date": "2026-10-08",
-          "value": 4.75
-        },
-        {
-          "date": "2026-10-09",
-          "value": 4.8
-        },
-        {
-          "date": "2026-10-13",
-          "value": 4.79
-        },
-        {
-          "date": "2026-10-14",
-          "value": 4.82
-        },
-        {
-          "date": "2026-10-15",
-          "value": 4.77
-        },
-        {
-          "date": "2026-10-16",
-          "value": 4.74
-        },
-        {
-          "date": "2026-10-19",
-          "value": 4.77
-        },
-        {
-          "date": "2026-10-20",
-          "value": 4.79
-        },
-        {
-          "date": "2026-10-21",
-          "value": 4.81
-        },
-        {
-          "date": "2026-10-22",
-          "value": 4.65
-        },
-        {
-          "date": "2026-10-23",
-          "value": 4.69
-        },
-        {
-          "date": "2026-10-26",
-          "value": 4.68
-        },
-        {
-          "date": "2026-10-27",
-          "value": 4.7
-        },
-        {
-          "date": "2026-10-28",
-          "value": 4.67
-        },
-        {
-          "date": "2026-10-29",
-          "value": 4.61
-        },
-        {
-          "date": "2026-10-30",
-          "value": 4.56
-        },
-        {
-          "date": "2026-11-02",
-          "value": 4.59
-        },
-        {
-          "date": "2026-11-03",
-          "value": 4.61
-        },
-        {
-          "date": "2026-11-04",
-          "value": 4.58
-        },
-        {
-          "date": "2026-11-05",
-          "value": 4.46
-        },
-        {
-          "date": "2026-11-06",
-          "value": 4.51
-        },
-        {
-          "date": "2026-11-09",
-          "value": 4.56
-        },
-        {
-          "date": "2026-11-10",
-          "value": 4.73
-        },
-        {
-          "date": "2026-11-12",
-          "value": 4.86
-        },
-        {
-          "date": "2026-11-13",
-          "value": 4.88
-        },
-        {
-          "date": "2026-11-16",
-          "value": 4.83
-        },
-        {
-          "date": "2026-11-17",
-          "value": 4.8
-        },
-        {
-          "date": "2026-11-18",
-          "value": 4.8
-        },
-        {
-          "date": "2026-11-19",
-          "value": 4.76
-        },
-        {
-          "date": "2026-11-20",
-          "value": 4.63
-        },
-        {
-          "date": "2026-11-23",
-          "value": 4.63
-        },
-        {
-          "date": "2026-11-24",
-          "value": 4.63
-        },
-        {
-          "date": "2026-11-25",
-          "value": 4.61
-        },
-        {
-          "date": "2026-11-27",
-          "value": 4.69
-        },
-        {
-          "date": "2026-11-30",
-          "value": 4.74
-        },
-        {
-          "date": "2026-12-01",
-          "value": 4.84
-        },
-        {
-          "date": "2026-12-02",
-          "value": 4.86
-        },
-        {
-          "date": "2026-12-03",
-          "value": 4.86
-        },
-        {
-          "date": "2026-12-04",
-          "value": 4.79
-        },
-        {
-          "date": "2026-12-07",
-          "value": 4.79
-        },
-        {
-          "date": "2026-12-08",
-          "value": 4.83
-        },
-        {
-          "date": "2026-12-09",
-          "value": 4.78
-        },
-        {
-          "date": "2026-12-10",
-          "value": 4.78
-        },
-        {
-          "date": "2026-12-11",
-          "value": 4.74
-        },
-        {
-          "date": "2026-12-14",
-          "value": 4.72
-        },
-        {
-          "date": "2026-12-15",
-          "value": 4.67
-        },
-        {
-          "date": "2026-12-16",
-          "value": 4.71
-        },
-        {
-          "date": "2026-12-17",
-          "value": 4.81
-        },
-        {
-          "date": "2026-12-18",
-          "value": 4.81
-        },
-        {
-          "date": "2026-12-21",
-          "value": 4.86
-        },
-        {
-          "date": "2026-12-22",
-          "value": 4.85
-        },
-        {
-          "date": "2026-12-23",
-          "value": 4.86
-        },
-        {
-          "date": "2026-12-24",
-          "value": 4.85
-        },
-        {
-          "date": "2026-12-28",
-          "value": 4.85
-        },
-        {
-          "date": "2026-12-29",
-          "value": 4.85
-        },
-        {
-          "date": "2026-12-30",
-          "value": 4.83
-        }
-      ],
-      "status": "stale",
-      "observation_period": "2026-12-30",
-      "fetched_at": "2026-12-31T06:45:51+08:00",
-      "released_at": "2026-12-30",
-      "value_changed_since_last_run": false,
-      "freshness_status": "current",
-      "age_days": 2,
-      "freshness_limit_days": 7,
-      "eligible_for_signal": false,
-      "stale_reason": "本次抓取失败，保留上次有效值"
     },
     {
       "id": "brent",
       "name": "Brent 原油",
       "group": "全球市场",
-      "value": 89.989998,
+      "value": 90.330002,
       "unit": "美元/桶",
       "decimals": 2,
       "date": "2026-12-31",
-      "day_change": 3.4011,
-      "five_change": -0.7281,
-      "twenty_change": -5.6016,
+      "day_change": 3.7918,
+      "five_change": -0.353,
+      "twenty_change": -5.2449,
       "change_unit": "%",
       "direction": "up",
       "reason": "油价同时受全球需求、供给约束和地缘事件影响。",
@@ -12200,10 +10052,6 @@
       "frequency": "daily",
       "frequency_en": "Daily",
       "history": [
-        {
-          "date": "2025-12-31",
-          "value": 60.849998
-        },
         {
           "date": "2026-01-02",
           "value": 60.75
@@ -13206,16 +11054,16 @@
         },
         {
           "date": "2026-12-31",
-          "value": 89.989998
+          "value": 90.330002
         }
       ],
       "status": "ok",
       "observation_period": "2026-12-31",
-      "fetched_at": "2027-01-01T01:59:17+08:00",
+      "fetched_at": "2027-01-02T02:22:04+08:00",
       "released_at": "2026-12-31",
       "value_changed_since_last_run": true,
       "freshness_status": "current",
-      "age_days": 1,
+      "age_days": 2,
       "freshness_limit_days": 7,
       "eligible_for_signal": true
     },
@@ -13223,13 +11071,13 @@
       "id": "vix",
       "name": "VIX",
       "group": "全球市场",
-      "value": 19.33,
+      "value": 17.690001,
       "unit": "点",
       "decimals": 2,
       "date": "2026-12-31",
-      "day_change": 14.9227,
-      "five_change": 23.2781,
-      "twenty_change": 5.1687,
+      "day_change": 5.1724,
+      "five_change": 12.8189,
+      "twenty_change": -3.7541,
       "change_unit": "%",
       "direction": "up",
       "reason": "VIX 反映美股期权隐含波动和全球避险温度。",
@@ -13239,10 +11087,6 @@
       "frequency": "daily",
       "frequency_en": "Daily",
       "history": [
-        {
-          "date": "2025-12-31",
-          "value": 14.95
-        },
         {
           "date": "2026-01-02",
           "value": 14.51
@@ -14257,16 +12101,16 @@
         },
         {
           "date": "2026-12-31",
-          "value": 19.33
+          "value": 17.690001
         }
       ],
       "status": "ok",
       "observation_period": "2026-12-31",
-      "fetched_at": "2027-01-01T01:59:17+08:00",
+      "fetched_at": "2027-01-02T02:22:04+08:00",
       "released_at": "2026-12-31",
       "value_changed_since_last_run": true,
       "freshness_status": "current",
-      "age_days": 1,
+      "age_days": 2,
       "freshness_limit_days": 7,
       "eligible_for_signal": true
     },
@@ -14274,13 +12118,13 @@
       "id": "dxy",
       "name": "美元指数",
       "group": "全球市场",
-      "value": 107.413002,
+      "value": 107.440002,
       "unit": "点",
       "decimals": 2,
       "date": "2026-12-31",
-      "day_change": 0.386,
-      "five_change": 0.9805,
-      "twenty_change": 2.4542,
+      "day_change": 0.4112,
+      "five_change": 1.0059,
+      "twenty_change": 2.48,
       "change_unit": "%",
       "direction": "up",
       "reason": "美元走强通常收紧非美经济体的金融条件。",
@@ -14290,10 +12134,6 @@
       "frequency": "daily",
       "frequency_en": "Daily",
       "history": [
-        {
-          "date": "2025-12-31",
-          "value": 98.279999
-        },
         {
           "date": "2026-01-02",
           "value": 98.419998
@@ -15296,16 +13136,16 @@
         },
         {
           "date": "2026-12-31",
-          "value": 107.413002
+          "value": 107.440002
         }
       ],
       "status": "ok",
       "observation_period": "2026-12-31",
-      "fetched_at": "2027-01-01T01:59:17+08:00",
+      "fetched_at": "2027-01-02T02:22:04+08:00",
       "released_at": "2026-12-31",
       "value_changed_since_last_run": true,
       "freshness_status": "current",
-      "age_days": 1,
+      "age_days": 2,
       "freshness_limit_days": 7,
       "eligible_for_signal": true
     },
@@ -15313,13 +13153,13 @@
       "id": "copper",
       "name": "铜",
       "group": "全球市场",
-      "value": 6.048,
+      "value": 5.9815,
       "unit": "美分/磅",
       "decimals": 2,
       "date": "2026-12-31",
-      "day_change": 11.33,
-      "five_change": 11.7723,
-      "twenty_change": 8.2126,
+      "day_change": 10.1058,
+      "five_change": 10.5433,
+      "twenty_change": 7.0227,
       "change_unit": "%",
       "direction": "up",
       "reason": "铜价常被用于观察全球制造业与基建需求预期。",
@@ -15329,10 +13169,6 @@
       "frequency": "daily",
       "frequency_en": "Daily",
       "history": [
-        {
-          "date": "2025-12-31",
-          "value": 5.63
-        },
         {
           "date": "2026-01-02",
           "value": 5.64
@@ -16335,16 +14171,16 @@
         },
         {
           "date": "2026-12-31",
-          "value": 6.048
+          "value": 5.9815
         }
       ],
       "status": "ok",
       "observation_period": "2026-12-31",
-      "fetched_at": "2027-01-01T01:59:17+08:00",
+      "fetched_at": "2027-01-02T02:22:04+08:00",
       "released_at": "2026-12-31",
       "value_changed_since_last_run": true,
       "freshness_status": "current",
-      "age_days": 1,
+      "age_days": 2,
       "freshness_limit_days": 7,
       "eligible_for_signal": true
     },
@@ -16485,7 +14321,7 @@
       "released_at": null,
       "value_changed_since_last_run": false,
       "freshness_status": "stale",
-      "age_days": 1097,
+      "age_days": 1098,
       "freshness_limit_days": 900,
       "eligible_for_signal": false
     },
@@ -16667,17 +14503,16 @@
           "value": 1672001.0
         }
       ],
-      "status": "stale",
+      "status": "ok",
       "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/IP.PAT.RESD?format=json&per_page=100",
       "observation_period": "2024",
-      "fetched_at": "2026-12-31T06:45:51+08:00",
+      "fetched_at": "2027-01-02T02:22:04+08:00",
       "released_at": "2026-10-10",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 731,
+      "age_days": 732,
       "freshness_limit_days": 900,
-      "eligible_for_signal": false,
-      "stale_reason": "本次扫描失败，保留上次有效值"
+      "eligible_for_signal": true
     },
     {
       "id": "china_hightech_investment",
@@ -16708,7 +14543,7 @@
       "released_at": "2026-11-17",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 65,
+      "age_days": 66,
       "freshness_limit_days": 75,
       "eligible_for_signal": false,
       "stale_reason": "本次扫描失败，保留上次有效值"
@@ -16810,11 +14645,11 @@
       "status": "ok",
       "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/TX.VAL.TECH.MF.ZS?format=json&per_page=100",
       "observation_period": "2025",
-      "fetched_at": "2027-01-01T01:59:17+08:00",
+      "fetched_at": "2027-01-02T02:22:04+08:00",
       "released_at": "2026-12-18",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 366,
+      "age_days": 367,
       "freshness_limit_days": 900,
       "eligible_for_signal": true
     },
@@ -16847,7 +14682,7 @@
       "released_at": "2026-11-17",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 65,
+      "age_days": 66,
       "freshness_limit_days": 75,
       "eligible_for_signal": false,
       "stale_reason": "本次扫描失败，保留上次有效值"
@@ -16889,10 +14724,6 @@
       "error": "The read operation timed out"
     },
     {
-      "source": "中国居民发明专利申请",
-      "error": "The read operation timed out"
-    },
-    {
       "source": "高技术制造业增加值",
       "error": "NBS release index contains no monthly national-economy release"
     },
@@ -16908,196 +14739,196 @@
       "action": "updated",
       "reason": "daily",
       "status": "ok",
-      "last_attempt": "2027-01-01"
+      "last_attempt": "2027-01-02"
     },
     {
       "id": "china_gdp",
-      "action": "updated",
-      "reason": "quarterly_revision_audit",
+      "action": "kept",
+      "reason": "outside_release_window",
       "status": "ok",
-      "last_attempt": "2027-01-01"
+      "last_attempt": ""
     },
     {
       "id": "china_pmi_man",
       "action": "updated",
-      "reason": "quarterly_revision_audit",
+      "reason": "release_window",
       "status": "ok",
-      "last_attempt": "2027-01-01"
+      "last_attempt": "2027-01-02"
     },
     {
       "id": "china_pmi_nonman",
       "action": "updated",
-      "reason": "quarterly_revision_audit",
+      "reason": "release_window",
       "status": "ok",
-      "last_attempt": "2027-01-01"
+      "last_attempt": "2027-01-02"
     },
     {
       "id": "china_industrial",
-      "action": "updated",
-      "reason": "quarterly_revision_audit",
+      "action": "kept",
+      "reason": "outside_release_window",
       "status": "ok",
-      "last_attempt": "2027-01-01"
+      "last_attempt": ""
     },
     {
       "id": "china_retail",
-      "action": "updated",
-      "reason": "quarterly_revision_audit",
+      "action": "kept",
+      "reason": "outside_release_window",
       "status": "ok",
-      "last_attempt": "2027-01-01"
+      "last_attempt": ""
     },
     {
       "id": "china_fai",
-      "action": "updated",
-      "reason": "quarterly_revision_audit",
+      "action": "kept",
+      "reason": "outside_release_window",
       "status": "ok",
-      "last_attempt": "2027-01-01"
+      "last_attempt": ""
     },
     {
       "id": "china_property",
-      "action": "updated",
-      "reason": "quarterly_revision_audit",
+      "action": "kept",
+      "reason": "outside_release_window",
       "status": "ok",
-      "last_attempt": "2027-01-01"
+      "last_attempt": ""
     },
     {
       "id": "china_house_price",
-      "action": "updated",
-      "reason": "quarterly_revision_audit",
+      "action": "kept",
+      "reason": "outside_release_window",
       "status": "ok",
-      "last_attempt": "2027-01-01"
+      "last_attempt": ""
     },
     {
       "id": "china_cpi",
-      "action": "updated",
-      "reason": "quarterly_revision_audit",
+      "action": "kept",
+      "reason": "outside_release_window",
       "status": "ok",
-      "last_attempt": "2027-01-01"
+      "last_attempt": ""
     },
     {
       "id": "china_ppi",
-      "action": "updated",
-      "reason": "quarterly_revision_audit",
+      "action": "kept",
+      "reason": "outside_release_window",
       "status": "ok",
-      "last_attempt": "2027-01-01"
+      "last_attempt": ""
     },
     {
       "id": "china_tsf",
-      "action": "updated",
-      "reason": "quarterly_revision_audit",
+      "action": "kept",
+      "reason": "outside_release_window",
       "status": "ok",
-      "last_attempt": "2027-01-01"
+      "last_attempt": ""
     },
     {
       "id": "china_m2",
-      "action": "updated",
-      "reason": "quarterly_revision_audit",
+      "action": "kept",
+      "reason": "outside_release_window",
       "status": "ok",
-      "last_attempt": "2027-01-01"
+      "last_attempt": ""
     },
     {
       "id": "china_new_loans",
-      "action": "updated",
-      "reason": "quarterly_revision_audit",
+      "action": "kept",
+      "reason": "outside_release_window",
       "status": "ok",
-      "last_attempt": "2027-01-01"
+      "last_attempt": ""
     },
     {
       "id": "china_exports",
-      "action": "updated",
-      "reason": "quarterly_revision_audit",
+      "action": "kept",
+      "reason": "outside_release_window",
       "status": "ok",
-      "last_attempt": "2027-01-01"
+      "last_attempt": ""
     },
     {
       "id": "china_imports",
-      "action": "updated",
-      "reason": "quarterly_revision_audit",
+      "action": "kept",
+      "reason": "outside_release_window",
       "status": "ok",
-      "last_attempt": "2027-01-01"
+      "last_attempt": ""
     },
     {
       "id": "china_trade_balance",
-      "action": "updated",
-      "reason": "quarterly_revision_audit",
+      "action": "kept",
+      "reason": "outside_release_window",
       "status": "ok",
-      "last_attempt": "2027-01-01"
+      "last_attempt": ""
     },
     {
       "id": "china_unemployment",
       "action": "failed",
       "reason": "retry_after_failure",
       "status": "failed",
-      "last_attempt": "2027-01-01"
+      "last_attempt": "2027-01-02"
     },
     {
       "id": "us_nonfarm",
       "action": "updated",
-      "reason": "quarterly_revision_audit",
+      "reason": "release_window",
       "status": "ok",
-      "last_attempt": "2027-01-01"
+      "last_attempt": "2027-01-02"
     },
     {
       "id": "us_unemployment",
       "action": "updated",
-      "reason": "quarterly_revision_audit",
+      "reason": "release_window",
       "status": "ok",
-      "last_attempt": "2027-01-01"
+      "last_attempt": "2027-01-02"
     },
     {
       "id": "us_cpi",
-      "action": "updated",
-      "reason": "quarterly_revision_audit",
+      "action": "kept",
+      "reason": "outside_release_window",
       "status": "ok",
-      "last_attempt": "2027-01-01"
+      "last_attempt": ""
     },
     {
       "id": "us_core_cpi",
-      "action": "updated",
-      "reason": "quarterly_revision_audit",
+      "action": "kept",
+      "reason": "outside_release_window",
       "status": "ok",
-      "last_attempt": "2027-01-01"
+      "last_attempt": ""
     },
     {
       "id": "us_pce",
       "action": "failed",
       "reason": "retry_after_failure",
       "status": "failed",
-      "last_attempt": "2027-01-01"
+      "last_attempt": "2027-01-02"
     },
     {
       "id": "us_core_pce",
-      "action": "updated",
-      "reason": "quarterly_revision_audit",
+      "action": "kept",
+      "reason": "outside_release_window",
       "status": "ok",
-      "last_attempt": "2027-01-01"
+      "last_attempt": ""
     },
     {
       "id": "us_ism_man",
       "action": "updated",
-      "reason": "quarterly_revision_audit",
+      "reason": "release_window",
       "status": "ok",
-      "last_attempt": "2027-01-01"
+      "last_attempt": "2027-01-02"
     },
     {
       "id": "us_ism_services",
-      "action": "updated",
-      "reason": "quarterly_revision_audit",
+      "action": "kept",
+      "reason": "outside_release_window",
       "status": "ok",
-      "last_attempt": "2027-01-01"
+      "last_attempt": ""
     },
     {
       "id": "oecd_cli",
       "action": "updated",
-      "reason": "quarterly_revision_audit",
+      "reason": "unknown_calendar_daily_check",
       "status": "ok",
-      "last_attempt": "2027-01-01"
+      "last_attempt": "2027-01-02"
     },
     {
       "id": "global_trade",
       "action": "updated",
-      "reason": "quarterly_revision_audit",
+      "reason": "unknown_calendar_daily_check",
       "status": "ok",
-      "last_attempt": "2027-01-01"
+      "last_attempt": "2027-01-02"
     },
     {
       "id": "china_rd",
@@ -17108,36 +14939,36 @@
     },
     {
       "id": "china_patents",
-      "action": "failed",
-      "reason": "unknown_calendar_daily_check",
-      "status": "failed",
-      "last_attempt": "2027-01-01"
+      "action": "updated",
+      "reason": "retry_after_failure",
+      "status": "ok",
+      "last_attempt": "2027-01-02"
     },
     {
       "id": "china_hightech_exports",
       "action": "updated",
       "reason": "unknown_calendar_daily_check",
       "status": "ok",
-      "last_attempt": "2027-01-01"
+      "last_attempt": "2027-01-02"
     },
     {
       "id": "china_hightech_output",
       "action": "failed",
       "reason": "retry_after_failure",
       "status": "failed",
-      "last_attempt": "2027-01-01"
+      "last_attempt": "2027-01-02"
     },
     {
       "id": "china_hightech_investment",
       "action": "failed",
       "reason": "retry_after_failure",
       "status": "failed",
-      "last_attempt": "2027-01-01"
+      "last_attempt": "2027-01-02"
     }
   ],
   "analysis": {
-    "date": "2027-01-01",
-    "generated_at": "2027-01-01T01:59:17+08:00",
+    "date": "2027-01-02",
+    "generated_at": "2027-01-02T02:22:04+08:00",
     "purpose": "基于公开宏观数据生成每日宏观观察报告，不做投资建议",
     "data_freshness": {
       "new_updates_today": [
@@ -17145,7 +14976,6 @@
         "中国非制造业 PMI",
         "USD/CNY",
         "恒生指数",
-        "中国 10 年期国债",
         "Brent 原油",
         "VIX",
         "美元指数",
@@ -17162,6 +14992,7 @@
         "工业增加值",
         "新增人民币贷款",
         "社会消费品零售",
+        "中国 10 年期国债",
         "OECD G20 综合领先指标",
         "美国 CPI",
         "美国失业率",
@@ -17180,14 +15011,14 @@
         "美国 ISM 服务业 PMI",
         "美国 PCE 价格指数",
         "美国核心 PCE",
-        "美国 10 年期国债",
-        "美国 2 年期国债",
         "中国 R&D 经费强度",
         "中国居民发明专利申请",
         "高技术产业投资",
         "高技术制造业增加值"
       ],
       "missing_indicators": [
+        "us10y",
+        "us2y",
         "cfets_rmb",
         "china_pmi_composite",
         "china_youth_unemployment",
@@ -17209,10 +15040,10 @@
       "history_insufficient": []
     },
     "data_status_summary": {
-      "new_update": 9,
-      "current_valid": 16,
-      "stale": 16,
-      "missing": 17,
+      "new_update": 8,
+      "current_valid": 17,
+      "stale": 14,
+      "missing": 19,
       "history_insufficient": 0
     },
     "history_coverage": {
@@ -17280,7 +15111,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 34,
+        "age_days": 35,
         "freshness_limit_days": 45
       },
       {
@@ -17305,7 +15136,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 34,
+        "age_days": 35,
         "freshness_limit_days": 45
       },
       {
@@ -17330,7 +15161,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 34,
+        "age_days": 35,
         "freshness_limit_days": 45
       },
       {
@@ -17355,7 +15186,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 34,
+        "age_days": 35,
         "freshness_limit_days": 45
       },
       {
@@ -17381,7 +15212,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 34,
+        "age_days": 35,
         "freshness_limit_days": 45
       },
       {
@@ -17392,8 +15223,8 @@
         "date": "2026年12月份",
         "observation_period": "2026-12",
         "released_at": "2027-01-01",
-        "fetched_at": "2027-01-01T01:59:17+08:00",
-        "value_changed_since_last_run": true,
+        "fetched_at": "2027-01-02T02:22:04+08:00",
+        "value_changed_since_last_run": false,
         "source": "国家统计局 / AkShare",
         "base_change": "up",
         "comparison_method": "direct_previous_period",
@@ -17406,7 +15237,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 4,
+        "age_days": 5,
         "freshness_limit_days": 45
       },
       {
@@ -17429,7 +15260,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 8,
-        "age_days": 279,
+        "age_days": 280,
         "freshness_limit_days": 120
       },
       {
@@ -17452,7 +15283,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 491,
+        "age_days": 492,
         "freshness_limit_days": 45
       },
       {
@@ -17477,7 +15308,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 34,
+        "age_days": 35,
         "freshness_limit_days": 45
       },
       {
@@ -17488,8 +15319,8 @@
         "date": "2026年12月份",
         "observation_period": "2026-12",
         "released_at": "2027-01-01",
-        "fetched_at": "2027-01-01T01:59:17+08:00",
-        "value_changed_since_last_run": true,
+        "fetched_at": "2027-01-02T02:22:04+08:00",
+        "value_changed_since_last_run": false,
         "source": "国家统计局 / AkShare",
         "base_change": "up",
         "comparison_method": "direct_previous_period",
@@ -17502,7 +15333,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 4,
+        "age_days": 5,
         "freshness_limit_days": 45
       },
       {
@@ -17527,7 +15358,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 34,
+        "age_days": 35,
         "freshness_limit_days": 45
       },
       {
@@ -17550,7 +15381,7 @@
         "history_status": "history_insufficient",
         "history_points": 1,
         "history_required": 12,
-        "age_days": 65,
+        "age_days": 66,
         "freshness_limit_days": 45
       },
       {
@@ -17576,7 +15407,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 34,
+        "age_days": 35,
         "freshness_limit_days": 45
       },
       {
@@ -17599,7 +15430,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 369,
+        "age_days": 370,
         "freshness_limit_days": 45
       },
       {
@@ -17624,7 +15455,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 34,
+        "age_days": 35,
         "freshness_limit_days": 45
       },
       {
@@ -17649,7 +15480,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 34,
+        "age_days": 35,
         "freshness_limit_days": 45
       },
       {
@@ -17672,18 +15503,18 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 248,
+        "age_days": 249,
         "freshness_limit_days": 45
       },
       {
         "indicator_id": "usdcny",
         "indicator_name": "USD/CNY",
-        "value": 6.6536,
+        "value": 6.6543,
         "frequency": "daily",
-        "date": "2026-12-31",
-        "observation_period": "2026-12-31",
-        "released_at": "2026-12-31",
-        "fetched_at": "2027-01-01T01:59:17+08:00",
+        "date": "2027-01-01",
+        "observation_period": "2027-01-01",
+        "released_at": "2027-01-01",
+        "fetched_at": "2027-01-02T02:22:04+08:00",
         "value_changed_since_last_run": true,
         "source": "Yahoo Finance / 公开外汇行情",
         "base_change": "flat",
@@ -17703,12 +15534,12 @@
       {
         "indicator_id": "hsi",
         "indicator_name": "恒生指数",
-        "value": 22723.810547,
+        "value": 22773.480469,
         "frequency": "daily",
-        "date": "2026-12-30",
-        "observation_period": "2026-12-30",
-        "released_at": "2026-12-30",
-        "fetched_at": "2027-01-01T01:59:17+08:00",
+        "date": "2026-12-31",
+        "observation_period": "2026-12-31",
+        "released_at": "2026-12-31",
+        "fetched_at": "2027-01-02T02:22:04+08:00",
         "value_changed_since_last_run": true,
         "source": "Yahoo Finance / 恒生指数公司",
         "base_change": "flat",
@@ -17720,7 +15551,7 @@
         "status": "current",
         "data_status": "new_update",
         "history_status": "sufficient",
-        "history_points": 247,
+        "history_points": 248,
         "history_required": 20,
         "age_days": 2,
         "freshness_limit_days": 3
@@ -17733,19 +15564,19 @@
         "date": "2026-12-31",
         "observation_period": "2026-12-31",
         "released_at": "2026-12-31",
-        "fetched_at": "2027-01-01T01:59:17+08:00",
-        "value_changed_since_last_run": true,
+        "fetched_at": "2027-01-02T02:22:04+08:00",
+        "value_changed_since_last_run": false,
         "source": "中债 / AkShare",
         "base_change": null,
         "comparison_method": "insufficient_5d_20d_history",
         "indicator_score": null,
         "dimension_contributions": {},
         "status": "current",
-        "data_status": "new_update",
+        "data_status": "current_valid",
         "history_status": "sufficient",
         "history_points": 260,
         "history_required": 20,
-        "age_days": 1,
+        "age_days": 2,
         "freshness_limit_days": 3
       },
       {
@@ -17756,7 +15587,7 @@
         "date": "2026-10-01",
         "observation_period": "2026-10",
         "released_at": "2026-12-25",
-        "fetched_at": "2027-01-01T01:59:17+08:00",
+        "fetched_at": "2027-01-02T02:22:04+08:00",
         "value_changed_since_last_run": false,
         "source": "荷兰经济政策分析局 CPB",
         "base_change": "up",
@@ -17768,7 +15599,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 65,
+        "age_days": 66,
         "freshness_limit_days": 45
       },
       {
@@ -17779,7 +15610,7 @@
         "date": "2026-11",
         "observation_period": "2026-11",
         "released_at": "2026-12-08",
-        "fetched_at": "2027-01-01T01:59:17+08:00",
+        "fetched_at": "2027-01-02T02:22:04+08:00",
         "value_changed_since_last_run": false,
         "source": "OECD SDMX",
         "base_change": "down",
@@ -17793,7 +15624,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 34,
+        "age_days": 35,
         "freshness_limit_days": 45
       },
       {
@@ -17816,7 +15647,7 @@
         "history_status": "sufficient",
         "history_points": 46,
         "history_required": 12,
-        "age_days": 34,
+        "age_days": 35,
         "freshness_limit_days": 45
       },
       {
@@ -17827,7 +15658,7 @@
         "date": "2025-09-02",
         "observation_period": "2025-09",
         "released_at": null,
-        "fetched_at": "2027-01-01T01:59:17+08:00",
+        "fetched_at": "2027-01-02T02:22:04+08:00",
         "value_changed_since_last_run": false,
         "source": "ISM / AkShare",
         "base_change": "up",
@@ -17839,7 +15670,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 460,
+        "age_days": 461,
         "freshness_limit_days": 45
       },
       {
@@ -17862,7 +15693,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 460,
+        "age_days": 461,
         "freshness_limit_days": 45
       },
       {
@@ -17885,7 +15716,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 65,
+        "age_days": 66,
         "freshness_limit_days": 45
       },
       {
@@ -17896,7 +15727,7 @@
         "date": "2026-11-01",
         "observation_period": "2026-11",
         "released_at": "2026-12-05",
-        "fetched_at": "2027-01-01T01:59:17+08:00",
+        "fetched_at": "2027-01-02T02:22:04+08:00",
         "value_changed_since_last_run": false,
         "source": "美国劳工统计局 BLS",
         "base_change": "down",
@@ -17908,9 +15739,9 @@
         "status": "current",
         "data_status": "current_valid",
         "history_status": "sufficient",
-        "history_points": 58,
+        "history_points": 46,
         "history_required": 12,
-        "age_days": 34,
+        "age_days": 35,
         "freshness_limit_days": 45
       },
       {
@@ -17933,7 +15764,7 @@
         "history_status": "sufficient",
         "history_points": 46,
         "history_required": 12,
-        "age_days": 34,
+        "age_days": 35,
         "freshness_limit_days": 45
       },
       {
@@ -17956,7 +15787,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 491,
+        "age_days": 492,
         "freshness_limit_days": 45
       },
       {
@@ -17967,7 +15798,7 @@
         "date": "2026-11-01",
         "observation_period": "2026-11",
         "released_at": "2026-12-05",
-        "fetched_at": "2027-01-01T01:59:17+08:00",
+        "fetched_at": "2027-01-02T02:22:04+08:00",
         "value_changed_since_last_run": false,
         "source": "美国劳工统计局 BLS",
         "base_change": "down",
@@ -17979,66 +15810,20 @@
         "status": "current",
         "data_status": "current_valid",
         "history_status": "sufficient",
-        "history_points": 58,
+        "history_points": 46,
         "history_required": 12,
-        "age_days": 34,
+        "age_days": 35,
         "freshness_limit_days": 45
-      },
-      {
-        "indicator_id": "us10y",
-        "indicator_name": "美国 10 年期国债",
-        "value": 5.06,
-        "frequency": "daily",
-        "date": "2026-12-30",
-        "observation_period": "2026-12-30",
-        "released_at": "2026-12-30",
-        "fetched_at": "2026-12-31T06:45:51+08:00",
-        "value_changed_since_last_run": false,
-        "source": "U.S. Department of the Treasury",
-        "base_change": "flat",
-        "comparison_method": "5d_20d_direction",
-        "indicator_score": null,
-        "dimension_contributions": {},
-        "status": "stale",
-        "data_status": "stale",
-        "history_status": "sufficient",
-        "history_points": 249,
-        "history_required": 20,
-        "age_days": 2,
-        "freshness_limit_days": 3
-      },
-      {
-        "indicator_id": "us2y",
-        "indicator_name": "美国 2 年期国债",
-        "value": 4.83,
-        "frequency": "daily",
-        "date": "2026-12-30",
-        "observation_period": "2026-12-30",
-        "released_at": "2026-12-30",
-        "fetched_at": "2026-12-31T06:45:51+08:00",
-        "value_changed_since_last_run": false,
-        "source": "U.S. Department of the Treasury",
-        "base_change": "flat",
-        "comparison_method": "5d_20d_direction",
-        "indicator_score": null,
-        "dimension_contributions": {},
-        "status": "stale",
-        "data_status": "stale",
-        "history_status": "sufficient",
-        "history_points": 249,
-        "history_required": 20,
-        "age_days": 2,
-        "freshness_limit_days": 3
       },
       {
         "indicator_id": "brent",
         "indicator_name": "Brent 原油",
-        "value": 89.989998,
+        "value": 90.330002,
         "frequency": "daily",
         "date": "2026-12-31",
         "observation_period": "2026-12-31",
         "released_at": "2026-12-31",
-        "fetched_at": "2027-01-01T01:59:17+08:00",
+        "fetched_at": "2027-01-02T02:22:04+08:00",
         "value_changed_since_last_run": true,
         "source": "Yahoo Finance / ICE Brent",
         "base_change": "flat",
@@ -18051,45 +15836,45 @@
         "status": "current",
         "data_status": "new_update",
         "history_status": "sufficient",
-        "history_points": 252,
+        "history_points": 251,
         "history_required": 20,
-        "age_days": 1,
+        "age_days": 2,
         "freshness_limit_days": 3
       },
       {
         "indicator_id": "vix",
         "indicator_name": "VIX",
-        "value": 19.33,
+        "value": 17.690001,
         "frequency": "daily",
         "date": "2026-12-31",
         "observation_period": "2026-12-31",
         "released_at": "2026-12-31",
-        "fetched_at": "2027-01-01T01:59:17+08:00",
+        "fetched_at": "2027-01-02T02:22:04+08:00",
         "value_changed_since_last_run": true,
         "source": "Yahoo Finance / CBOE",
-        "base_change": "up",
+        "base_change": "flat",
         "comparison_method": "5d_20d_direction",
-        "indicator_score": -1,
+        "indicator_score": 0,
         "dimension_contributions": {
-          "external_financial_pressure": -1
+          "external_financial_pressure": 0
         },
         "status": "current",
         "data_status": "new_update",
         "history_status": "sufficient",
-        "history_points": 255,
+        "history_points": 254,
         "history_required": 20,
-        "age_days": 1,
+        "age_days": 2,
         "freshness_limit_days": 3
       },
       {
         "indicator_id": "dxy",
         "indicator_name": "美元指数",
-        "value": 107.413002,
+        "value": 107.440002,
         "frequency": "daily",
         "date": "2026-12-31",
         "observation_period": "2026-12-31",
         "released_at": "2026-12-31",
-        "fetched_at": "2027-01-01T01:59:17+08:00",
+        "fetched_at": "2027-01-02T02:22:04+08:00",
         "value_changed_since_last_run": true,
         "source": "Yahoo Finance / ICE DXY",
         "base_change": "up",
@@ -18101,20 +15886,20 @@
         "status": "current",
         "data_status": "new_update",
         "history_status": "sufficient",
-        "history_points": 252,
+        "history_points": 251,
         "history_required": 20,
-        "age_days": 1,
+        "age_days": 2,
         "freshness_limit_days": 3
       },
       {
         "indicator_id": "copper",
         "indicator_name": "铜",
-        "value": 6.048,
+        "value": 5.9815,
         "frequency": "daily",
         "date": "2026-12-31",
         "observation_period": "2026-12-31",
         "released_at": "2026-12-31",
-        "fetched_at": "2027-01-01T01:59:17+08:00",
+        "fetched_at": "2027-01-02T02:22:04+08:00",
         "value_changed_since_last_run": true,
         "source": "Yahoo Finance / COMEX",
         "base_change": "up",
@@ -18127,9 +15912,9 @@
         "status": "current",
         "data_status": "new_update",
         "history_status": "sufficient",
-        "history_points": 252,
+        "history_points": 251,
         "history_required": 20,
-        "age_days": 1,
+        "age_days": 2,
         "freshness_limit_days": 3
       },
       {
@@ -18152,7 +15937,7 @@
         "history_status": "sufficient",
         "history_points": 28,
         "history_required": 3,
-        "age_days": 1097,
+        "age_days": 1098,
         "freshness_limit_days": 450
       },
       {
@@ -18163,7 +15948,7 @@
         "date": "2024",
         "observation_period": "2024",
         "released_at": "2026-10-10",
-        "fetched_at": "2026-12-31T06:45:51+08:00",
+        "fetched_at": "2027-01-02T02:22:04+08:00",
         "value_changed_since_last_run": false,
         "source": "世界银行 / WIPO",
         "base_change": "up",
@@ -18175,7 +15960,7 @@
         "history_status": "sufficient",
         "history_points": 40,
         "history_required": 3,
-        "age_days": 731,
+        "age_days": 732,
         "freshness_limit_days": 450
       },
       {
@@ -18198,7 +15983,7 @@
         "history_status": "history_insufficient",
         "history_points": 1,
         "history_required": 12,
-        "age_days": 65,
+        "age_days": 66,
         "freshness_limit_days": 45
       },
       {
@@ -18209,7 +15994,7 @@
         "date": "2025",
         "observation_period": "2025",
         "released_at": "2026-12-18",
-        "fetched_at": "2027-01-01T01:59:17+08:00",
+        "fetched_at": "2027-01-02T02:22:04+08:00",
         "value_changed_since_last_run": false,
         "source": "世界银行 / 海关总署",
         "base_change": "flat",
@@ -18223,7 +16008,7 @@
         "history_status": "sufficient",
         "history_points": 19,
         "history_required": 3,
-        "age_days": 366,
+        "age_days": 367,
         "freshness_limit_days": 450
       },
       {
@@ -18246,7 +16031,7 @@
         "history_status": "history_insufficient",
         "history_points": 1,
         "history_required": 12,
-        "age_days": 65,
+        "age_days": 66,
         "freshness_limit_days": 45
       }
     ],
@@ -18254,14 +16039,14 @@
       {
         "dimension_id": "external_financial_pressure",
         "dimension_name": "外部金融压力",
-        "score": -0.67,
-        "label": "外部金融逆风",
+        "score": -0.33,
+        "label": "外部金融中性",
         "confidence": "中",
         "evidence_quality": "medium",
-        "can_enter_summary": true,
+        "can_enter_summary": false,
         "can_be_macro_state": true,
         "coverage": 0.5,
-        "freshness": 0.6,
+        "freshness": 1.0,
         "agreement": 0.67,
         "core_coverage": 0.75,
         "history_coverage": 1.0,
@@ -18270,19 +16055,17 @@
         "expected_core_indicators": 4,
         "top_positive_drivers": [],
         "top_negative_drivers": [
-          "美元指数走弱",
-          "VIX走弱"
+          "美元指数走弱"
         ],
         "updated_indicators": [
           "美元指数",
           "VIX",
           "USD/CNY"
         ],
-        "stale_indicators": [
-          "美国 10 年期国债",
-          "美国 2 年期国债"
-        ],
+        "stale_indicators": [],
         "missing_indicators": [
+          "us10y",
+          "us2y",
           "cfets_rmb"
         ],
         "history_insufficient_indicators": [],
@@ -18352,10 +16135,7 @@
           "工业增加值走弱",
           "中国出口走弱"
         ],
-        "updated_indicators": [
-          "中国制造业 PMI",
-          "中国非制造业 PMI"
-        ],
+        "updated_indicators": [],
         "stale_indicators": [
           "中国实际 GDP 增速",
           "高技术制造业增加值"
@@ -18623,7 +16403,7 @@
         "conclusion": "观察信号：外部条件与中国资产信号分化；暂不作为主判断，仍需后续数据确认。",
         "relation_type": "watch",
         "evidence": [
-          "外部金融压力：外部金融逆风（-0.67）",
+          "外部金融压力：外部金融中性（-0.33）",
           "中国资产合成方向：0"
         ],
         "risk_note": "市场价格反映预期，不能替代基本面数据。",
@@ -18692,15 +16472,13 @@
       }
     ],
     "candidate_macro_states": [
-      "外部逆风"
+      "数据分化、暂难判断"
     ],
     "candidate_macro_state_details": [
       {
-        "state_id": "external_headwind",
-        "state_name": "外部逆风",
-        "supporting_dimensions": [
-          "external_financial_pressure"
-        ],
+        "state_id": "mixed_data",
+        "state_name": "数据分化、暂难判断",
+        "supporting_dimensions": [],
         "evidence_quality": "medium",
         "can_be_macro_state": true
       }
@@ -18718,18 +16496,13 @@
       },
       {
         "indicator": "USD/CNY",
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "score": 0
       },
       {
         "indicator": "恒生指数",
-        "date": "2026-12-30",
-        "score": 0
-      },
-      {
-        "indicator": "中国 10 年期国债",
         "date": "2026-12-31",
-        "score": null
+        "score": 0
       },
       {
         "indicator": "Brent 原油",
@@ -18739,7 +16512,7 @@
       {
         "indicator": "VIX",
         "date": "2026-12-31",
-        "score": -1
+        "score": 0
       },
       {
         "indicator": "美元指数",
@@ -18763,12 +16536,12 @@
       "美国 ISM 服务业 PMI",
       "美国 PCE 价格指数",
       "美国核心 PCE",
-      "美国 10 年期国债",
-      "美国 2 年期国债",
       "中国 R&D 经费强度",
       "中国居民发明专利申请",
       "高技术产业投资",
       "高技术制造业增加值",
+      "us10y",
+      "us2y",
       "cfets_rmb",
       "china_pmi_composite",
       "china_youth_unemployment",
@@ -18789,21 +16562,15 @@
     ],
     "raw_key_values_summary": [
       {
-        "indicator": "VIX",
-        "date": "2026-12-31",
-        "value": 19.33,
-        "score": -1
-      },
-      {
         "indicator": "美元指数",
         "date": "2026-12-31",
-        "value": 107.413002,
+        "value": 107.440002,
         "score": -1
       },
       {
         "indicator": "铜",
         "date": "2026-12-31",
-        "value": 6.048,
+        "value": 5.9815,
         "score": 1
       },
       {
@@ -18859,14 +16626,20 @@
         "date": "2026年11月份",
         "value": 713.0,
         "score": -1
+      },
+      {
+        "indicator": "社会消费品零售",
+        "date": "2026年11月份",
+        "value": 0.5,
+        "score": 1
       }
     ],
-    "rule_summary": "当前更接近“外部逆风”；主要支撑来自中国内需 / 居民需求；主要约束来自外部金融压力。"
+    "rule_summary": "当前更接近“数据分化、暂难判断”；主要支撑来自中国内需 / 居民需求。"
   },
   "macro_judgement": {
-    "one_sentence_summary": "当前更接近“外部逆风”；主要支撑来自中国内需 / 居民需求；主要约束来自外部金融压力。",
+    "one_sentence_summary": "当前更接近“数据分化、暂难判断”；主要支撑来自中国内需 / 居民需求。",
     "macro_state_labels": [
-      "外部逆风"
+      "数据分化、暂难判断"
     ],
     "overall_tone": "中性",
     "dimension_interpretations": [],
