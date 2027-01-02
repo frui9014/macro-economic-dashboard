@@ -21,8 +21,6 @@
       "美元指数走弱"
     ],
     "updated_indicators": [
-      "美元指数",
-      "VIX",
       "USD/CNY"
     ],
     "stale_indicators": [],
@@ -60,10 +58,7 @@
       "中国出口走弱",
       "美国非农新增就业走弱"
     ],
-    "updated_indicators": [
-      "铜",
-      "Brent 原油"
-    ],
+    "updated_indicators": [],
     "stale_indicators": [
       "美国 ISM 制造业 PMI",
       "CPB 全球贸易量",
@@ -132,9 +127,7 @@
       "固定资产投资改善"
     ],
     "top_negative_drivers": [],
-    "updated_indicators": [
-      "恒生指数"
-    ],
+    "updated_indicators": [],
     "stale_indicators": [
       "城镇调查失业率"
     ],
@@ -244,10 +237,7 @@
     "top_negative_drivers": [
       "工业增加值走弱"
     ],
-    "updated_indicators": [
-      "Brent 原油",
-      "铜"
-    ],
+    "updated_indicators": [],
     "stale_indicators": [],
     "missing_indicators": [],
     "history_insufficient_indicators": [],

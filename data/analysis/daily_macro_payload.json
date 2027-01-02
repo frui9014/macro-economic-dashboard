@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-02",
+  "date": "2027-01-03",
   "dimension_scores": [
     {
       "dimension_id": "external_financial_pressure",
@@ -23,8 +23,6 @@
         "美元指数走弱"
       ],
       "updated_indicators": [
-        "美元指数",
-        "VIX",
         "USD/CNY"
       ],
       "stale_indicators": [],
@@ -62,10 +60,7 @@
         "中国出口走弱",
         "美国非农新增就业走弱"
       ],
-      "updated_indicators": [
-        "铜",
-        "Brent 原油"
-      ],
+      "updated_indicators": [],
       "stale_indicators": [
         "美国 ISM 制造业 PMI",
         "CPB 全球贸易量",
@@ -134,9 +129,7 @@
         "固定资产投资改善"
       ],
       "top_negative_drivers": [],
-      "updated_indicators": [
-        "恒生指数"
-      ],
+      "updated_indicators": [],
       "stale_indicators": [
         "城镇调查失业率"
       ],
@@ -246,10 +239,7 @@
       "top_negative_drivers": [
         "工业增加值走弱"
       ],
-      "updated_indicators": [
-        "Brent 原油",
-        "铜"
-      ],
+      "updated_indicators": [],
       "stale_indicators": [],
       "missing_indicators": [],
       "history_insufficient_indicators": [],
@@ -441,44 +431,9 @@
   ],
   "important_data_updates": [
     {
-      "indicator": "中国制造业 PMI",
-      "date": "2026年12月份",
-      "score": 1
-    },
-    {
-      "indicator": "中国非制造业 PMI",
-      "date": "2026年12月份",
-      "score": 1
-    },
-    {
       "indicator": "USD/CNY",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "score": 0
-    },
-    {
-      "indicator": "恒生指数",
-      "date": "2026-12-31",
-      "score": 0
-    },
-    {
-      "indicator": "Brent 原油",
-      "date": "2026-12-31",
-      "score": 0
-    },
-    {
-      "indicator": "VIX",
-      "date": "2026-12-31",
-      "score": 0
-    },
-    {
-      "indicator": "美元指数",
-      "date": "2026-12-31",
-      "score": -1
-    },
-    {
-      "indicator": "铜",
-      "date": "2026-12-31",
-      "score": 1
     }
   ],
   "missing_or_stale_data": [
@@ -517,8 +472,8 @@
     "china_triadic_patents"
   ],
   "data_status_summary": {
-    "new_update": 8,
-    "current_valid": 17,
+    "new_update": 1,
+    "current_valid": 24,
     "stale": 14,
     "missing": 19,
     "history_insufficient": 0

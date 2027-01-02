@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated_at": "2027-01-02T02:22:04+08:00",
-    "generated_label": "2027-01-02 02:22",
+    "generated_at": "2027-01-03T00:58:53+08:00",
+    "generated_label": "2027-01-03 00:58",
     "timezone": "Asia/Shanghai",
     "scheduled_time": "18:30",
     "status": "partial",
     "error_count": 6,
     "indicator_count": 39,
     "registered_count": 42,
-    "scan_count": 23,
+    "scan_count": 22,
     "fresh_count": 31,
     "stale_count": 8,
     "notice": "用于宏观学习与公共政策研究，不构成投资建议。"
@@ -329,7 +329,7 @@
       "released_at": "2026-12-15",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 35,
+      "age_days": 36,
       "freshness_limit_days": 75,
       "eligible_for_signal": true
     },
@@ -598,7 +598,7 @@
       "released_at": "2026-12-15",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 35,
+      "age_days": 36,
       "freshness_limit_days": 75,
       "eligible_for_signal": true
     },
@@ -867,7 +867,7 @@
       "released_at": "2026-12-10",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 35,
+      "age_days": 36,
       "freshness_limit_days": 75,
       "eligible_for_signal": true
     },
@@ -1136,7 +1136,7 @@
       "released_at": "2026-12-10",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 35,
+      "age_days": 36,
       "freshness_limit_days": 75,
       "eligible_for_signal": true
     },
@@ -1405,7 +1405,7 @@
       "released_at": "2026-12-09",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 35,
+      "age_days": 36,
       "freshness_limit_days": 75,
       "eligible_for_signal": true
     },
@@ -1674,7 +1674,7 @@
       "released_at": "2027-01-01",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 5,
+      "age_days": 6,
       "freshness_limit_days": 75,
       "eligible_for_signal": true
     },
@@ -1943,7 +1943,7 @@
       "released_at": "2026-10-20",
       "value_changed_since_last_run": false,
       "freshness_status": "stale",
-      "age_days": 280,
+      "age_days": 281,
       "freshness_limit_days": 160,
       "eligible_for_signal": false
     },
@@ -2212,7 +2212,7 @@
       "released_at": null,
       "value_changed_since_last_run": false,
       "freshness_status": "stale",
-      "age_days": 492,
+      "age_days": 493,
       "freshness_limit_days": 75,
       "eligible_for_signal": false
     },
@@ -2481,7 +2481,7 @@
       "released_at": "2026-12-09",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 35,
+      "age_days": 36,
       "freshness_limit_days": 75,
       "eligible_for_signal": true
     },
@@ -2750,7 +2750,7 @@
       "released_at": "2027-01-01",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 5,
+      "age_days": 6,
       "freshness_limit_days": 75,
       "eligible_for_signal": true
     },
@@ -3019,7 +3019,7 @@
       "released_at": "2026-12-15",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 35,
+      "age_days": 36,
       "freshness_limit_days": 75,
       "eligible_for_signal": true
     },
@@ -3052,7 +3052,7 @@
       "released_at": "2026-11-17",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 66,
+      "age_days": 67,
       "freshness_limit_days": 75,
       "eligible_for_signal": false,
       "stale_reason": "本次扫描失败，保留上次有效值"
@@ -3322,7 +3322,7 @@
       "released_at": "2026-12-16",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 35,
+      "age_days": 36,
       "freshness_limit_days": 75,
       "eligible_for_signal": true
     },
@@ -3591,7 +3591,7 @@
       "released_at": null,
       "value_changed_since_last_run": false,
       "freshness_status": "stale",
-      "age_days": 370,
+      "age_days": 371,
       "freshness_limit_days": 75,
       "eligible_for_signal": false
     },
@@ -3860,7 +3860,7 @@
       "released_at": "2026-12-15",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 35,
+      "age_days": 36,
       "freshness_limit_days": 75,
       "eligible_for_signal": true
     },
@@ -4129,7 +4129,7 @@
       "released_at": "2026-12-15",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 35,
+      "age_days": 36,
       "freshness_limit_days": 75,
       "eligible_for_signal": true
     },
@@ -4398,7 +4398,7 @@
       "released_at": null,
       "value_changed_since_last_run": false,
       "freshness_status": "stale",
-      "age_days": 249,
+      "age_days": 250,
       "freshness_limit_days": 75,
       "eligible_for_signal": false
     },
@@ -4409,7 +4409,7 @@
       "value": 6.6543,
       "unit": "人民币/美元",
       "decimals": 4,
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "day_change": -0.7591,
       "five_change": -0.7591,
       "twenty_change": -0.0946,
@@ -5459,14 +5459,14 @@
           "value": 6.7052
         },
         {
-          "date": "2027-01-01",
+          "date": "2027-01-02",
           "value": 6.6543
         }
       ],
       "status": "ok",
-      "observation_period": "2027-01-01",
-      "fetched_at": "2027-01-02T02:22:04+08:00",
-      "released_at": "2027-01-01",
+      "observation_period": "2027-01-02",
+      "fetched_at": "2027-01-03T00:58:53+08:00",
+      "released_at": "2027-01-02",
       "value_changed_since_last_run": true,
       "freshness_status": "current",
       "age_days": 1,
@@ -6488,11 +6488,11 @@
       ],
       "status": "ok",
       "observation_period": "2026-12-31",
-      "fetched_at": "2027-01-02T02:22:04+08:00",
+      "fetched_at": "2027-01-03T00:58:53+08:00",
       "released_at": "2026-12-31",
-      "value_changed_since_last_run": true,
+      "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 2,
+      "age_days": 3,
       "freshness_limit_days": 7,
       "eligible_for_signal": true
     },
@@ -7557,11 +7557,11 @@
       "status": "ok",
       "source_url": "#",
       "observation_period": "2026-12-31",
-      "fetched_at": "2027-01-02T02:22:04+08:00",
+      "fetched_at": "2027-01-03T00:58:53+08:00",
       "released_at": "2026-12-31",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 2,
+      "age_days": 3,
       "freshness_limit_days": 7,
       "eligible_for_signal": true
     },
@@ -7827,11 +7827,11 @@
       "source_url": "https://www.cpb.nl/system/files/cpbmedia/cpb-world-trade-monitor-october-2026.xlsx",
       "freshness_limit_days": 120,
       "observation_period": "2026-10",
-      "fetched_at": "2027-01-02T02:22:04+08:00",
+      "fetched_at": "2027-01-03T00:58:53+08:00",
       "released_at": "2026-12-25",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 66,
+      "age_days": 67,
       "eligible_for_signal": true
     },
     {
@@ -8095,11 +8095,11 @@
       "status": "ok",
       "source_url": "https://sdmx.oecd.org/public/rest/v1/data/OECD.SDD.STES,DSD_STES@DF_CLI,4.1/G20.M.LI.IX._Z.AA.IX._Z.H?startPeriod=2018-01",
       "observation_period": "2026-11",
-      "fetched_at": "2027-01-02T02:22:04+08:00",
+      "fetched_at": "2027-01-03T00:58:53+08:00",
       "released_at": "2026-12-08",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 35,
+      "age_days": 36,
       "freshness_limit_days": 75,
       "eligible_for_signal": true
     },
@@ -8312,7 +8312,7 @@
       "released_at": "2026-12-11",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 35,
+      "age_days": 36,
       "freshness_limit_days": 75,
       "eligible_for_signal": true
     },
@@ -8577,11 +8577,11 @@
       "status": "ok",
       "source_url": "#",
       "observation_period": "2025-09",
-      "fetched_at": "2027-01-02T02:22:04+08:00",
+      "fetched_at": "2027-01-03T00:58:53+08:00",
       "released_at": null,
       "value_changed_since_last_run": false,
       "freshness_status": "stale",
-      "age_days": 461,
+      "age_days": 462,
       "freshness_limit_days": 75,
       "eligible_for_signal": false
     },
@@ -8846,11 +8846,11 @@
       "status": "ok",
       "source_url": "#",
       "observation_period": "2025-09",
-      "fetched_at": "2027-01-01T01:59:17+08:00",
+      "fetched_at": "2027-01-03T00:58:53+08:00",
       "released_at": null,
       "value_changed_since_last_run": false,
       "freshness_status": "stale",
-      "age_days": 461,
+      "age_days": 462,
       "freshness_limit_days": 75,
       "eligible_for_signal": false
     },
@@ -9119,7 +9119,7 @@
       "released_at": "2026-11-29",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 66,
+      "age_days": 67,
       "freshness_limit_days": 75,
       "eligible_for_signal": false,
       "stale_reason": "本次扫描失败，保留上次有效值"
@@ -9329,11 +9329,11 @@
       "status": "ok",
       "source_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
       "observation_period": "2026-11",
-      "fetched_at": "2027-01-02T02:22:04+08:00",
+      "fetched_at": "2027-01-03T00:58:53+08:00",
       "released_at": "2026-12-05",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 35,
+      "age_days": 36,
       "freshness_limit_days": 75,
       "eligible_for_signal": true
     },
@@ -9546,7 +9546,7 @@
       "released_at": "2026-12-11",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 35,
+      "age_days": 36,
       "freshness_limit_days": 75,
       "eligible_for_signal": true
     },
@@ -9815,7 +9815,7 @@
       "released_at": null,
       "value_changed_since_last_run": false,
       "freshness_status": "stale",
-      "age_days": 492,
+      "age_days": 493,
       "freshness_limit_days": 75,
       "eligible_for_signal": false
     },
@@ -10024,11 +10024,11 @@
       "status": "ok",
       "source_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
       "observation_period": "2026-11",
-      "fetched_at": "2027-01-02T02:22:04+08:00",
+      "fetched_at": "2027-01-03T00:58:53+08:00",
       "released_at": "2026-12-05",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 35,
+      "age_days": 36,
       "freshness_limit_days": 75,
       "eligible_for_signal": true
     },
@@ -11059,11 +11059,11 @@
       ],
       "status": "ok",
       "observation_period": "2026-12-31",
-      "fetched_at": "2027-01-02T02:22:04+08:00",
+      "fetched_at": "2027-01-03T00:58:53+08:00",
       "released_at": "2026-12-31",
-      "value_changed_since_last_run": true,
+      "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 2,
+      "age_days": 3,
       "freshness_limit_days": 7,
       "eligible_for_signal": true
     },
@@ -12106,11 +12106,11 @@
       ],
       "status": "ok",
       "observation_period": "2026-12-31",
-      "fetched_at": "2027-01-02T02:22:04+08:00",
+      "fetched_at": "2027-01-03T00:58:53+08:00",
       "released_at": "2026-12-31",
-      "value_changed_since_last_run": true,
+      "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 2,
+      "age_days": 3,
       "freshness_limit_days": 7,
       "eligible_for_signal": true
     },
@@ -13141,11 +13141,11 @@
       ],
       "status": "ok",
       "observation_period": "2026-12-31",
-      "fetched_at": "2027-01-02T02:22:04+08:00",
+      "fetched_at": "2027-01-03T00:58:53+08:00",
       "released_at": "2026-12-31",
-      "value_changed_since_last_run": true,
+      "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 2,
+      "age_days": 3,
       "freshness_limit_days": 7,
       "eligible_for_signal": true
     },
@@ -14176,11 +14176,11 @@
       ],
       "status": "ok",
       "observation_period": "2026-12-31",
-      "fetched_at": "2027-01-02T02:22:04+08:00",
+      "fetched_at": "2027-01-03T00:58:53+08:00",
       "released_at": "2026-12-31",
-      "value_changed_since_last_run": true,
+      "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 2,
+      "age_days": 3,
       "freshness_limit_days": 7,
       "eligible_for_signal": true
     },
@@ -14321,7 +14321,7 @@
       "released_at": null,
       "value_changed_since_last_run": false,
       "freshness_status": "stale",
-      "age_days": 1098,
+      "age_days": 1099,
       "freshness_limit_days": 900,
       "eligible_for_signal": false
     },
@@ -14506,11 +14506,11 @@
       "status": "ok",
       "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/IP.PAT.RESD?format=json&per_page=100",
       "observation_period": "2024",
-      "fetched_at": "2027-01-02T02:22:04+08:00",
+      "fetched_at": "2027-01-03T00:58:53+08:00",
       "released_at": "2026-10-10",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 732,
+      "age_days": 733,
       "freshness_limit_days": 900,
       "eligible_for_signal": true
     },
@@ -14543,7 +14543,7 @@
       "released_at": "2026-11-17",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 66,
+      "age_days": 67,
       "freshness_limit_days": 75,
       "eligible_for_signal": false,
       "stale_reason": "本次扫描失败，保留上次有效值"
@@ -14645,11 +14645,11 @@
       "status": "ok",
       "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/TX.VAL.TECH.MF.ZS?format=json&per_page=100",
       "observation_period": "2025",
-      "fetched_at": "2027-01-02T02:22:04+08:00",
+      "fetched_at": "2027-01-03T00:58:53+08:00",
       "released_at": "2026-12-18",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 367,
+      "age_days": 368,
       "freshness_limit_days": 900,
       "eligible_for_signal": true
     },
@@ -14682,7 +14682,7 @@
       "released_at": "2026-11-17",
       "value_changed_since_last_run": false,
       "freshness_status": "current",
-      "age_days": 66,
+      "age_days": 67,
       "freshness_limit_days": 75,
       "eligible_for_signal": false,
       "stale_reason": "本次扫描失败，保留上次有效值"
@@ -14739,7 +14739,7 @@
       "action": "updated",
       "reason": "daily",
       "status": "ok",
-      "last_attempt": "2027-01-02"
+      "last_attempt": "2027-01-03"
     },
     {
       "id": "china_gdp",
@@ -14750,17 +14750,17 @@
     },
     {
       "id": "china_pmi_man",
-      "action": "updated",
-      "reason": "release_window",
+      "action": "kept",
+      "reason": "outside_release_window",
       "status": "ok",
-      "last_attempt": "2027-01-02"
+      "last_attempt": ""
     },
     {
       "id": "china_pmi_nonman",
-      "action": "updated",
-      "reason": "release_window",
+      "action": "kept",
+      "reason": "outside_release_window",
       "status": "ok",
-      "last_attempt": "2027-01-02"
+      "last_attempt": ""
     },
     {
       "id": "china_industrial",
@@ -14858,21 +14858,21 @@
       "action": "failed",
       "reason": "retry_after_failure",
       "status": "failed",
-      "last_attempt": "2027-01-02"
+      "last_attempt": "2027-01-03"
     },
     {
       "id": "us_nonfarm",
       "action": "updated",
       "reason": "release_window",
       "status": "ok",
-      "last_attempt": "2027-01-02"
+      "last_attempt": "2027-01-03"
     },
     {
       "id": "us_unemployment",
       "action": "updated",
       "reason": "release_window",
       "status": "ok",
-      "last_attempt": "2027-01-02"
+      "last_attempt": "2027-01-03"
     },
     {
       "id": "us_cpi",
@@ -14893,7 +14893,7 @@
       "action": "failed",
       "reason": "retry_after_failure",
       "status": "failed",
-      "last_attempt": "2027-01-02"
+      "last_attempt": "2027-01-03"
     },
     {
       "id": "us_core_pce",
@@ -14907,28 +14907,28 @@
       "action": "updated",
       "reason": "release_window",
       "status": "ok",
-      "last_attempt": "2027-01-02"
+      "last_attempt": "2027-01-03"
     },
     {
       "id": "us_ism_services",
-      "action": "kept",
-      "reason": "outside_release_window",
+      "action": "updated",
+      "reason": "release_window",
       "status": "ok",
-      "last_attempt": ""
+      "last_attempt": "2027-01-03"
     },
     {
       "id": "oecd_cli",
       "action": "updated",
       "reason": "unknown_calendar_daily_check",
       "status": "ok",
-      "last_attempt": "2027-01-02"
+      "last_attempt": "2027-01-03"
     },
     {
       "id": "global_trade",
       "action": "updated",
       "reason": "unknown_calendar_daily_check",
       "status": "ok",
-      "last_attempt": "2027-01-02"
+      "last_attempt": "2027-01-03"
     },
     {
       "id": "china_rd",
@@ -14940,46 +14940,39 @@
     {
       "id": "china_patents",
       "action": "updated",
-      "reason": "retry_after_failure",
+      "reason": "unknown_calendar_daily_check",
       "status": "ok",
-      "last_attempt": "2027-01-02"
+      "last_attempt": "2027-01-03"
     },
     {
       "id": "china_hightech_exports",
       "action": "updated",
       "reason": "unknown_calendar_daily_check",
       "status": "ok",
-      "last_attempt": "2027-01-02"
+      "last_attempt": "2027-01-03"
     },
     {
       "id": "china_hightech_output",
       "action": "failed",
       "reason": "retry_after_failure",
       "status": "failed",
-      "last_attempt": "2027-01-02"
+      "last_attempt": "2027-01-03"
     },
     {
       "id": "china_hightech_investment",
       "action": "failed",
       "reason": "retry_after_failure",
       "status": "failed",
-      "last_attempt": "2027-01-02"
+      "last_attempt": "2027-01-03"
     }
   ],
   "analysis": {
-    "date": "2027-01-02",
-    "generated_at": "2027-01-02T02:22:04+08:00",
+    "date": "2027-01-03",
+    "generated_at": "2027-01-03T00:58:53+08:00",
     "purpose": "基于公开宏观数据生成每日宏观观察报告，不做投资建议",
     "data_freshness": {
       "new_updates_today": [
-        "中国制造业 PMI",
-        "中国非制造业 PMI",
-        "USD/CNY",
-        "恒生指数",
-        "Brent 原油",
-        "VIX",
-        "美元指数",
-        "铜"
+        "USD/CNY"
       ],
       "recent_indicators": [
         "70 城新房价格",
@@ -14987,17 +14980,24 @@
         "中国 CPI",
         "中国 PPI",
         "中国出口",
+        "中国制造业 PMI",
         "中国进口",
+        "中国非制造业 PMI",
         "固定资产投资",
         "工业增加值",
         "新增人民币贷款",
         "社会消费品零售",
+        "恒生指数",
         "中国 10 年期国债",
         "OECD G20 综合领先指标",
         "美国 CPI",
         "美国失业率",
         "美国核心 CPI",
         "美国非农新增就业",
+        "Brent 原油",
+        "VIX",
+        "美元指数",
+        "铜",
         "高技术产品出口占比"
       ],
       "stale_indicators": [
@@ -15040,8 +15040,8 @@
       "history_insufficient": []
     },
     "data_status_summary": {
-      "new_update": 8,
-      "current_valid": 17,
+      "new_update": 1,
+      "current_valid": 24,
       "stale": 14,
       "missing": 19,
       "history_insufficient": 0
@@ -15111,7 +15111,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 35,
+        "age_days": 36,
         "freshness_limit_days": 45
       },
       {
@@ -15136,7 +15136,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 35,
+        "age_days": 36,
         "freshness_limit_days": 45
       },
       {
@@ -15161,7 +15161,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 35,
+        "age_days": 36,
         "freshness_limit_days": 45
       },
       {
@@ -15186,7 +15186,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 35,
+        "age_days": 36,
         "freshness_limit_days": 45
       },
       {
@@ -15212,7 +15212,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 35,
+        "age_days": 36,
         "freshness_limit_days": 45
       },
       {
@@ -15233,11 +15233,11 @@
           "china_production": 1
         },
         "status": "current",
-        "data_status": "new_update",
+        "data_status": "current_valid",
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 5,
+        "age_days": 6,
         "freshness_limit_days": 45
       },
       {
@@ -15260,7 +15260,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 8,
-        "age_days": 280,
+        "age_days": 281,
         "freshness_limit_days": 120
       },
       {
@@ -15283,7 +15283,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 492,
+        "age_days": 493,
         "freshness_limit_days": 45
       },
       {
@@ -15308,7 +15308,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 35,
+        "age_days": 36,
         "freshness_limit_days": 45
       },
       {
@@ -15329,11 +15329,11 @@
           "china_production": 1
         },
         "status": "current",
-        "data_status": "new_update",
+        "data_status": "current_valid",
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 5,
+        "age_days": 6,
         "freshness_limit_days": 45
       },
       {
@@ -15358,7 +15358,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 35,
+        "age_days": 36,
         "freshness_limit_days": 45
       },
       {
@@ -15381,7 +15381,7 @@
         "history_status": "history_insufficient",
         "history_points": 1,
         "history_required": 12,
-        "age_days": 66,
+        "age_days": 67,
         "freshness_limit_days": 45
       },
       {
@@ -15407,7 +15407,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 35,
+        "age_days": 36,
         "freshness_limit_days": 45
       },
       {
@@ -15430,7 +15430,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 370,
+        "age_days": 371,
         "freshness_limit_days": 45
       },
       {
@@ -15455,7 +15455,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 35,
+        "age_days": 36,
         "freshness_limit_days": 45
       },
       {
@@ -15480,7 +15480,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 35,
+        "age_days": 36,
         "freshness_limit_days": 45
       },
       {
@@ -15503,7 +15503,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 249,
+        "age_days": 250,
         "freshness_limit_days": 45
       },
       {
@@ -15511,10 +15511,10 @@
         "indicator_name": "USD/CNY",
         "value": 6.6543,
         "frequency": "daily",
-        "date": "2027-01-01",
-        "observation_period": "2027-01-01",
-        "released_at": "2027-01-01",
-        "fetched_at": "2027-01-02T02:22:04+08:00",
+        "date": "2027-01-02",
+        "observation_period": "2027-01-02",
+        "released_at": "2027-01-02",
+        "fetched_at": "2027-01-03T00:58:53+08:00",
         "value_changed_since_last_run": true,
         "source": "Yahoo Finance / 公开外汇行情",
         "base_change": "flat",
@@ -15539,8 +15539,8 @@
         "date": "2026-12-31",
         "observation_period": "2026-12-31",
         "released_at": "2026-12-31",
-        "fetched_at": "2027-01-02T02:22:04+08:00",
-        "value_changed_since_last_run": true,
+        "fetched_at": "2027-01-03T00:58:53+08:00",
+        "value_changed_since_last_run": false,
         "source": "Yahoo Finance / 恒生指数公司",
         "base_change": "flat",
         "comparison_method": "5d_20d_direction",
@@ -15549,11 +15549,11 @@
           "china_domestic_demand": 0
         },
         "status": "current",
-        "data_status": "new_update",
+        "data_status": "current_valid",
         "history_status": "sufficient",
         "history_points": 248,
         "history_required": 20,
-        "age_days": 2,
+        "age_days": 3,
         "freshness_limit_days": 3
       },
       {
@@ -15564,7 +15564,7 @@
         "date": "2026-12-31",
         "observation_period": "2026-12-31",
         "released_at": "2026-12-31",
-        "fetched_at": "2027-01-02T02:22:04+08:00",
+        "fetched_at": "2027-01-03T00:58:53+08:00",
         "value_changed_since_last_run": false,
         "source": "中债 / AkShare",
         "base_change": null,
@@ -15576,7 +15576,7 @@
         "history_status": "sufficient",
         "history_points": 260,
         "history_required": 20,
-        "age_days": 2,
+        "age_days": 3,
         "freshness_limit_days": 3
       },
       {
@@ -15587,7 +15587,7 @@
         "date": "2026-10-01",
         "observation_period": "2026-10",
         "released_at": "2026-12-25",
-        "fetched_at": "2027-01-02T02:22:04+08:00",
+        "fetched_at": "2027-01-03T00:58:53+08:00",
         "value_changed_since_last_run": false,
         "source": "荷兰经济政策分析局 CPB",
         "base_change": "up",
@@ -15599,7 +15599,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 66,
+        "age_days": 67,
         "freshness_limit_days": 45
       },
       {
@@ -15610,7 +15610,7 @@
         "date": "2026-11",
         "observation_period": "2026-11",
         "released_at": "2026-12-08",
-        "fetched_at": "2027-01-02T02:22:04+08:00",
+        "fetched_at": "2027-01-03T00:58:53+08:00",
         "value_changed_since_last_run": false,
         "source": "OECD SDMX",
         "base_change": "down",
@@ -15624,7 +15624,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 35,
+        "age_days": 36,
         "freshness_limit_days": 45
       },
       {
@@ -15647,7 +15647,7 @@
         "history_status": "sufficient",
         "history_points": 46,
         "history_required": 12,
-        "age_days": 35,
+        "age_days": 36,
         "freshness_limit_days": 45
       },
       {
@@ -15658,7 +15658,7 @@
         "date": "2025-09-02",
         "observation_period": "2025-09",
         "released_at": null,
-        "fetched_at": "2027-01-02T02:22:04+08:00",
+        "fetched_at": "2027-01-03T00:58:53+08:00",
         "value_changed_since_last_run": false,
         "source": "ISM / AkShare",
         "base_change": "up",
@@ -15670,7 +15670,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 461,
+        "age_days": 462,
         "freshness_limit_days": 45
       },
       {
@@ -15681,7 +15681,7 @@
         "date": "2025-09-04",
         "observation_period": "2025-09",
         "released_at": null,
-        "fetched_at": "2027-01-01T01:59:17+08:00",
+        "fetched_at": "2027-01-03T00:58:53+08:00",
         "value_changed_since_last_run": false,
         "source": "ISM / AkShare",
         "base_change": "up",
@@ -15693,7 +15693,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 461,
+        "age_days": 462,
         "freshness_limit_days": 45
       },
       {
@@ -15716,7 +15716,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 66,
+        "age_days": 67,
         "freshness_limit_days": 45
       },
       {
@@ -15727,7 +15727,7 @@
         "date": "2026-11-01",
         "observation_period": "2026-11",
         "released_at": "2026-12-05",
-        "fetched_at": "2027-01-02T02:22:04+08:00",
+        "fetched_at": "2027-01-03T00:58:53+08:00",
         "value_changed_since_last_run": false,
         "source": "美国劳工统计局 BLS",
         "base_change": "down",
@@ -15741,7 +15741,7 @@
         "history_status": "sufficient",
         "history_points": 46,
         "history_required": 12,
-        "age_days": 35,
+        "age_days": 36,
         "freshness_limit_days": 45
       },
       {
@@ -15764,7 +15764,7 @@
         "history_status": "sufficient",
         "history_points": 46,
         "history_required": 12,
-        "age_days": 35,
+        "age_days": 36,
         "freshness_limit_days": 45
       },
       {
@@ -15787,7 +15787,7 @@
         "history_status": "sufficient",
         "history_points": 60,
         "history_required": 12,
-        "age_days": 492,
+        "age_days": 493,
         "freshness_limit_days": 45
       },
       {
@@ -15798,7 +15798,7 @@
         "date": "2026-11-01",
         "observation_period": "2026-11",
         "released_at": "2026-12-05",
-        "fetched_at": "2027-01-02T02:22:04+08:00",
+        "fetched_at": "2027-01-03T00:58:53+08:00",
         "value_changed_since_last_run": false,
         "source": "美国劳工统计局 BLS",
         "base_change": "down",
@@ -15812,7 +15812,7 @@
         "history_status": "sufficient",
         "history_points": 46,
         "history_required": 12,
-        "age_days": 35,
+        "age_days": 36,
         "freshness_limit_days": 45
       },
       {
@@ -15823,8 +15823,8 @@
         "date": "2026-12-31",
         "observation_period": "2026-12-31",
         "released_at": "2026-12-31",
-        "fetched_at": "2027-01-02T02:22:04+08:00",
-        "value_changed_since_last_run": true,
+        "fetched_at": "2027-01-03T00:58:53+08:00",
+        "value_changed_since_last_run": false,
         "source": "Yahoo Finance / ICE Brent",
         "base_change": "flat",
         "comparison_method": "5d_20d_direction",
@@ -15834,11 +15834,11 @@
           "price_pressure": 0
         },
         "status": "current",
-        "data_status": "new_update",
+        "data_status": "current_valid",
         "history_status": "sufficient",
         "history_points": 251,
         "history_required": 20,
-        "age_days": 2,
+        "age_days": 3,
         "freshness_limit_days": 3
       },
       {
@@ -15849,8 +15849,8 @@
         "date": "2026-12-31",
         "observation_period": "2026-12-31",
         "released_at": "2026-12-31",
-        "fetched_at": "2027-01-02T02:22:04+08:00",
-        "value_changed_since_last_run": true,
+        "fetched_at": "2027-01-03T00:58:53+08:00",
+        "value_changed_since_last_run": false,
         "source": "Yahoo Finance / CBOE",
         "base_change": "flat",
         "comparison_method": "5d_20d_direction",
@@ -15859,11 +15859,11 @@
           "external_financial_pressure": 0
         },
         "status": "current",
-        "data_status": "new_update",
+        "data_status": "current_valid",
         "history_status": "sufficient",
         "history_points": 254,
         "history_required": 20,
-        "age_days": 2,
+        "age_days": 3,
         "freshness_limit_days": 3
       },
       {
@@ -15874,8 +15874,8 @@
         "date": "2026-12-31",
         "observation_period": "2026-12-31",
         "released_at": "2026-12-31",
-        "fetched_at": "2027-01-02T02:22:04+08:00",
-        "value_changed_since_last_run": true,
+        "fetched_at": "2027-01-03T00:58:53+08:00",
+        "value_changed_since_last_run": false,
         "source": "Yahoo Finance / ICE DXY",
         "base_change": "up",
         "comparison_method": "5d_20d_direction",
@@ -15884,11 +15884,11 @@
           "external_financial_pressure": -1
         },
         "status": "current",
-        "data_status": "new_update",
+        "data_status": "current_valid",
         "history_status": "sufficient",
         "history_points": 251,
         "history_required": 20,
-        "age_days": 2,
+        "age_days": 3,
         "freshness_limit_days": 3
       },
       {
@@ -15899,8 +15899,8 @@
         "date": "2026-12-31",
         "observation_period": "2026-12-31",
         "released_at": "2026-12-31",
-        "fetched_at": "2027-01-02T02:22:04+08:00",
-        "value_changed_since_last_run": true,
+        "fetched_at": "2027-01-03T00:58:53+08:00",
+        "value_changed_since_last_run": false,
         "source": "Yahoo Finance / COMEX",
         "base_change": "up",
         "comparison_method": "5d_20d_direction",
@@ -15910,11 +15910,11 @@
           "price_pressure": 1
         },
         "status": "current",
-        "data_status": "new_update",
+        "data_status": "current_valid",
         "history_status": "sufficient",
         "history_points": 251,
         "history_required": 20,
-        "age_days": 2,
+        "age_days": 3,
         "freshness_limit_days": 3
       },
       {
@@ -15937,7 +15937,7 @@
         "history_status": "sufficient",
         "history_points": 28,
         "history_required": 3,
-        "age_days": 1098,
+        "age_days": 1099,
         "freshness_limit_days": 450
       },
       {
@@ -15948,7 +15948,7 @@
         "date": "2024",
         "observation_period": "2024",
         "released_at": "2026-10-10",
-        "fetched_at": "2027-01-02T02:22:04+08:00",
+        "fetched_at": "2027-01-03T00:58:53+08:00",
         "value_changed_since_last_run": false,
         "source": "世界银行 / WIPO",
         "base_change": "up",
@@ -15960,7 +15960,7 @@
         "history_status": "sufficient",
         "history_points": 40,
         "history_required": 3,
-        "age_days": 732,
+        "age_days": 733,
         "freshness_limit_days": 450
       },
       {
@@ -15983,7 +15983,7 @@
         "history_status": "history_insufficient",
         "history_points": 1,
         "history_required": 12,
-        "age_days": 66,
+        "age_days": 67,
         "freshness_limit_days": 45
       },
       {
@@ -15994,7 +15994,7 @@
         "date": "2025",
         "observation_period": "2025",
         "released_at": "2026-12-18",
-        "fetched_at": "2027-01-02T02:22:04+08:00",
+        "fetched_at": "2027-01-03T00:58:53+08:00",
         "value_changed_since_last_run": false,
         "source": "世界银行 / 海关总署",
         "base_change": "flat",
@@ -16008,7 +16008,7 @@
         "history_status": "sufficient",
         "history_points": 19,
         "history_required": 3,
-        "age_days": 367,
+        "age_days": 368,
         "freshness_limit_days": 450
       },
       {
@@ -16031,7 +16031,7 @@
         "history_status": "history_insufficient",
         "history_points": 1,
         "history_required": 12,
-        "age_days": 66,
+        "age_days": 67,
         "freshness_limit_days": 45
       }
     ],
@@ -16058,8 +16058,6 @@
           "美元指数走弱"
         ],
         "updated_indicators": [
-          "美元指数",
-          "VIX",
           "USD/CNY"
         ],
         "stale_indicators": [],
@@ -16097,10 +16095,7 @@
           "中国出口走弱",
           "美国非农新增就业走弱"
         ],
-        "updated_indicators": [
-          "铜",
-          "Brent 原油"
-        ],
+        "updated_indicators": [],
         "stale_indicators": [
           "美国 ISM 制造业 PMI",
           "CPB 全球贸易量",
@@ -16169,9 +16164,7 @@
           "固定资产投资改善"
         ],
         "top_negative_drivers": [],
-        "updated_indicators": [
-          "恒生指数"
-        ],
+        "updated_indicators": [],
         "stale_indicators": [
           "城镇调查失业率"
         ],
@@ -16281,10 +16274,7 @@
         "top_negative_drivers": [
           "工业增加值走弱"
         ],
-        "updated_indicators": [
-          "Brent 原油",
-          "铜"
-        ],
+        "updated_indicators": [],
         "stale_indicators": [],
         "missing_indicators": [],
         "history_insufficient_indicators": [],
@@ -16485,44 +16475,9 @@
     ],
     "important_data_updates": [
       {
-        "indicator": "中国制造业 PMI",
-        "date": "2026年12月份",
-        "score": 1
-      },
-      {
-        "indicator": "中国非制造业 PMI",
-        "date": "2026年12月份",
-        "score": 1
-      },
-      {
         "indicator": "USD/CNY",
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "score": 0
-      },
-      {
-        "indicator": "恒生指数",
-        "date": "2026-12-31",
-        "score": 0
-      },
-      {
-        "indicator": "Brent 原油",
-        "date": "2026-12-31",
-        "score": 0
-      },
-      {
-        "indicator": "VIX",
-        "date": "2026-12-31",
-        "score": 0
-      },
-      {
-        "indicator": "美元指数",
-        "date": "2026-12-31",
-        "score": -1
-      },
-      {
-        "indicator": "铜",
-        "date": "2026-12-31",
-        "score": 1
       }
     ],
     "missing_or_stale_data": [
